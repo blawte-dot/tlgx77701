@@ -76090,5 +76090,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+    "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+    "summary": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/d3b0012ee91ace25714d9cd726e345705bb5bdd1-3000x1688.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-11-29T12:43:57.000Z",
+    "collectedAt": "2026-11-29T18:28:53.336Z",
+    "corroboratingSources": 1,
+    "fingerprint": "0e37d9444ddf97a8db966aa1",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-11-29T18:28:55.867Z",
+    "outcome": {
+      "event": {
+        "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+        "fingerprint": "0e37d9444ddf97a8db966aa1"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1905,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "European banks are buying protection against loan losses from investors they also lend money to",
+    "link": "https://cryptoslate.com/euro-area-bank-loans-synthetic-risk-transfers/",
+    "summary": "In May, three insurers agreed to cover €45 million of potential losses on loans the European Bank for Reconstruction and Development had already made. They would owe nothing until the bank and a Dutch pension manager had absorbed €120 million between them under the deal. The borrowers owed the same bank the same money on…\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/11/01-bank-investor-two-way.webp",
+    "publishedAt": "2026-11-29T18:10:22.000Z",
+    "collectedAt": "2026-11-29T18:28:53.336Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b3c4ff6754976335d12ca507",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-11-29T18:28:57.307Z",
+    "outcome": {
+      "event": {
+        "title": "European banks are buying protection against loan losses from investors they also lend money to",
+        "fingerprint": "b3c4ff6754976335d12ca507"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1906,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Decrypt",
+    "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+    "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+    "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-chart-decrypt-style-01-gID_7.png",
+    "publishedAt": "2026-11-29T17:01:02.000Z",
+    "collectedAt": "2026-11-29T18:28:53.336Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a86198e62ec53b493f4a92d3",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-11-29T18:28:58.392Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+        "fingerprint": "a86198e62ec53b493f4a92d3"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1907,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "The SEC’s custody proposal could leave some client crypto unstaked",
+    "link": "https://cryptoslate.com/the-secs-custody-proposal-could-leave-some-client-crypto-unstaked/",
+    "summary": "The draft would reserve adviser self-custody for covered assets no qualified custodian will maintain, while the SEC asks how staking and lending affect control.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/11/client-token-return-key.webp",
+    "publishedAt": "2026-11-29T12:20:52.000Z",
+    "collectedAt": "2026-11-29T18:28:53.336Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b1f658d7a2d6184107c56b33",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-11-29T18:28:59.387Z",
+    "outcome": {
+      "event": {
+        "title": "The SEC’s custody proposal could leave some client crypto unstaked",
+        "fingerprint": "b1f658d7a2d6184107c56b33"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1908,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Bitcoin Price: $257 Million in Short Liquidations at Risk Above $59,900",
+    "link": "https://www.newsbtc.com/news/bitcoin/bitcoin-price-short-liquidation-risk/",
+    "summary": "Ironflow’s November 29 Hyperliquid map shows $256.74 million in potential short liquidations above a $59,666 reference price, with greater exposure below it.",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/11/bitcoin-short-liquidation-risk-750x422.jpg",
+    "publishedAt": "2026-11-29T15:13:17.000Z",
+    "collectedAt": "2026-11-29T18:28:53.336Z",
+    "corroboratingSources": 1,
+    "fingerprint": "7c6ff7fc609752d7b5e602f8",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-11-29T18:29:00.663Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin Price: $257 Million in Short Liquidations at Risk Above $59,900",
+        "fingerprint": "7c6ff7fc609752d7b5e602f8"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1909,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

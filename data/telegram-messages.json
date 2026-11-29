@@ -12525,5 +12525,40 @@
     "hasImage": true,
     "eventFingerprint": "201de9aac93ea224ac5d5f3e",
     "timestamp": "2026-11-29T09:48:22.069Z"
+  },
+  {
+    "messageId": 1905,
+    "text": "What happens when Hollywood tries to script the crypto industry? \n\nFormer Binance CEO Changpeng Zhao had a blunt answer this week in Bangkok, calling the upcoming Netflix production *The Altruists* \"outrageously false\" after viewing clips circulating on X. \n\nThe docuseries, which focuses on the collapse of FTX and the downfall of Sam Bankman-Fried, has already drawn industry scrutiny before hitting screens. \n\nCZ admitted he was genuinely shocked by the portrayal, pushing back against the narrative being packaged for mainstream audiences. \n\nWhen drama-driven storytelling meets complex market mechanics, nuance is usually the first casualty.",
+    "hasImage": true,
+    "eventFingerprint": "0e37d9444ddf97a8db966aa1",
+    "timestamp": "2026-11-29T18:28:55.843Z"
+  },
+  {
+    "messageId": 1906,
+    "text": "Circular risk is quietly reshaping institutional credit markets. \n\nEuropean lenders are increasingly buying loss protection from the exact same institutional investors they provide funding to. Take a recent EBRD deal: insurers agreed to cover potential loan defaults, but only after layers of capital from the lending bank and pension funds were wiped out first.\n\nWhen the lender, the insurer, and the borrower become deeply intertwined through leveraged balance sheets, systemic fragility climbs. \n\nIt is a classic case of risk being moved around the room rather than eliminated. Worth keeping an eye on as credit conditions tighten.",
+    "hasImage": true,
+    "eventFingerprint": "b3c4ff6754976335d12ca507",
+    "timestamp": "2026-11-29T18:28:57.284Z"
+  },
+  {
+    "messageId": 1907,
+    "text": "Capital is fleeing the complex at an unprecedented pace.\n\nU.S. spot Bitcoin ETFs shed roughly $5.5 billion over November, officially eclipsing the previous monthly outflow record of $4.51 billion set in June. \n\nThe exit wave extended through an eighth straight day on Friday, according to data covered by Decrypt, marking a stark shift in institutional sentiment as broader macro pressure weighs on the asset class.",
+    "hasImage": true,
+    "eventFingerprint": "a86198e62ec53b493f4a92d3",
+    "timestamp": "2026-11-29T18:28:58.367Z"
+  },
+  {
+    "messageId": 1908,
+    "text": "Advisers could soon be forced to choose between regulatory compliance and client yield.\n\nThe SEC's draft custody proposal reserves self-custody only for assets that no qualified custodian will touch—while actively questioning how staking and lending impact legal control. \n\nIf this rule goes through as drafted, institutional staking could face a severe bottleneck. \n\nWhere do you draw the line between asset protection and participating in network consensus? Drop your read below.",
+    "hasImage": true,
+    "eventFingerprint": "b1f658d7a2d6184107c56b33",
+    "timestamp": "2026-11-29T18:28:59.366Z"
+  },
+  {
+    "messageId": 1909,
+    "text": "$59,900 is the critical line where over a quarter-billion dollars in downside pressure could instantly vanish.\n\nIronflow's latest Hyperliquid positioning map shows $256.74 million in short liquidations clustered just above a $59,666 reference price. \n\nMarkets are currently showing heavier overall exposure to the downside, but a sharp push past the $59,900 threshold risks triggering an aggressive cascade of forced covers. \n\n#Bitcoin",
+    "hasImage": true,
+    "eventFingerprint": "7c6ff7fc609752d7b5e602f8",
+    "timestamp": "2026-11-29T18:29:00.642Z"
   }
 ]
