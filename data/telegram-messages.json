@@ -12490,5 +12490,40 @@
     "hasImage": true,
     "eventFingerprint": "894ed817825b72c03e4167c6",
     "timestamp": "2026-11-29T01:50:44.625Z"
+  },
+  {
+    "messageId": 1900,
+    "text": "How do you walk away from a reported $25 million loss on-chain while still walking away with nearly 1,000 extra coins? \n\nUnconfirmed reports suggest an Ethereum whale pulled 11,106 ETH from staking this week, ending a multi-year position. \n\nThe math behind the headlines raises immediate red flags. \n\nInitial claims point to an entry price near $4,277, a level ETH never actually traded at during the 2022 staking window. \n\nWhile the raw validator data shows a net gain in token count—growing from 10,117 to 11,106 ETH—the fiat-value loss cited by early reports relies on mismatched historical pricing. \n\nWithout the specific wallet addresses and on-chain transaction history publicly verified, treat the exact dollar-loss figure with caution. \n\nOn-chain metrics tell a story, but context dictates the truth.",
+    "hasImage": true,
+    "eventFingerprint": "327566ec5dcd1cb0e63d7563",
+    "timestamp": "2026-11-29T09:48:15.676Z"
+  },
+  {
+    "messageId": 1901,
+    "text": "Liquidity doesn't come free when staking yields enter the ETF structure.\n\nStaking Ethereum ETFs introduce a mechanical quirk many retail investors overlook. When you sell your shares, the underlying ETH may still be locked up in validation queues on the network. \n\nThe buyer absorbs that exposure seamlessly. Your exit transfers the entitled interest to a new counterparty without touching the actual blockchain validator. \n\nThat secondary market liquidity hides the underlying lockup friction. It works smoothly until market volatility spikes and exit queues diverge from exchange pricing. \n\n#Ethereum",
+    "hasImage": true,
+    "eventFingerprint": "251c2bc3481ff2f19a2f8c3f",
+    "timestamp": "2026-11-29T09:48:17.220Z"
+  },
+  {
+    "messageId": 1902,
+    "text": "Eighty-two days of absolute silence, broken by a single transaction trail.\n\nThe threat actors behind September's Liquid Network breach just moved their entire 598.5 BTC stash, funneling an initial 10 BTC through CoinJoin contracts traced by Galaxy Digital. \n\nPrivacy tools like CoinJoin make tracing stolen coins an uphill battle for investigators and exchanges alike. \n\nWhere do you draw the line between legitimate financial privacy and giving exploits an uncatchable exit route?",
+    "hasImage": true,
+    "eventFingerprint": "ef464b80aceaba615aa69a18",
+    "timestamp": "2026-11-29T09:48:19.731Z"
+  },
+  {
+    "messageId": 1903,
+    "text": "Cross-chain liquidity protocols are facing renewed scrutiny over illicit fund flows. \n\nRoughly $600 million tied to the Binance exchange exploit has reportedly been laundered through THORChain. \n\nDespite the volume, THORChain co-founder Chad Barraford pushed back against calls to halt operations. He argues that roughly 98% of the platform's trading activity is entirely legitimate, and shutting it down would disproportionately harm everyday users rather than bad actors. \n\nThe debate highlights the ongoing tension between decentralization and compliance across DeFi infrastructure.",
+    "hasImage": true,
+    "eventFingerprint": "f65c756bb204e99b83e9f130",
+    "timestamp": "2026-11-29T09:48:21.050Z"
+  },
+  {
+    "messageId": 1904,
+    "text": "Charles Hoskinson wants Anthropic to open-source Claude.\n\nThe Cardano founder is arguing that AI needs more transparency, even if it comes with safety tradeoffs. \n\nBecause if there's one thing the decentralized ecosystem loves, it's asking trillion-dollar tech labs to just hand over their most powerful code for free.",
+    "hasImage": true,
+    "eventFingerprint": "201de9aac93ea224ac5d5f3e",
+    "timestamp": "2026-11-29T09:48:22.069Z"
   }
 ]

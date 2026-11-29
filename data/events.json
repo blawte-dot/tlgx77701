@@ -75885,5 +75885,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Ethereum Whale Exits 11,106 ETH Stake, But $25 Million Loss Raises Questions",
+    "link": "https://www.newsbtc.com/ethereum-news/ethereum-whale-staking-loss/",
+    "summary": "Key takeaways An Ethereum whale reportedly withdrew 11,106 ETH from staking after originally staking 10,117 ETH, a gain of 989 ETH (about 9.8%). Valued at the reported entry price of $4,277 and exit price of $1,645, the position fell from about $43.27 million to $18.27 million. ETH never traded near $4,277 in 2022, so the reported entry price does not fit a stake opened in late 2022. The $25 million figure should not be treated as a verified realized loss without the wallet and transaction histo",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/11/eth-whale-unstake-1200-750x422.jpg",
+    "publishedAt": "2026-11-29T09:27:37.000Z",
+    "collectedAt": "2026-11-29T09:48:12.554Z",
+    "corroboratingSources": 1,
+    "fingerprint": "327566ec5dcd1cb0e63d7563",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": true
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-11-29T09:48:15.704Z",
+    "outcome": {
+      "event": {
+        "title": "Ethereum Whale Exits 11,106 ETH Stake, But $25 Million Loss Raises Questions",
+        "fingerprint": "327566ec5dcd1cb0e63d7563"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1900,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost",
+    "link": "https://cryptoslate.com/grayscale-ethereum-etf-cash-redemptions-staked-ether/",
+    "summary": "When you sell a share in a staking Ethereum ETF, the buyer pays for it even if some of the ETH backing the fund is still committed to validating transactions on the network. You can leave the investment while those coins keep earning rewards, because selling a share transfers your interest to another investor without…\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/11/01-cash-now-ether-later.webp",
+    "publishedAt": "2026-11-29T08:30:14.000Z",
+    "collectedAt": "2026-11-29T09:48:12.554Z",
+    "corroboratingSources": 1,
+    "fingerprint": "251c2bc3481ff2f19a2f8c3f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-11-29T09:48:17.248Z",
+    "outcome": {
+      "event": {
+        "title": "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost",
+        "fingerprint": "251c2bc3481ff2f19a2f8c3f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1901,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Liquid Hackers Break 80-Day Silence, Send 10 BTC Through CoinJoin",
+    "link": "https://u.today/liquid-hackers-break-80-day-silence-send-10-btc-through-coinjoin",
+    "summary": "The Liquid Network hackers moved all 598.5 BTC they had kept from September’s theft on Nov. 28, their first activity in 82 days. Galaxy Digital traced 10 BTC into two CoinJoin transactions.",
+    "image": null,
+    "publishedAt": "2026-11-29T06:56:54.000Z",
+    "collectedAt": "2026-11-29T09:48:12.554Z",
+    "corroboratingSources": 1,
+    "fingerprint": "ef464b80aceaba615aa69a18",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-11-29T09:48:19.763Z",
+    "outcome": {
+      "event": {
+        "title": "Liquid Hackers Break 80-Day Silence, Send 10 BTC Through CoinJoin",
+        "fingerprint": "ef464b80aceaba615aa69a18"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1902,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Binance Hackers Have Moved $600M Through THORChain: Report",
+    "link": "https://cryptopotato.com/binance-hackers-have-moved-600m-through-thorchain-report/",
+    "summary": "THORChain co-founder Chad Barraford says 98% of its trading volume is legitimate, arguing a shutdown would mainly punish ordinary users.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2026/10/binance_hack.jpg",
+    "publishedAt": "2026-11-28T20:37:23.000Z",
+    "collectedAt": "2026-11-29T09:48:12.554Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f65c756bb204e99b83e9f130",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-11-29T09:48:21.081Z",
+    "outcome": {
+      "event": {
+        "title": "Binance Hackers Have Moved $600M Through THORChain: Report",
+        "fingerprint": "f65c756bb204e99b83e9f130"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1903,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Cardano Founder Charles Hoskinson Pushes for Open-Source Claude",
+    "link": "https://u.today/cardano-founder-charles-hoskinson-pushes-for-open-source-claude",
+    "summary": "Charles Hoskinson is calling on Anthropic to open-source a Claude frontier model, arguing that greater transparency and accessibility could accelerate AI development despite significant security risks.",
+    "image": null,
+    "publishedAt": "2026-11-29T08:45:00.000Z",
+    "collectedAt": "2026-11-29T09:48:12.554Z",
+    "corroboratingSources": 1,
+    "fingerprint": "201de9aac93ea224ac5d5f3e",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-11-29T09:48:22.094Z",
+    "outcome": {
+      "event": {
+        "title": "Cardano Founder Charles Hoskinson Pushes for Open-Source Claude",
+        "fingerprint": "201de9aac93ea224ac5d5f3e"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1904,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
