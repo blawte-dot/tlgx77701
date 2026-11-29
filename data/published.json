@@ -14235,5 +14235,45 @@
     "hasImage": true,
     "eventFingerprint": "f16a7c5628a0b5254c57ce32",
     "timestamp": "2026-11-28T20:43:25.541Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1895,
+    "text": "Congress hit pause on the CLARITY Act, leaving U.S. crypto regulation stuck in limbo. \n\nThat hasn't stopped the SEC and CFTC from pressing forward with enforcement actions anyway. \n\nWithout a formal legislative framework, regulators are left interpreting decades-old securities and commodities laws to fit digital assets. \n\nIndustry advocates warn this piecemeal approach creates more legal ambiguity than clarity. \n\nAs oversight relies increasingly on courtrooms rather than Capitol Hill, the question remains how sustainable regulation-by-enforcement really is.",
+    "hasImage": true,
+    "eventFingerprint": "1f50668a98f3817fb77f381d",
+    "timestamp": "2026-11-29T01:50:39.402Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1896,
+    "text": "Privacy-first routing was always going to face this stress test.\n\nNorth Korea's Lazarus Group is reportedly sitting on millions in stolen Binance funds, struggling to launder the capital without hitting centralized exchange tripwires. \n\nInstead, attention has shifted to no-KYC liquidity protocols like THORChain as potential exit routes. \n\nWhere do you draw the line between censorship-resistant infrastructure and unchecked illicit flows? Drop your read below.\n\n#THORChain",
+    "hasImage": true,
+    "eventFingerprint": "4a7c76547efae5adef715b46",
+    "timestamp": "2026-11-29T01:50:40.762Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1897,
+    "text": "Would you trust a security audit that is too dangerous to publish?\n\nBybit has completed its postmortem on the record $1.4 billion exploit, but the findings are staying under lock and key. \n\nCTO Rockman Zhang points to potential copycat risks, arguing that releasing the full technical breakdown could hand attackers a playbook. \n\nPublic records continue to rely on preliminary forensic assessments from earlier this year. \n\n#Bybit",
+    "hasImage": true,
+    "eventFingerprint": "b784da6bd4bfbf6b9ac82f16",
+    "timestamp": "2026-11-29T01:50:41.960Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1898,
+    "text": "3 distinct headwinds hit the crypto market today. \n\nJPMorgan analysts are pointing to a classic bitcoin capitulation signal as MicroStrategy's net asset value multiple compresses sharply. \n\nAt the same time, congressional Democrats have escalated their resistance against the SEC's current digital asset regulatory roadmap. \n\nMarkets are reacting to tightening liquidity and shifting political friction. \n\nSource: The Block",
+    "hasImage": true,
+    "eventFingerprint": "b4b52800637df7d2058a7214",
+    "timestamp": "2026-11-29T01:50:43.442Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1899,
+    "text": "Your hardware wallet might be a lot less trustless than you think. \n\nVitalik Buterin’s latest essay argues that software security means nothing if we can't verify the physical silicon chips inside our devices. His proposal is straightforward: manufacturers should publish layout files so physical hardware can actually be audited. \n\nRealistically, are hardware wallet manufacturers ever going to open-source their physical chip designs? \n\nDrop your read below.",
+    "hasImage": true,
+    "eventFingerprint": "894ed817825b72c03e4167c6",
+    "timestamp": "2026-11-29T01:50:44.635Z"
   }
 ]

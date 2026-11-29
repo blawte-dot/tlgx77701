@@ -75680,5 +75680,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "AMBCrypto",
+    "title": "With the CLARITY Act on hold, for how long can the SEC and CFTC go it alone?",
+    "link": "https://ambcrypto.com/with-the-clarity-act-on-hold-for-how-long-can-the-sec-and-cftc-go-it-alone/",
+    "summary": "Is the SEC and CFTC's latest regulatory push enough to fill the gap left by the CLARITY Act?",
+    "image": null,
+    "publishedAt": "2026-11-29T01:00:41.000Z",
+    "collectedAt": "2026-11-29T01:50:35.313Z",
+    "corroboratingSources": 1,
+    "fingerprint": "1f50668a98f3817fb77f381d",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-11-29T01:50:39.418Z",
+    "outcome": {
+      "event": {
+        "title": "With the CLARITY Act on hold, for how long can the SEC and CFTC go it alone?",
+        "fingerprint": "1f50668a98f3817fb77f381d"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1895,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "AMBCrypto",
+    "title": "Binance hack update — Assessing why THORChain&#8217;s no-KYC approach is under scrutiny",
+    "link": "https://ambcrypto.com/binance-hack-update-assessing-why-thorchains-no-kyc-approach-is-under-scrutiny/",
+    "summary": "Why haven't the North Korean hackers cashed out the stolen Binance funds yet?",
+    "image": null,
+    "publishedAt": "2026-11-28T07:00:48.000Z",
+    "collectedAt": "2026-11-29T01:50:35.313Z",
+    "corroboratingSources": 1,
+    "fingerprint": "4a7c76547efae5adef715b46",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-11-29T01:50:40.775Z",
+    "outcome": {
+      "event": {
+        "title": "Binance hack update — Assessing why THORChain&#8217;s no-KYC approach is under scrutiny",
+        "fingerprint": "4a7c76547efae5adef715b46"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1896,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+    "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+    "summary": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/abc7d1dd01270fb8f15f16714372cfa1dcf787a9-2400x1600.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-11-28T14:00:00.000Z",
+    "collectedAt": "2026-11-29T01:50:35.313Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b784da6bd4bfbf6b9ac82f16",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-11-29T01:50:41.973Z",
+    "outcome": {
+      "event": {
+        "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+        "fingerprint": "b784da6bd4bfbf6b9ac82f16"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1897,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "JPMorgan flags bitcoin ‘capitulation,’ Democrats push back on SEC’s crypto plans, and more",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-11-26-jpmorgan-bitcoin-capitulation-democrats-sec-crypto-plans-more-news-447025",
+    "summary": "In today's newsletter, JPMorgan flags bitcoin 'capitulation' as Strategy's NAV multiple sinks; Democrats step up opposition to SEC's crypto plans; and more.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-914886116.jpg",
+    "publishedAt": "2026-11-27T02:20:00.000Z",
+    "collectedAt": "2026-11-29T01:50:35.313Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b4b52800637df7d2058a7214",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-11-29T01:50:43.457Z",
+    "outcome": {
+      "event": {
+        "title": "JPMorgan flags bitcoin ‘capitulation,’ Democrats push back on SEC’s crypto plans, and more",
+        "fingerprint": "b4b52800637df7d2058a7214"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1898,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Ethereum&#8217;s Co-Founder Takes On Crypto&#8217;s Next Security Threat. Who Is Vitalik Buterin?",
+    "link": "https://www.newsbtc.com/news/ethereum/who-is-vitalik-buterin/",
+    "summary": "Key takeaways Vitalik Buterin&#8217;s November 26 essay argues that crypto security must extend to the physical chips inside devices, summed up as &#8220;Not your silicon, not your keys.&#8221; He wants manufacturers to publish physical chip layouts (GDS files) so investigators can compare real hardware against the design. Researcher Andrew Huang&#8217;s infrared inspection technique (IRIS) can examine chips without removing them, but it has resolution limits and is not a universal fix. The essa",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/11/vitalik-chip-security-cover-upload-750x422.jpg",
+    "publishedAt": "2026-11-27T04:13:08.000Z",
+    "collectedAt": "2026-11-29T01:50:35.313Z",
+    "corroboratingSources": 1,
+    "fingerprint": "894ed817825b72c03e4167c6",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-11-29T01:50:44.647Z",
+    "outcome": {
+      "event": {
+        "title": "Ethereum&#8217;s Co-Founder Takes On Crypto&#8217;s Next Security Threat. Who Is Vitalik Buterin?",
+        "fingerprint": "894ed817825b72c03e4167c6"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1899,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
