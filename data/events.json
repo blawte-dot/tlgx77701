@@ -76295,5 +76295,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Zcash (ZEC), Litecoin (LTC) and XRP Price Analysis for November 30: Crypto Market's Pivotal Point",
+    "link": "https://u.today/price-analysis/zcash-zec-litecoin-ltc-and-xrp-price-analysis-for-november-30-crypto-markets-pivotal-point",
+    "summary": "Spot Bitcoin ETF outflows and $129 million in liquidations added pressure to the crypto market, leaving ZEC, LTC and XRP facing bearish conditions ahead of November 30.",
+    "image": null,
+    "publishedAt": "2026-11-30T00:01:00.000Z",
+    "collectedAt": "2026-11-30T01:03:50.466Z",
+    "corroboratingSources": 1,
+    "fingerprint": "4ffd7603e6c4eba29edad24f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-11-30T01:03:53.791Z",
+    "outcome": {
+      "event": {
+        "title": "Zcash (ZEC), Litecoin (LTC) and XRP Price Analysis for November 30: Crypto Market's Pivotal Point",
+        "fingerprint": "4ffd7603e6c4eba29edad24f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1910,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Hackers Drain $5.7 Million From POTS Money, Sending IBS Token to Near Zero",
+    "link": "https://www.newsbtc.com/crypto-news/bnb-chain-exploit-pots-money-ibs-token/",
+    "summary": "Key takeaways An exploit at BNB Chain protocol POTS Money drained about $5.7 million in USDT from the IBS/USDT liquidity pool on PancakeSwap. Blockaid says a privileged governance account minted one billion new IBS tokens, which were then sold into the pool. IBS, designed to hold a minimum value of $1, fell to roughly $0.00000008 within an hour. Locked liquidity did not help: it stops LP withdrawals, not trades against the pool with newly minted tokens. How the account was accessed is unclear, a",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/11/pots-money-ibs-exploit-featured-750x422.jpg",
+    "publishedAt": "2026-11-29T11:53:54.000Z",
+    "collectedAt": "2026-11-30T01:03:50.466Z",
+    "corroboratingSources": 1,
+    "fingerprint": "9eb6734db6d32ac3977496a9",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-11-30T01:03:55.173Z",
+    "outcome": {
+      "event": {
+        "title": "Hackers Drain $5.7 Million From POTS Money, Sending IBS Token to Near Zero",
+        "fingerprint": "9eb6734db6d32ac3977496a9"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1911,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Ripple (XRP) ETFs Defy Bearish Trend as Investor Demand Rebounds",
+    "link": "https://cryptopotato.com/ripple-xrp-etfs-defy-bearish-trend-as-investor-demand-rebounds/",
+    "summary": "We will also take a look at what happened with the Solana ETFs last week after the green wave during the previous one.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2025/11/Ripple_ETF.jpg",
+    "publishedAt": "2026-11-29T13:55:41.000Z",
+    "collectedAt": "2026-11-30T01:03:50.466Z",
+    "corroboratingSources": 1,
+    "fingerprint": "4ee0a23db63d30495e065276",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-11-30T01:03:56.918Z",
+    "outcome": {
+      "event": {
+        "title": "Ripple (XRP) ETFs Defy Bearish Trend as Investor Demand Rebounds",
+        "fingerprint": "4ee0a23db63d30495e065276"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1912,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Bitcoin ETFs See $1.64B in Weekly Net Outflows as Negative Record Looms",
+    "link": "https://cryptopotato.com/bitcoin-etfs-see-1-64b-in-weekly-net-outflows-as-negative-record-looms/",
+    "summary": "The Ethereum ETFs we also deep in the red, without a single day with more net inflows.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2024/01/Bitcoin_etf_Sell_Buy.jpg",
+    "publishedAt": "2026-11-29T11:35:02.000Z",
+    "collectedAt": "2026-11-30T01:03:50.466Z",
+    "corroboratingSources": 1,
+    "fingerprint": "1150ae0f7943611eb034f960",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-11-30T01:03:58.093Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin ETFs See $1.64B in Weekly Net Outflows as Negative Record Looms",
+        "fingerprint": "1150ae0f7943611eb034f960"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1913,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Binance Plans Dec. 1 Launch for Hong Kong Stock Trading",
+    "link": "https://thedefiant.io/converge/tradfi-and-fintech/binance-plans-dec-1-launch-for-hong-kong-stock-trading",
+    "summary": "Eligible users will be able to buy more than 1,000 stocks and ETFs with USDC, Binance says. The offering is not open to the Hong Kong public.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/1db7aa2c90e83983720978be9a0ee467e0674f88-2048x1152.webp?fm=webp&q=85",
+    "publishedAt": "2026-11-29T06:11:56.000Z",
+    "collectedAt": "2026-11-30T01:03:50.467Z",
+    "corroboratingSources": 1,
+    "fingerprint": "188a0e01b780bddc30b026bc",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-11-30T01:03:59.697Z",
+    "outcome": {
+      "event": {
+        "title": "Binance Plans Dec. 1 Launch for Hong Kong Stock Trading",
+        "fingerprint": "188a0e01b780bddc30b026bc"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1914,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

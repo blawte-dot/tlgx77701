@@ -12560,5 +12560,40 @@
     "hasImage": true,
     "eventFingerprint": "7c6ff7fc609752d7b5e602f8",
     "timestamp": "2026-11-29T18:29:00.642Z"
+  },
+  {
+    "messageId": 1910,
+    "text": "Macro headwinds are testing altcoin resolve as November draws to a close.\n\nSpot Bitcoin ETF outflows combined with $129 million in recent liquidations have tilted the broader market toward defensive positioning. \n\nZcash, Litecoin, and XRP are all seeing mounting bearish pressure as key support levels face renewed tests. \n\nVolume remains thin across legacy assets as traders await clearer directional cues from broader liquidity flows.",
+    "hasImage": true,
+    "eventFingerprint": "4ffd7603e6c4eba29edad24f",
+    "timestamp": "2026-11-30T01:03:53.762Z"
+  },
+  {
+    "messageId": 1911,
+    "text": "How does a \"secure\" governance key turn a $1 stablecoin into fractions of a cent in sixty minutes?\n\nAn exploit on BNB Chain protocol POTS Money drained $5.7 million from PancakeSwap after attackers gained access to a privileged governance account. \n\nThey minted one billion new IBS tokens and dumped them straight into the liquidity pool. Even locked liquidity couldn't stop it, since the protocol's own minting mechanism was weaponized against it. \n\nWhere is the real vulnerability here—multisig design failures, or the illusion of decentralized governance controls? Drop your read below. \n\n#BNBChain",
+    "hasImage": true,
+    "eventFingerprint": "9eb6734db6d32ac3977496a9",
+    "timestamp": "2026-11-30T01:03:55.145Z"
+  },
+  {
+    "messageId": 1912,
+    "text": "While broader crypto markets wobble, institutional products are quietly moving in the opposite direction.\n\nData shows Ripple-linked investment vehicles drawing fresh capital this week, bucking the prevailing downside momentum that hit competing altcoin funds. \n\nSolana products told a different story over the same period, shedding inflows after a strong run the prior week. \n\nFlow divergence across major layer-1 assets continues to widen as market participants reassess risk.",
+    "hasImage": true,
+    "eventFingerprint": "4ee0a23db63d30495e065276",
+    "timestamp": "2026-11-30T01:03:56.895Z"
+  },
+  {
+    "messageId": 1913,
+    "text": "Over $1.64 billion vanished from US Bitcoin ETFs in a single week, marking one of the steepest institutional pullbacks on record. Ethereum products failed to log a single positive day over the same period.\n\nAre you treating this severe weekly capital flight as a macro warning sign, or simply routine consolidation before the next leg up?",
+    "hasImage": true,
+    "eventFingerprint": "1150ae0f7943611eb034f960",
+    "timestamp": "2026-11-30T01:03:58.062Z"
+  },
+  {
+    "messageId": 1914,
+    "text": "Traditional equities are moving onto crypto rails in a major jurisdiction.\n\nBinance has scheduled a December 1 launch for Hong Kong stock trading, according to The Defiant. \n\nEligible users will gain the ability to purchase over 1,000 equities and exchange-traded funds using USDC. \n\nAccess remains strictly limited, with the platform confirming the offering will not be open to the general Hong Kong public.",
+    "hasImage": true,
+    "eventFingerprint": "188a0e01b780bddc30b026bc",
+    "timestamp": "2026-11-30T01:03:59.663Z"
   }
 ]
