@@ -12630,5 +12630,40 @@
     "hasImage": true,
     "eventFingerprint": "a253e169a05837c952313edc",
     "timestamp": "2026-11-30T10:59:23.174Z"
+  },
+  {
+    "messageId": 1920,
+    "text": "3. That’s the number of months since the Cosmos Hub last pulled the emergency brake.\n\nValidators have halted the blockchain once again to patch a critical security flaw. \n\nBlock production froze following a coordinated move by network operators. \n\nIt’s a stark reminder of the fragile state of interconnected app-chains, coming less than a quarter after a similar freeze triggered by an exploit on the Neutron network. \n\nDevelopers are currently testing the patch. Network restarts depend on validator consensus over the next few hours. \n\n#Cosmos",
+    "hasImage": true,
+    "eventFingerprint": "897a6ca837ac1eef56552b9d",
+    "timestamp": "2026-11-30T23:59:09.302Z"
+  },
+  {
+    "messageId": 1921,
+    "text": "How safe are your funds on centralized exchanges while a hack recovery is still underway?\n\nMercado Bitcoin is bringing fiat services back online after a forty-nine million dollar exploit, but external crypto withdrawals remain frozen. \n\nThe Brazilian platform reports customer outflows have stayed below two percent so far. \n\nEven so, restricted wallet access points to a broader industry reality: when security breaches hit, liquidity access is rarely restored all at once. \n\nMonitor your counterparty exposure closely.",
+    "hasImage": true,
+    "eventFingerprint": "63e7639910b2f76f0fb91f4a",
+    "timestamp": "2026-11-30T23:59:10.345Z"
+  },
+  {
+    "messageId": 1922,
+    "text": "Washington is moving to draw a hard line between policymaking and wagering.\n\nHouse Democrats have introduced new legislation aimed at banning the president, members of Congress, federal judges, and candidates from participating in political prediction markets. \n\nThe proposed measure by Reps. Jason Crow and Mike Levin would also extend restrictions to senior executive branch officials. \n\nProponents argue the bill closes an ethics loophole that could allow insiders to profit from non-public information or hedge political outcomes. \n\nAs prediction platforms see record volumes around elections, lawmakers are signaling that federal oversight is coming for the sector.",
+    "hasImage": true,
+    "eventFingerprint": "6faf1ecd74f8086a4d452f9e",
+    "timestamp": "2026-11-30T23:59:11.616Z"
+  },
+  {
+    "messageId": 1923,
+    "text": "Halal yields meet orange coins. \n\nHalogen Capital is launching Malaysia’s first spot Bitcoin ETF on Bursa Malaysia this Wednesday, complete with official Shariah certification and BitGo custody. \n\nThe fund carries a 0.84% management fee. \n\nRetail investors in the country get regulated exposure just as Bitcoin wraps up its roughest monthly close since 2022.",
+    "hasImage": true,
+    "eventFingerprint": "d85eb108e998778aeddbb18f",
+    "timestamp": "2026-11-30T23:59:12.611Z"
+  },
+  {
+    "messageId": 1924,
+    "text": "One routine iOS security prompt is catching crypto holders off guard this week.\n\nApple’s latest background update triggered widespread user confusion over device permissions and potential wallet exposure. \n\nSecurity researchers stress that while the notification looks alarming, it is part of standard firmware maintenance rather than an active exploit targeting digital assets. \n\nAlways verify security updates through official channels before granting elevated access to your hardware wallets.",
+    "hasImage": true,
+    "eventFingerprint": "cbef2de9b58eaeadc69bf3f4",
+    "timestamp": "2026-11-30T23:59:14.043Z"
   }
 ]

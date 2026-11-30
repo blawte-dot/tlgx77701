@@ -76705,5 +76705,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Cosmos Hub validators halt blockchain to patch security flaw",
+    "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "The precautionary halt comes less than three months after it suspended block production in response to a exploit on the Neutron blockchain.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8QDMYZ5JBJQ0XTDKV1VN0G6/stop-regulation-cryptocurrency-ban-stablecoin.jpg",
+    "publishedAt": "2026-11-30T23:54:05.000Z",
+    "collectedAt": "2026-11-30T23:59:07.174Z",
+    "corroboratingSources": 2,
+    "fingerprint": "897a6ca837ac1eef56552b9d",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9.5,
+    "processedAt": "2026-11-30T23:59:09.326Z",
+    "outcome": {
+      "event": {
+        "title": "Cosmos Hub validators halt blockchain to patch security flaw",
+        "fingerprint": "897a6ca837ac1eef56552b9d"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1920,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Mercado Bitcoin restores more trading services after $49M hack",
+    "link": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q60YT8VC80NW9F7R2QT7HN/crypto-trading-crypto-exchange-conveyor.jpg",
+    "publishedAt": "2026-11-30T22:37:43.000Z",
+    "collectedAt": "2026-11-30T23:59:07.174Z",
+    "corroboratingSources": 2,
+    "fingerprint": "63e7639910b2f76f0fb91f4a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6.5,
+    "processedAt": "2026-11-30T23:59:10.368Z",
+    "outcome": {
+      "event": {
+        "title": "Mercado Bitcoin restores more trading services after $49M hack",
+        "fingerprint": "63e7639910b2f76f0fb91f4a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1921,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Decrypt",
+    "title": "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets",
+    "link": "https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets",
+    "summary": "Reps. Jason Crow and Mike Levin's bill would also bar senior officials and federal candidates from betting on political outcomes.",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/US-Capitol-decrypt-style-01-gID_7.png",
+    "publishedAt": "2026-11-30T17:11:58.000Z",
+    "collectedAt": "2026-11-30T23:59:07.174Z",
+    "corroboratingSources": 1,
+    "fingerprint": "6faf1ecd74f8086a4d452f9e",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-11-30T23:59:11.640Z",
+    "outcome": {
+      "event": {
+        "title": "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets",
+        "fingerprint": "6faf1ecd74f8086a4d452f9e"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1922,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Malaysia&#8217;s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault",
+    "link": "https://bitcoinmagazine.com/news/malaysias-first-spot-bitcoin-etf-wednesday",
+    "summary": "Bitcoin Magazine\n\nMalaysia&#8217;s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault\nHalogen Capital lists Malaysia’s first spot bitcoin ETF on Bursa Malaysia Wednesday, a Shariah-certified fund with BitGo custody and a 0.84% fee that opens bitcoin to retail investors as the price closes its worst month since 2022.\nThis post Malaysia&#8217;s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault first appeared on Bitcoin Magazine and",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Malaysias-First-Spot-Bitcoin-ETF-Lists-Wednesday-With-Shariah-Certification-and-a-BitGo-Vault.jpg",
+    "publishedAt": "2026-11-30T17:45:00.000Z",
+    "collectedAt": "2026-11-30T23:59:07.174Z",
+    "corroboratingSources": 1,
+    "fingerprint": "d85eb108e998778aeddbb18f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-11-30T23:59:12.631Z",
+    "outcome": {
+      "event": {
+        "title": "Malaysia&#8217;s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault",
+        "fingerprint": "d85eb108e998778aeddbb18f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1923,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Crypto Users Issued iPhone Warning Amid Routine Security Update",
+    "link": "https://u.today/crypto-users-issued-iphone-warning-amid-routine-security-update",
+    "summary": "iOS security pop-up sparks concern with key clarification made.",
+    "image": null,
+    "publishedAt": "2026-11-30T12:55:54.000Z",
+    "collectedAt": "2026-11-30T23:59:07.174Z",
+    "corroboratingSources": 1,
+    "fingerprint": "cbef2de9b58eaeadc69bf3f4",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-11-30T23:59:14.065Z",
+    "outcome": {
+      "event": {
+        "title": "Crypto Users Issued iPhone Warning Amid Routine Security Update",
+        "fingerprint": "cbef2de9b58eaeadc69bf3f4"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1924,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
