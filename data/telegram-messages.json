@@ -12595,5 +12595,40 @@
     "hasImage": true,
     "eventFingerprint": "188a0e01b780bddc30b026bc",
     "timestamp": "2026-11-30T01:03:59.663Z"
+  },
+  {
+    "messageId": 1915,
+    "text": "Five straight weeks of red ink have left institutional spot Bitcoin products facing their largest monthly liquidity drain on record. \n\nWithdrawals across the complex hit $5.78 billion through the penultimate session of November, dragging total net assets down to $71.34 billion. \n\nThe sustained pressure reflects a broader macro pivot as risk assets adjust to shifting yield environments and tighter liquidity conditions heading into year-end.\n\n#Bitcoin",
+    "hasImage": true,
+    "eventFingerprint": "159d65a4dbdd6e96097c5b5a",
+    "timestamp": "2026-11-30T10:59:18.822Z"
+  },
+  {
+    "messageId": 1916,
+    "text": "Privacy coins are finally remembering how violent short squeezes can be.\n\nZEC spiked to touch $769 following nearly $9 million in forced liquidations over a single session, catching leveraged bears completely off guard. \n\nMarket data from CoinGlass highlights another dense band of short positioning sitting near $822.50, threatening roughly $6.8 million in additional exposure if upside momentum continues. \n\nVolume and open interest remain elevated as the wider market digests the move.",
+    "hasImage": true,
+    "eventFingerprint": "f3f796c002658a6753e59535",
+    "timestamp": "2026-11-30T10:59:19.937Z"
+  },
+  {
+    "messageId": 1917,
+    "text": "3 cryptographic layers are now the standard target for long-term security infrastructure as teams race to harden networks against future threats.\n\nLayerZero is building a second hash-based prover for the Zero network. \n\nThe initiative introduces an alternative cryptographic path for post-quantum proving. \n\nBy diversifying underlying mathematical assumptions, the protocol aims to prevent single-point failures if future decryption methods advance. \n\nDevelopment is currently underway, according to reports from The Block.",
+    "hasImage": true,
+    "eventFingerprint": "f03519bd38ae637242930620",
+    "timestamp": "2026-11-30T10:59:20.997Z"
+  },
+  {
+    "messageId": 1918,
+    "text": "State regulators saw the OCC grabbing the stablecoin reins and whispered the oldest trick in the bureaucratic book: let us handle it.\n\nNew York is officially asking the Fed to carve out a path for certain issuers to return home to state oversight before a new federal rule drops in January. \n\nBecause nothing spells efficiency quite like jurisdictions fighting over who gets to watch the ledger.",
+    "hasImage": true,
+    "eventFingerprint": "b8b753b200bd8082fb789d48",
+    "timestamp": "2026-11-30T10:59:22.120Z"
+  },
+  {
+    "messageId": 1919,
+    "text": "25 basis points could shift global liquidity faster than most markets price in.\n\nBank of Japan Governor Ueda has signaled that a December rate hike remains firmly on the table as the policy rate hovers near 1.25%. \n\nHigher borrowing costs in Japan threaten to unwind the yen-funded carry trade, a perennial engine for risk asset liquidity. \n\nWhen Tokyo tightens, global leverage usually feels the squeeze. \n\n#Macro",
+    "hasImage": true,
+    "eventFingerprint": "a253e169a05837c952313edc",
+    "timestamp": "2026-11-30T10:59:23.174Z"
   }
 ]
