@@ -76910,5 +76910,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
+    "link": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
+    "summary": "The acquisition expands Uphold’s European business serving banks, brokers and fintechs that want to offer tokenized securities and other digital assets.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/408ed3165110133c7bac2891f74e905457686895-7352x5453.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-01T13:00:00.000Z",
+    "collectedAt": "2026-12-01T15:42:07.084Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f20519c78a5bdfe2d2482130",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-01T15:42:09.333Z",
+    "outcome": {
+      "event": {
+        "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
+        "fingerprint": "f20519c78a5bdfe2d2482130"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1925,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
+    "link": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Attackers converted $133 million stolen from Crédit Mutuel Arkéa into crypto, making the bank hack November’s largest crypto-linked theft.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RDHY9PBFVHEQX53A0F3SBP/robber-thief-hacker-dollar-2021.jpg",
+    "publishedAt": "2026-12-01T09:49:59.000Z",
+    "collectedAt": "2026-12-01T15:42:07.084Z",
+    "corroboratingSources": 1,
+    "fingerprint": "e9a27efb9206b466ae2031e4",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-01T15:42:10.494Z",
+    "outcome": {
+      "event": {
+        "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
+        "fingerprint": "e9a27efb9206b466ae2031e4"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1926,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Abu Dhabi Exchange to List Grayscale&#8217;s Bitcoin ETF Starting Dec. 9",
+    "link": "https://bitcoinmagazine.com/news/abu-dhabi-exchange-bitcoin-etf-gbtc",
+    "summary": "Bitcoin Magazine\n\nAbu Dhabi Exchange to List Grayscale&#8217;s Bitcoin ETF Starting Dec. 9\nThe Abu Dhabi Securities Exchange will list Grayscale's spot bitcoin ETF, GBTC, from Dec. 9 during Abu Dhabi Finance Week, with Grayscale's Ethereum Staking ETF also cleared to list.\nThis post Abu Dhabi Exchange to List Grayscale&#8217;s Bitcoin ETF Starting Dec. 9 first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/Bitcoin-Suisse-Wins-Abu-Dhabi-License-Extends-Digital-Asset-Push-into-the-UAE.jpg",
+    "publishedAt": "2026-12-01T15:40:35.000Z",
+    "collectedAt": "2026-12-01T15:42:07.084Z",
+    "corroboratingSources": 1,
+    "fingerprint": "e6e4479fd3c94be9a8a45aab",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-01T15:42:11.740Z",
+    "outcome": {
+      "event": {
+        "title": "Abu Dhabi Exchange to List Grayscale&#8217;s Bitcoin ETF Starting Dec. 9",
+        "fingerprint": "e6e4479fd3c94be9a8a45aab"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1927,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Japan Plans to Keep Bitcoin ETFs Out of Tax-Free NISA Accounts",
+    "link": "https://bitcoinmagazine.com/news/japan-bitcoin-etfs-nisa-excluded",
+    "summary": "Bitcoin Magazine\n\nJapan Plans to Keep Bitcoin ETFs Out of Tax-Free NISA Accounts\nJapan's government and ruling parties plan to keep crypto ETFs, expected to launch in 2028, out of the country's tax-free NISA investment program, Nikkei reported.\nThis post Japan Plans to Keep Bitcoin ETFs Out of Tax-Free NISA Accounts first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Japan-Plans-to-Keep-Bitcoin-ETFs-Out-of-Tax-Free-NISA-Accounts.jpg",
+    "publishedAt": "2026-12-01T13:45:00.000Z",
+    "collectedAt": "2026-12-01T15:42:07.084Z",
+    "corroboratingSources": 2,
+    "fingerprint": "7153e93a50fccfc99bc9a190",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-01T15:42:13.619Z",
+    "outcome": {
+      "event": {
+        "title": "Japan Plans to Keep Bitcoin ETFs Out of Tax-Free NISA Accounts",
+        "fingerprint": "7153e93a50fccfc99bc9a190"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1928,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Why Is Bitcoin Dropping? A Nearly 24% Rout and $5.78B in ETF Outflows",
+    "link": "https://www.newsbtc.com/bitcoin-news/why-is-bitcoin-dropping-november-etf-outflows/",
+    "summary": "Key takeaways Bitcoin traded near $59,300 in Bitfinex’s November 30 review, down 23.6% from its October close. US spot Bitcoin ETFs had recorded approximately $5.78 billion in November net outflows through November 27, about $1.27 billion more than June’s deficit. Eight consecutive outflow sessions accounted for roughly 60% of the reported November net withdrawals through November 27. BTC-denominated futures open interest fell only 0.8% between October 31 and November 28, versus a 24.1% drop in ",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-november-selloff-featured-750x422.jpg",
+    "publishedAt": "2026-12-01T02:54:29.000Z",
+    "collectedAt": "2026-12-01T15:42:07.084Z",
+    "corroboratingSources": 1,
+    "fingerprint": "5c6664c0ce7b87ba9574d7fb",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-01T15:42:15.162Z",
+    "outcome": {
+      "event": {
+        "title": "Why Is Bitcoin Dropping? A Nearly 24% Rout and $5.78B in ETF Outflows",
+        "fingerprint": "5c6664c0ce7b87ba9574d7fb"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1929,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
