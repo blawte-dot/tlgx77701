@@ -77115,5 +77115,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Uphold acquires Germany’s DLT Finance to expand tokenized securities in Europe",
+    "link": "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261",
+    "summary": "Uphold completed its acquisition of DLT Finance, gaining nine MiFID licenses and MiCA authorization to offer tokenized securities in Europe.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/mika-baumeister-Tz1k07Jl2no-unsplash-scaled.jpg",
+    "publishedAt": "2026-12-01T15:44:02.000Z",
+    "collectedAt": "2026-12-02T13:31:24.949Z",
+    "corroboratingSources": 2,
+    "fingerprint": "065f4f6ccc88931ddabc1027",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-02T13:31:27.272Z",
+    "outcome": {
+      "event": {
+        "title": "Uphold acquires Germany’s DLT Finance to expand tokenized securities in Europe",
+        "fingerprint": "065f4f6ccc88931ddabc1027"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1930,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Uphold Acquires DLT Finance to Give Banks and Brokers a Regulated Path to Bring Any Asset Onchain",
+    "link": "https://thedefiant.io/news/tradfi-and-fintech/uphold-acquires-dlt-finance-regulated-path-bring-any-asset-onchain",
+    "summary": "Uphold has completed the acquisition of DLT Finance, a Bafin-licensed German firm, adding nine MiFID investment-firm licenses and MiCA authorization to give banks, brokers and fintechs a regulated path to tokenized markets.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/edcee346ab26e34e47b7cad6c175a9db0fa18089-1200x675.png?w=800&fit=max&fm=jpg&q=70&bg=ffffff",
+    "publishedAt": "2026-12-01T20:58:15.000Z",
+    "collectedAt": "2026-12-02T13:31:24.950Z",
+    "corroboratingSources": 1,
+    "fingerprint": "87df77b109a623c6a4832cf4",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-02T13:31:28.308Z",
+    "outcome": {
+      "event": {
+        "title": "Uphold Acquires DLT Finance to Give Banks and Brokers a Regulated Path to Bring Any Asset Onchain",
+        "fingerprint": "87df77b109a623c6a4832cf4"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1931,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+    "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+    "summary": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/e6a479e8a6bf55e1ed95d1bcac3dfdd338fcd666-1159x805.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-01T22:21:42.000Z",
+    "collectedAt": "2026-12-02T13:31:24.949Z",
+    "corroboratingSources": 1,
+    "fingerprint": "22d13ef5bded3ec622f00dc1",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-02T13:31:29.350Z",
+    "outcome": {
+      "event": {
+        "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+        "fingerprint": "22d13ef5bded3ec622f00dc1"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1932,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote",
+    "link": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
+    "summary": "The Senate Banking Committee voted to send President Donald Trump's commissioner picks at the SEC to a full Senate vote.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2291186101-594x594-1.jpg",
+    "publishedAt": "2026-12-01T20:32:43.000Z",
+    "collectedAt": "2026-12-02T13:31:24.949Z",
+    "corroboratingSources": 1,
+    "fingerprint": "0618623ad80b493af33fb8ae",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-02T13:31:30.331Z",
+    "outcome": {
+      "event": {
+        "title": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote",
+        "fingerprint": "0618623ad80b493af33fb8ae"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1933,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Bitcoin Demand Is 331,000 BTC in the Red Despite Rising Whale Balances",
+    "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-demand-whale-balances/",
+    "summary": "Bitcoin whale balances are growing, but apparent demand remains deeply negative. A closer look at Coinbase wallet movements, ETF redemptions and US spot pricing shows why the recovery is still unconfirmed.",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-demand-whales-featured-750x422.jpg",
+    "publishedAt": "2026-12-02T03:50:37.000Z",
+    "collectedAt": "2026-12-02T13:31:24.949Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a762537d114a32df164bb5d6",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": true
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-02T13:31:31.392Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin Demand Is 331,000 BTC in the Red Despite Rising Whale Balances",
+        "fingerprint": "a762537d114a32df164bb5d6"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1934,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
