@@ -77320,5 +77320,200 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "NSA’s quantum security warning exposes a problem facing both banks and Bitcoin",
+    "link": "https://cryptoslate.com/nsas-quantum-security-warning-exposes-a-problem-facing-both-banks-and-bitcoin/",
+    "summary": "European banks report limited visibility into supplier plans, while Bitcoin’s draft proposals leave open how to handle older coins.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/post-quantum-upgrade-coordination.webp",
+    "publishedAt": "2026-12-03T09:50:29.000Z",
+    "collectedAt": "2026-12-03T16:15:59.479Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f09a4600d5da6efece6a4ab3",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-03T16:16:07.382Z",
+    "outcome": {
+      "event": {
+        "title": "NSA’s quantum security warning exposes a problem facing both banks and Bitcoin",
+        "fingerprint": "f09a4600d5da6efece6a4ab3"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1935,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "ApeCoin Crashes 24% After Hacker Exploits ApeChain Bug",
+    "link": "https://cryptopotato.com/apecoin-crashes-24-after-hacker-exploits-apechain-bug/",
+    "summary": "An attacker turned one APE into 268 million within a single transaction after exploiting a flaw in ApeChain's native yield mechanism.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2020/12/hack_cover.jpg",
+    "publishedAt": "2026-12-03T14:37:07.000Z",
+    "collectedAt": "2026-12-03T16:15:59.479Z",
+    "corroboratingSources": 1,
+    "fingerprint": "24ea4b6f90b2bb8da3bf18f3",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-03T16:16:20.058Z",
+    "outcome": {
+      "event": {
+        "title": "ApeCoin Crashes 24% After Hacker Exploits ApeChain Bug",
+        "fingerprint": "24ea4b6f90b2bb8da3bf18f3"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1936,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "AMBCrypto",
+    "title": "LBank Labs VP Karen Highlights AI Innovation and Security Strategy at Blockchain Life 2026",
+    "link": "https://ambcrypto.com/lbank-labs-vp-karen-highlights-ai-innovation-and-security-strategy-at-blockchain-life-2026/",
+    "summary": "As AI rewires how crypto markets operate, security infrastructure is set to become a core advantage for exchanges. They must rethink how to balance trading efficiency, security boundaries, and user authorization in an increasingly AI-driven market. At Blockchain Life 2026 on December 1, Karen, Vice President of LBank Labs, joined the panel titled “AI-Driven Markets:Continue reading \"LBank Labs VP Karen Highlights AI Innovation and Security Strategy at Blockchain Life 2026\"",
+    "image": null,
+    "publishedAt": "2026-12-03T11:05:50.000Z",
+    "collectedAt": "2026-12-03T16:15:59.479Z",
+    "corroboratingSources": 1,
+    "fingerprint": "e683f15a318375c269256aa2",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-03T16:16:33.560Z",
+    "outcome": {
+      "event": {
+        "title": "LBank Labs VP Karen Highlights AI Innovation and Security Strategy at Blockchain Life 2026",
+        "fingerprint": "e683f15a318375c269256aa2"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1937,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Decrypt",
+    "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
+    "link": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
+    "summary": "Committee votes advanced Trump’s SEC and CFTC picks, but the full Senate must confirm all four before the new Congress convenes in January—or the process resets, leaving crypto’s rulemakers short-staffed.",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/06/SecuritiesExchange_logo-gID_7.png",
+    "publishedAt": "2026-12-02T18:36:03.000Z",
+    "collectedAt": "2026-12-03T16:15:59.479Z",
+    "corroboratingSources": 1,
+    "fingerprint": "73f3b141bded78e18a21cc61",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-03T16:16:35.670Z",
+    "outcome": {
+      "event": {
+        "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
+        "fingerprint": "73f3b141bded78e18a21cc61"
+      },
+      "x": null,
+      "telegram": {
+        "error": "Gemini API error (400) on gemini-3.8-flash-lite-tts: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Developer instruction is not enabled for this model\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Bitcoin Breaks Below $57,000: Quantum Fears and a Possible 50bps Fed Hike",
+    "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-quantum-fed-rate-hike/",
+    "summary": "Bitcoin fell below $57,000 as investors weighed cryptographic security concerns and an 8.2% market-implied chance of a half-point Fed hike. The harder question is how quickly the network can adapt.",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-quantum-fed-rate-hike-featured-750x422.jpg",
+    "publishedAt": "2026-12-03T09:25:23.000Z",
+    "collectedAt": "2026-12-03T16:15:59.479Z",
+    "corroboratingSources": 1,
+    "fingerprint": "bcdb1e17ba126289ceafb2dc",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-03T16:16:37.423Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin Breaks Below $57,000: Quantum Fears and a Possible 50bps Fed Hike",
+        "fingerprint": "bcdb1e17ba126289ceafb2dc"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1938,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
