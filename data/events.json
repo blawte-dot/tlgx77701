@@ -77515,5 +77515,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "AMBCrypto",
+    "title": "Ethereum falls 7.8% as the NSA&#8217;s post-quantum warning hits crypto sentiment",
+    "link": "https://ambcrypto.com/ethereum-falls-7-8-as-the-nsas-post-quantum-warning-hits-crypto-sentiment/",
+    "summary": "Weak ETF flows, cascading long liquidations, and security concerns were behind today's sharp crypto sell-off.",
+    "image": null,
+    "publishedAt": "2026-12-04T00:00:40.000Z",
+    "collectedAt": "2026-12-04T09:05:21.693Z",
+    "corroboratingSources": 1,
+    "fingerprint": "3f9f1862d0ec6f36a87af49c",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-04T09:05:27.924Z",
+    "outcome": {
+      "event": {
+        "title": "Ethereum falls 7.8% as the NSA&#8217;s post-quantum warning hits crypto sentiment",
+        "fingerprint": "3f9f1862d0ec6f36a87af49c"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1939,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "'Crypto Is Fighting the Fed': Solana Co-Founder Calls Panic an Opportunity for Upgrades",
+    "link": "https://u.today/crypto-is-fighting-the-fed-solana-co-founder-calls-panic-an-opportunity-for-upgrades",
+    "summary": "Following U.S. AI security warnings and Cloudflare's 2027 timeline shift, Anatoly Yakovenko urges crypto custodians to accelerate key custody upgrades.",
+    "image": null,
+    "publishedAt": "2026-12-03T16:26:10.000Z",
+    "collectedAt": "2026-12-04T09:05:21.692Z",
+    "corroboratingSources": 1,
+    "fingerprint": "4e52223561211693048861a0",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-04T09:05:29.192Z",
+    "outcome": {
+      "event": {
+        "title": "'Crypto Is Fighting the Fed': Solana Co-Founder Calls Panic an Opportunity for Upgrades",
+        "fingerprint": "4e52223561211693048861a0"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1940,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Circle, Coinbase and Strategy Fall Before the US Open",
+    "link": "https://thedefiant.io/converge/markets/circle-coinbase-and-strategy-fall-before-the-us-open",
+    "summary": "Strategy fell nearly 16% before the US open. A federal warning urged faster security upgrades but did not report a break of Bitcoin’s transaction safeguards.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/dc773b1fc381f0060fe39981aa0403d63affb351-2048x1152.webp?fm=webp&q=85",
+    "publishedAt": "2026-12-03T11:03:13.000Z",
+    "collectedAt": "2026-12-04T09:05:21.693Z",
+    "corroboratingSources": 1,
+    "fingerprint": "71bcfd6f72ce324ccb84ba67",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-04T09:05:30.994Z",
+    "outcome": {
+      "event": {
+        "title": "Circle, Coinbase and Strategy Fall Before the US Open",
+        "fingerprint": "71bcfd6f72ce324ccb84ba67"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1941,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Solana’s Quantum Security Plan Targets March 2027: The Wallet Test",
+    "link": "https://www.newsbtc.com/altcoin-news/solana-quantum-security-march-2027/",
+    "summary": "Solana’s March 2027 quantum security target puts the spotlight on a difficult question: how can users secure existing assets without disrupting staking, DeFi or custody?",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/solana-quantum-security-featured-750x422.jpg",
+    "publishedAt": "2026-12-03T12:45:53.000Z",
+    "collectedAt": "2026-12-04T09:05:21.692Z",
+    "corroboratingSources": 2,
+    "fingerprint": "cd5acd666c23cde95f7c94cd",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7.5,
+    "processedAt": "2026-12-04T09:05:34.212Z",
+    "outcome": {
+      "event": {
+        "title": "Solana’s Quantum Security Plan Targets March 2027: The Wallet Test",
+        "fingerprint": "cd5acd666c23cde95f7c94cd"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1942,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+    "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+    "summary": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines for reaching 100,000 and 210,000 BTC, while maintaining its long-term bitcoin ambition.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/ca2bce4dae5116a25566d49125e6287a980ee2e8-1900x1268.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-04T04:16:22.000Z",
+    "collectedAt": "2026-12-04T09:05:21.692Z",
+    "corroboratingSources": 1,
+    "fingerprint": "2164b32d256917c93537316a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-04T09:05:37.304Z",
+    "outcome": {
+      "event": {
+        "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+        "fingerprint": "2164b32d256917c93537316a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1943,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

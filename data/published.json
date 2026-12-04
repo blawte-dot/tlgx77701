@@ -14587,5 +14587,45 @@
     "hasImage": true,
     "eventFingerprint": "bcdb1e17ba126289ceafb2dc",
     "timestamp": "2026-12-03T16:16:37.410Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1939,
+    "text": "A single sentence from national security officials was enough to rattle digital asset markets today. \n\nEthereum dropped 7.8% amid a broader crypto sell-off driven by cascading long liquidations and persistent weakness in spot ETF demand. \n\nUnderpinning the price action is a newly resurfaced warning from the NSA regarding post-quantum cryptography timelines, forcing institutional desks to re-evaluate long-term security assumptions across layer-1 networks. \n\nMarkets are currently digesting both immediate liquidity pressures and structural threat models.\n\n#Ethereum",
+    "hasImage": true,
+    "eventFingerprint": "3f9f1862d0ec6f36a87af49c",
+    "timestamp": "2026-12-04T09:05:27.908Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1940,
+    "text": "Custody standards are about to break under the pressure of incoming AI threats.\n\nSolana co-founder Anatoly Yakovenko is urging developers to treat recent macro panic and regulatory warnings as a hard deadline for infrastructure upgrades. \n\nCloudflare's projected timeline shifts have brought the urgency of post-quantum and advanced security frameworks directly into the current cycle. \n\nThe underlying message is straightforward: networks that fail to harden key management now will face systemic risks when automated security challenges arrive.",
+    "hasImage": true,
+    "eventFingerprint": "4e52223561211693048861a0",
+    "timestamp": "2026-12-04T09:05:29.177Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1941,
+    "text": "A federal cybersecurity warning just triggered a sharp pre-market selloff across crypto equities. ⚠️\n\nMicroStrategy shares dropped nearly 16% ahead of the opening bell following regulatory alerts urging faster infrastructure security upgrades. \n\nMarket data shows the advisory highlighted potential vulnerabilities rather than any actual compromise of underlying Bitcoin transaction safeguards. \n\nEquity pressure spilled over into related names as traders weighed the broader operational impact of heightened compliance demands.\n\n#Bitcoin",
+    "hasImage": true,
+    "eventFingerprint": "71bcfd6f72ce324ccb84ba67",
+    "timestamp": "2026-12-04T09:05:30.980Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1942,
+    "text": "Most blockchains assume quantum computers are a distant theoretical threat, but Solana just put a hard expiration date on that complacency. \n\nThe network is targeting March 2027 to implement quantum-resistant security measures, starting with wallet testing. \n\nThe real test won't be writing the cryptography. It will be upgrading millions of active staking positions, DeFi smart contracts, and institutional custody vaults without breaking the chain or locking users out of their funds. \n\nThat gives developers roughly three years to solve a migration problem the entire industry has largely ignored. \n\n#Solana",
+    "hasImage": true,
+    "eventFingerprint": "cd5acd666c23cde95f7c94cd",
+    "timestamp": "2026-12-04T09:05:34.196Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1943,
+    "text": "Corporate treasury strategies are shifting under pressure as market conditions evolve.\n\nJapan's Metaplanet is reviewing its capital allocation, with unconfirmed reports suggesting the firm could liquidate up to 6,600 bitcoin worth roughly $400 million to fund share buybacks and fresh investments. \n\nThe company has simultaneously dropped its firm deadlines for reaching 100,000 and 210,000 BTC, though management maintains its long-term accumulation goals. \n\nSource: CoinDesk",
+    "hasImage": true,
+    "eventFingerprint": "2164b32d256917c93537316a",
+    "timestamp": "2026-12-04T09:05:37.288Z"
   }
 ]
