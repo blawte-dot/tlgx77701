@@ -14627,5 +14627,45 @@
     "hasImage": true,
     "eventFingerprint": "2164b32d256917c93537316a",
     "timestamp": "2026-12-04T09:05:37.288Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1944,
+    "text": "Labor market cracks are finally showing, but the Federal Reserve is unlikely to care. \n\nNovember data shows the US economy shed 6,000 jobs, a stark reversal from previous expectations. \n\nSticky inflation remains the central bank's primary fixation. \n\nTraders are pricing in a rate hike for next week regardless of the cooling employment figures. \n\nRisk assets face a delicate balance as tightening monetary policy collides with a contracting job market.",
+    "hasImage": true,
+    "eventFingerprint": "03b2e2dae01d58673ba8ec88",
+    "timestamp": "2026-12-04T18:40:49.788Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1945,
+    "text": "A billion-dollar margin wipeout rarely comes with just one catalyst. \n\nMarkets are weighing a heavy wave of leveraged long liquidations alongside renewed chatter over quantum computing threats to cryptographic security. \n\nWhile researchers continue advancing post-quantum defense standards, older networks face theoretical long-term timelines for actual vulnerability. \n\nYet panic selling has a history of mispricing near-term risk against distant technological milestones. \n\nPrice action remains anchored to macroeconomic liquidity rather than immediate quantum breakthroughs, leaving market participants to assess whether the flush has cleared speculative excess.\n\n#Bitcoin",
+    "hasImage": true,
+    "eventFingerprint": "3a9a5432739aabf98e6c81f8",
+    "timestamp": "2026-12-04T18:40:56.573Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1946,
+    "text": "Liquidity is vanishing fast.\n\nBitcoin just broke below $50,000 for the first time since August 2024, triggering a sharp wave of liquidations across derivatives markets. \n\nA brutal convergence of macro pressures is driving the move: a weaker-than-expected jobs report, a broader tech and AI stock selloff, and renewed market anxiety surrounding quantum security timelines. \n\nSpreads are widening and volatility is surging across major exchanges. Risk assets are under heavy pressure heading into the weekend.",
+    "hasImage": true,
+    "eventFingerprint": "3afba03229b78f8a70cf1f96",
+    "timestamp": "2026-12-04T18:41:02.842Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1947,
+    "text": "Washington is drawing a hard line around what the public can bet on.\n\nThe CFTC just finalized new rules for prediction markets, establishing clear federal authority to ban event contracts tied to war, terrorism, and gaming if they violate the public interest. \n\nThe derivatives watchdog has steadily ramped up oversight of event-based derivatives as volume surges. \n\nUnder the new framework, the agency can step in to prohibit contracts deemed detrimental to national security or civic integrity, adding a layer of regulatory friction for platforms offering political and geopolitical wagering.",
+    "hasImage": true,
+    "eventFingerprint": "df75121d09c4d759cf038128",
+    "timestamp": "2026-12-04T18:41:14.473Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1948,
+    "text": "The quantum threat to blockchain security is no longer theoretical.\n\nRipple is accelerating its roadmap to make XRP \"quantum-safe,\" aiming to preemptively defend against future computing power capable of breaking current cryptographic standards.\n\nThe initiative comes as broader industry infrastructure begins a transition toward post-quantum encryption protocols. CEO Brad Garlinghouse confirmed the firm is prioritizing these upgrades to maintain long-term network integrity. \n\nWhile the industry transition remains in the early stages, Ripple’s move signals a shift toward hardening assets against future-proof security risks.",
+    "hasImage": true,
+    "eventFingerprint": "28039147a5f46a8cf8cca562",
+    "timestamp": "2026-12-04T18:41:23.648Z"
   }
 ]

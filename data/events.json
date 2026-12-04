@@ -77720,5 +77720,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+    "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90WCQNY4FP03NA18BA0DV80/us-unemployment-index-us-jobs.jpg",
+    "publishedAt": "2026-12-04T17:18:57.000Z",
+    "collectedAt": "2026-12-04T18:40:47.657Z",
+    "corroboratingSources": 1,
+    "fingerprint": "03b2e2dae01d58673ba8ec88",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-04T18:40:49.802Z",
+    "outcome": {
+      "event": {
+        "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+        "fingerprint": "03b2e2dae01d58673ba8ec88"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1944,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "AMBCrypto",
+    "title": "Bitcoin&#8217;s $1B liquidation sweep: Is quantum FUD offering a buying opportunity?",
+    "link": "https://ambcrypto.com/bitcoins-1b-liquidation-sweep-is-quantum-fud-offering-a-buying-opportunity/",
+    "summary": "Bitcoin's $1 billion liquidation event raises questions about whether quantum FUD marks a deeper market correction or a potential buying opportunity as post-quantum security advances.",
+    "image": null,
+    "publishedAt": "2026-12-04T11:00:47.000Z",
+    "collectedAt": "2026-12-04T18:40:47.658Z",
+    "corroboratingSources": 1,
+    "fingerprint": "3a9a5432739aabf98e6c81f8",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-04T18:40:56.590Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin&#8217;s $1B liquidation sweep: Is quantum FUD offering a buying opportunity?",
+        "fingerprint": "3a9a5432739aabf98e6c81f8"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1945,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Bitcoin Price Crashes Below $50,000 for First Time Since 2024",
+    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-below-50000",
+    "summary": "Bitcoin Magazine\n\nBitcoin Price Crashes Below $50,000 for First Time Since 2024\nThe bitcoin price fell below $50,000 on Friday afternoon for the first time since August 2024, as quantum security fears, an AI stock selloff and a weak jobs report hit markets.\nThis post Bitcoin Price Crashes Below $50,000 for First Time Since 2024 first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Crashes-Below-50000-for-First-Time-Since-2024.jpg",
+    "publishedAt": "2026-12-04T18:13:21.000Z",
+    "collectedAt": "2026-12-04T18:40:47.657Z",
+    "corroboratingSources": 2,
+    "fingerprint": "3afba03229b78f8a70cf1f96",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7.5,
+    "processedAt": "2026-12-04T18:41:02.854Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin Price Crashes Below $50,000 for First Time Since 2024",
+        "fingerprint": "3afba03229b78f8a70cf1f96"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1946,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+    "link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+    "summary": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/4fa4a2a8d5048a9e3deb5174673798ba2a1f3b71-4486x2523.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-04T17:11:04.000Z",
+    "collectedAt": "2026-12-04T18:40:47.657Z",
+    "corroboratingSources": 1,
+    "fingerprint": "df75121d09c4d759cf038128",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-04T18:41:14.488Z",
+    "outcome": {
+      "event": {
+        "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+        "fingerprint": "df75121d09c4d759cf038128"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1947,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
+    "summary": "Ripple is bringing forward its quantum security plans as blockchains and exchanges prepare to replace some cryptographic systems.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-21.png",
+    "publishedAt": "2026-12-04T13:59:19.000Z",
+    "collectedAt": "2026-12-04T18:40:47.657Z",
+    "corroboratingSources": 1,
+    "fingerprint": "28039147a5f46a8cf8cca562",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-04T18:41:23.661Z",
+    "outcome": {
+      "event": {
+        "title": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
+        "fingerprint": "28039147a5f46a8cf8cca562"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1948,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
