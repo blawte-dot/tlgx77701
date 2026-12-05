@@ -78163,5 +78163,243 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "AI spending boom breaks dot-com bubble record with a familiar risk hiding in corporate balance sheets",
+    "link": "https://cryptoslate.com/ai-boom-dot-com-lessons/",
+    "summary": "During December 1999, the Federal Reserve Bank of New York pushed roughly $20 billion in physical currency into circulation, setting a single-month record as commercial banks packed their vaults ahead of New Year&#039;s weekend. Financial executives feared anxious depositors might rush to withdraw cash because nobody knew for certain whether older banking software, originally coded…\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Cataly",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/server-rack-hourglass.webp",
+    "publishedAt": "2026-12-05T08:40:41.000Z",
+    "collectedAt": "2026-12-05T10:08:07.222Z",
+    "corroboratingSources": 1,
+    "fingerprint": "2ee17d6c2a7b46be6e9f93fd",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-05T10:08:10.043Z",
+    "outcome": {
+      "event": {
+        "title": "AI spending boom breaks dot-com bubble record with a familiar risk hiding in corporate balance sheets",
+        "fingerprint": "2ee17d6c2a7b46be6e9f93fd"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1954,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "market_move",
+    "source": "CoinGecko",
+    "title": "BTC down 11.4% in 24h",
+    "link": null,
+    "summary": "BTC is trading at $44,640, down 11.4% over the last 24 hours.",
+    "image": null,
+    "publishedAt": "2026-12-05T10:08:07.235Z",
+    "collectedAt": "2026-12-05T10:08:07.235Z",
+    "meta": {
+      "id": "bitcoin",
+      "symbol": "BTC",
+      "price": 44640,
+      "change24h": -11.4256,
+      "marketCap": 898161642172,
+      "sparkline": [
+        50444.818595899655,
+        51187.205025197705,
+        51064.239075645244,
+        51928.98761960176,
+        51907.74212764771,
+        51469.483648037494,
+        51108.351297018206,
+        50687.3197393676,
+        50140.37328511337,
+        48966.90668712783,
+        48710.967712354446,
+        48711.403255903206,
+        48011.2678399819,
+        45979.271231600294,
+        45365.091642428415,
+        44029.00776370961,
+        43303.28908154661,
+        43945.46051165164,
+        44089.95311513829,
+        44511.13184589132,
+        44245.42260390061,
+        44911.75260013934,
+        44804.58082389229,
+        45130.182737465795
+      ]
+    },
+    "corroboratingSources": 1,
+    "fingerprint": "3bc2be88b51c4d441d96b96d",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-05T10:08:20.105Z",
+    "outcome": {
+      "event": {
+        "title": "BTC down 11.4% in 24h",
+        "fingerprint": "3bc2be88b51c4d441d96b96d"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1955,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+    "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+    "summary": "Fidelity has filed for two new exchange-traded funds with the SEC — one tracking NEAR and the other tracking Hyperliquid.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1341548354-170667a.jpg",
+    "publishedAt": "2026-12-04T21:46:45.000Z",
+    "collectedAt": "2026-12-05T10:08:07.222Z",
+    "corroboratingSources": 1,
+    "fingerprint": "e27a73a7a1def1e2d7ebd6a3",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-05T10:08:21.841Z",
+    "outcome": {
+      "event": {
+        "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+        "fingerprint": "e27a73a7a1def1e2d7ebd6a3"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1956,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+    "link": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+    "summary": "Democrats are urging the Trump administration’s top banking regulator to consider revoking World Liberty Financial’s bank charter.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2294598329-594x594-1.jpg",
+    "publishedAt": "2026-12-04T20:37:43.000Z",
+    "collectedAt": "2026-12-05T10:08:07.222Z",
+    "corroboratingSources": 1,
+    "fingerprint": "e4663d8ef9590117264ca8ec",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-05T10:08:23.044Z",
+    "outcome": {
+      "event": {
+        "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+        "fingerprint": "e4663d8ef9590117264ca8ec"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1957,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
+    "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+    "summary": "The bitcoin ETFs witnessed one of the highest trading days in their history, generating over $10 billion in volume.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1917725893-scaled-e1796383195675.jpg",
+    "publishedAt": "2026-12-04T11:31:59.000Z",
+    "collectedAt": "2026-12-05T10:08:07.222Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f4f208fe39b84b705e7d4691",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-05T10:08:24.630Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
+        "fingerprint": "f4f208fe39b84b705e7d4691"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1958,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
