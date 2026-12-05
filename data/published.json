@@ -14667,5 +14667,45 @@
     "hasImage": true,
     "eventFingerprint": "28039147a5f46a8cf8cca562",
     "timestamp": "2026-12-04T18:41:23.648Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1949,
+    "text": "The regulatory wall separating crypto native firms from traditional banking is beginning to thin.\n\nKraken parent company Payward has cleared a critical hurdle in its pursuit of a U.S. crypto trust bank charter. If finalized, this status would allow the firm to offer federally regulated custody services directly to both institutional and retail clients.\n\nThis represents a significant expansion for the exchange, moving it beyond standard trading services and into the realm of formal financial institution status. \n\nThe move aims to provide a bridge for institutional players who have historically been hesitant to custody digital assets with non-bank entities. Approval would place Kraken in an elite tier of crypto firms operating under a specialized regulatory framework, potentially setting a precedent for how the U.S. treats digital asset custody moving forward.",
+    "hasImage": true,
+    "eventFingerprint": "683641dec724a8f923ab16ea",
+    "timestamp": "2026-12-05T01:30:25.611Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1950,
+    "text": "Quantum threats to Bitcoin are driving headlines, but the reality of institutional infrastructure tells a different story.\n\nA recent analysis of 97 major retail banking login hosts revealed that only 52 have implemented hybrid key exchange protocols. This security update is designed to bolster transit encryption against future quantum-decryption threats.\n\nCrucially, this has no bearing on Bitcoin’s core security model.\n\nThe hybrid key exchange protects data in transit—how you log in to your bank website. Bitcoin’s vulnerability, by contrast, lies in its spending signatures—the elliptic curve cryptography used to authorize transactions. \n\nUpgrading a web server's TLS configuration is a standard, routine update. Replacing Bitcoin’s signature scheme, however, would require a fundamental network upgrade. \n\nBanking sectors are preparing for quantum-ready encryption at the login gate, but the underlying challenge for decentralized ledgers remains a distinct, long-term cryptographic hurdle.",
+    "hasImage": true,
+    "eventFingerprint": "c074184472792bdab92a73c2",
+    "timestamp": "2026-12-05T01:30:31.219Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1951,
+    "text": "Liquidity is evaporating as Bitcoin’s support levels crumble.\n\nBTC is currently trading at $44,062, marking a sharp 16.8% decline over the last 24 hours according to CoinGecko data. \n\nThe move follows a sudden surge in sell-side pressure that caught many leveraged long positions off guard. Open interest is retracting rapidly as liquidations cascade through the derivatives market. \n\nWe are seeing a significant repricing event. Market participants are now closely monitoring whether $44k acts as a floor or if further capitulation is required to flush out remaining over-leveraged sentiment. 📉",
+    "hasImage": true,
+    "eventFingerprint": "97dce47b11215dca3a03f5cb",
+    "timestamp": "2026-12-05T01:30:35.132Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1952,
+    "text": "Bitcoin has broken below $49,000 for the first time since February.\n\nThe move marks a significant shift in market structure as selling pressure intensifies. Bitcoin hit a low of $48,900 amid a broader risk-off sentiment.\n\nOver $970 million in leveraged positions have been wiped out across the crypto market in the last 24 hours. The rapid cascade of liquidations is compounding volatility, leaving traders struggling to find support levels.\n\nMarket participants are currently weighing global macro concerns alongside reports of increased geopolitical uncertainty. Liquidity remains thin, amplifying price swings as the market tests levels not seen in six months.",
+    "hasImage": true,
+    "eventFingerprint": "143c992266ffa03d5029491b",
+    "timestamp": "2026-12-05T01:30:39.662Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1953,
+    "text": "Public filings vs. private reality: a discrepancy at Trump Media.\n\nTrump Media twice identified crypto bank Anchorage Digital as the custodian for its bitcoin holdings in official SEC filings. \n\nAnchorage has now publicly refuted these claims, stating it never provided any custody services to the company. \n\nThe origin of the conflicting information remains unclear, but the denial highlights a significant breakdown in corporate reporting regarding the firm's digital asset operations. ⚠️",
+    "hasImage": true,
+    "eventFingerprint": "20824eade5e92997b46f33de",
+    "timestamp": "2026-12-05T01:30:40.706Z"
   }
 ]
