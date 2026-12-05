@@ -78401,5 +78401,243 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "XRP Bulls Hit Hard With $64 Million Liquidations Amid AI and Quantum Computing Fears",
+    "link": "https://u.today/xrp-bulls-hit-hard-with-64-million-liquidations-amid-ai-and-quantum-computing-fears",
+    "summary": "XRP liquidations reached $64 million over 24 hours, with long positions accounting for nearly 90% of the total.",
+    "image": null,
+    "publishedAt": "2026-12-05T18:30:38.000Z",
+    "collectedAt": "2026-12-05T19:02:57.585Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f01f5fc959378fb7da3c21f3",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-05T19:03:00.492Z",
+    "outcome": {
+      "event": {
+        "title": "XRP Bulls Hit Hard With $64 Million Liquidations Amid AI and Quantum Computing Fears",
+        "fingerprint": "f01f5fc959378fb7da3c21f3"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1959,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Binance announces post-quantum upgrade for blockchain security",
+    "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6GEN8GP66RSSXHPQAF0HADV/binance-searchlight.jpg",
+    "publishedAt": "2026-12-05T14:23:00.000Z",
+    "collectedAt": "2026-12-05T19:02:57.585Z",
+    "corroboratingSources": 1,
+    "fingerprint": "bce3635f8acbde2580b8438a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-05T19:03:03.884Z",
+    "outcome": {
+      "event": {
+        "title": "Binance announces post-quantum upgrade for blockchain security",
+        "fingerprint": "bce3635f8acbde2580b8438a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1960,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Bitcoin’s quantum threat could expose a hidden weakness in BlackRock’s $38 billion ETF",
+    "link": "https://cryptoslate.com/bitcoins-quantum-threat-could-expose-a-hidden-weakness-in-blackrocks-38-billion-etf/",
+    "summary": "BlackRock’s IBIT finished the Dec. 3 sell-off near its net asset value, while a future security upgrade could test share redemptions and force a choice between competing chains.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-etf-market-risk.webp",
+    "publishedAt": "2026-12-05T10:10:21.000Z",
+    "collectedAt": "2026-12-05T19:02:57.585Z",
+    "corroboratingSources": 1,
+    "fingerprint": "39674bad53258b46a2c42359",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-05T19:03:05.021Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin’s quantum threat could expose a hidden weakness in BlackRock’s $38 billion ETF",
+        "fingerprint": "39674bad53258b46a2c42359"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1961,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "market_move",
+    "source": "CoinGecko",
+    "title": "BTC down 11.2% in 24h",
+    "link": null,
+    "summary": "BTC is trading at $43,516, down 11.2% over the last 24 hours.",
+    "image": null,
+    "publishedAt": "2026-12-05T19:02:57.594Z",
+    "collectedAt": "2026-12-05T19:02:57.594Z",
+    "meta": {
+      "id": "bitcoin",
+      "symbol": "BTC",
+      "price": 43516,
+      "change24h": -11.21622,
+      "marketCap": 875546741952,
+      "sparkline": [
+        48966.90668712783,
+        48710.967712354446,
+        48711.403255903206,
+        48011.2678399819,
+        45979.271231600294,
+        45365.091642428415,
+        44029.00776370961,
+        43303.28908154661,
+        43945.46051165164,
+        44089.95311513829,
+        44511.13184589132,
+        44245.42260390061,
+        44911.75260013934,
+        44804.58082389229,
+        45130.182737465795,
+        44333.700065386256,
+        44035.55941371447,
+        43379.14290815659,
+        41334.39356005392,
+        42239.70460452638,
+        42899.35081979971,
+        42218.46842962091,
+        43296.31635148629,
+        44362.52145378093
+      ]
+    },
+    "corroboratingSources": 1,
+    "fingerprint": "20723bb7a1455fefc492d2ed",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-05T19:03:06.985Z",
+    "outcome": {
+      "event": {
+        "title": "BTC down 11.2% in 24h",
+        "fingerprint": "20723bb7a1455fefc492d2ed"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1962,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+    "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+    "summary": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2291185106.jpg",
+    "publishedAt": "2026-12-05T16:46:36.000Z",
+    "collectedAt": "2026-12-05T19:02:57.585Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b9965510c6b2af54db4d23a7",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-05T19:03:08.855Z",
+    "outcome": {
+      "event": {
+        "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+        "fingerprint": "b9965510c6b2af54db4d23a7"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1963,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

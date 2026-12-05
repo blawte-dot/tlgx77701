@@ -12903,5 +12903,40 @@
     "hasImage": true,
     "eventFingerprint": "f4f208fe39b84b705e7d4691",
     "timestamp": "2026-12-05T10:08:24.604Z"
+  },
+  {
+    "messageId": 1959,
+    "text": "XRP long holders just absorbed a $64 million hit as leverage evaporated in a sudden market flush.\n\nData from the last 24 hours shows that bullish bets accounted for nearly 90% of total liquidations. The aggressive sell-off follows a wave of market anxiety tethered to speculative fears surrounding AI-driven volatility and the perceived threat of quantum computing to existing blockchain cryptography.\n\nWhile the broader crypto market remains sensitive to macro sentiment, XRP’s specific price action highlights the fragility of over-leveraged positions during periods of high uncertainty. \n\nThe volatility serves as a blunt reminder: leverage functions as a double-edged sword, regardless of the underlying narrative.",
+    "hasImage": true,
+    "eventFingerprint": "f01f5fc959378fb7da3c21f3",
+    "timestamp": "2026-12-05T19:03:00.472Z"
+  },
+  {
+    "messageId": 1960,
+    "text": "Binance is moving to fortify its infrastructure against future quantum computing threats.\n\nThe exchange announced a new initiative to upgrade its blockchain security protocols, centered on a transition to post-quantum cryptography. \n\nThe strategy includes a mandatory migration of cold-wallet assets to new, quantum-resistant standards. Binance has committed at least $10 million to fund the necessary research and development for this security overhaul. \n\nThis move follows growing industry concerns regarding the theoretical ability of quantum processors to eventually compromise current encryption methods used across the digital asset space.",
+    "hasImage": true,
+    "eventFingerprint": "bce3635f8acbde2580b8438a",
+    "timestamp": "2026-12-05T19:03:03.866Z"
+  },
+  {
+    "messageId": 1961,
+    "text": "A looming cryptographic hurdle is casting doubt on the long-term stability of institutional Bitcoin holdings.\n\nWhile BlackRock’s IBIT ETF recently weathered a heavy sell-off near its net asset value, analysts are flagging a structural vulnerability: the quantum threat.\n\nFuture security upgrades—intended to protect the network from quantum-computing advancements—could force a critical choice between competing chains. \n\nIf such a transition is required, it risks disrupting the redemption mechanisms that institutional investors rely on for liquidity. For now, the threat remains theoretical, but the technical debt of legacy systems is becoming a central point of discussion for large-scale holders. ⚠️",
+    "hasImage": true,
+    "eventFingerprint": "39674bad53258b46a2c42359",
+    "timestamp": "2026-12-05T19:03:05.001Z"
+  },
+  {
+    "messageId": 1962,
+    "text": "Bitcoin is currently shedding $5,500 in value, marking an 11.2% slide over the last 24 hours.\n\nWith BTC now trading at $43,516, the momentum has shifted sharply to the downside. The sell-off has wiped out significant gains from the week's consolidation.\n\nAre you treating this volatility as a standard structural retest or a sign of deeper exhaustion in the current trend?",
+    "hasImage": true,
+    "eventFingerprint": "20723bb7a1455fefc492d2ed",
+    "timestamp": "2026-12-05T19:03:06.966Z"
+  },
+  {
+    "messageId": 1963,
+    "text": "Kraken is officially moving into the banking sector.\n\nParent company Payward has secured conditional approval from the Office of the Comptroller of the Currency (OCC) to establish a national trust bank. \n\nThe move represents a major bridge between legacy finance and digital assets, though it faces friction. The Bank Policy Institute, which represents major commercial banks, filed a formal objection in June, arguing against the application.\n\nRegulatory hurdles remain, but the approval marks a significant shift in Kraken's operational scope. \n\n#Crypto",
+    "hasImage": true,
+    "eventFingerprint": "b9965510c6b2af54db4d23a7",
+    "timestamp": "2026-12-05T19:03:08.832Z"
   }
 ]
