@@ -79049,5 +79049,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Payward wins conditional OCC approval for US national trust bank",
+    "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95TT3FWP2QCF2ASF83GESQJ/hi-cryptocom-is-granted-conditional-approval-for-bank-trust-charter1.jpg",
+    "publishedAt": "2026-12-06T14:08:00.000Z",
+    "collectedAt": "2026-12-06T18:29:59.553Z",
+    "corroboratingSources": 2,
+    "fingerprint": "4fa82cd7bb2bd434b79bed3f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-06T18:30:01.782Z",
+    "outcome": {
+      "event": {
+        "title": "Payward wins conditional OCC approval for US national trust bank",
+        "fingerprint": "4fa82cd7bb2bd434b79bed3f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1974,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Will XRP Recover? $20.5 Million Debt Cut Eases Liquidation Risk",
+    "link": "https://www.newsbtc.com/altcoin-news/will-xrp-recover-maple-loans/",
+    "summary": "A borrower cut its XRP-backed debt at Maple Finance by $20.5 million. Our analysis explains how that changes liquidation risk and what XRP needs to recover.",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/xrp-debt-liquidation-risk-cover-750x422.jpg",
+    "publishedAt": "2026-12-06T18:17:18.000Z",
+    "collectedAt": "2026-12-06T18:29:59.554Z",
+    "corroboratingSources": 1,
+    "fingerprint": "000a6d41ef40aa46375f88f7",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-06T18:30:03.415Z",
+    "outcome": {
+      "event": {
+        "title": "Will XRP Recover? $20.5 Million Debt Cut Eases Liquidation Risk",
+        "fingerprint": "000a6d41ef40aa46375f88f7"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1975,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+    "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Regulations went into effect last December to address concerns about children’s health.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95F0MX1166SFQPZ12FXWFD1/judge-hammer-regulation-court-law-judgment-australia.jpg",
+    "publishedAt": "2026-12-06T10:40:00.000Z",
+    "collectedAt": "2026-12-06T18:29:59.553Z",
+    "corroboratingSources": 1,
+    "fingerprint": "7c95e02add3b06fa0436d1d4",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-06T18:30:39.816Z",
+    "outcome": {
+      "event": {
+        "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+        "fingerprint": "7c95e02add3b06fa0436d1d4"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1976,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Bitcoin options imply a $12,000 range for Friday’s post-Fed expiry",
+    "link": "https://cryptoslate.com/bitcoin-options-imply-a-12000-range-for-fridays-post-fed-expiry/",
+    "summary": "A model using Derive prices puts Friday’s settlement range at $38,848 to $50,512, with expiry after both the Fed decision and CPI.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-rebound-volatility.webp",
+    "publishedAt": "2026-12-06T15:10:12.000Z",
+    "collectedAt": "2026-12-06T18:29:59.554Z",
+    "corroboratingSources": 1,
+    "fingerprint": "64fa8cf498580504cd953561",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-06T18:30:40.833Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin options imply a $12,000 range for Friday’s post-Fed expiry",
+        "fingerprint": "64fa8cf498580504cd953561"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1977,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Robert Kiyosaki Says He Sold All His Crypto Over AI Hacking Fears",
+    "link": "https://www.newsbtc.com/bitcoin-news/robert-kiyosaki-sells-crypto-ai-fears/",
+    "summary": "Robert Kiyosaki says he has exited crypto over AI hacking fears. We look at his earlier Bitcoin sale, the latest crash and what researchers actually found.",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/robert-kiyosaki-crypto-ai-fears-featured-750x422.jpg",
+    "publishedAt": "2026-12-06T11:42:28.000Z",
+    "collectedAt": "2026-12-06T18:29:59.554Z",
+    "corroboratingSources": 1,
+    "fingerprint": "102975500ce4f67af11b35dc",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-06T18:31:12.809Z",
+    "outcome": {
+      "event": {
+        "title": "Robert Kiyosaki Says He Sold All His Crypto Over AI Hacking Fears",
+        "fingerprint": "102975500ce4f67af11b35dc"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1978,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

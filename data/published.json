@@ -14867,5 +14867,45 @@
     "hasImage": true,
     "eventFingerprint": "3335371be45c2bf9ce705d41",
     "timestamp": "2026-12-06T09:51:26.054Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1974,
+    "text": "The regulatory wall between crypto and traditional banking is thinning.\n\nPayward—the parent company of Kraken—has secured conditional approval from the Office of the Comptroller of the Currency (OCC) to establish a national trust bank. \n\nThis is a significant shift in the U.S. institutional landscape. By moving toward a federally regulated trust charter, the firm is positioning itself to bypass the fragmented state-by-state money transmitter licensing process. \n\nFor the broader market, this signals a path toward bank-level custody standards under federal oversight. It effectively bridges the gap for institutional capital that requires the safety and regulatory clarity of a national bank charter before entering the digital asset space.\n\nWhile the approval remains conditional, it marks a rare win for crypto-native firms attempting to integrate directly into the legacy banking infrastructure. We are watching to see how this impacts future custody competition.\n\n#Crypto",
+    "hasImage": true,
+    "eventFingerprint": "4fa82cd7bb2bd434b79bed3f",
+    "timestamp": "2026-12-06T18:30:01.771Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1975,
+    "text": "XRP holders face a critical threshold as leverage unwinds.\n\nA major borrower on Maple Finance has slashed its XRP-backed debt position by $20.5 million. This aggressive deleveraging significantly lowers the immediate risk of a forced liquidation cascade, which had been a looming concern for market stability.\n\nBy clearing this debt, the borrower has effectively bought breathing room for the asset, reducing the likelihood of sudden, protocol-driven sell pressure. \n\nHowever, the path to recovery remains tethered to broader market liquidity and structural resistance levels. Lower liquidation risk is a necessary foundation, but sustained upward momentum will require a decisive break above current overhead supply. \n\nThe immediate danger of a cascading long squeeze has diminished, shifting the focus back to baseline demand.",
+    "hasImage": true,
+    "eventFingerprint": "000a6d41ef40aa46375f88f7",
+    "timestamp": "2026-12-06T18:30:03.406Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1976,
+    "text": "Australia’s legislative crackdown on digital social interaction is forcing a massive shift in big tech compliance.\n\nMeta has confirmed the deletion of 1.5 million teen accounts following the enforcement of Australia’s new social media ban. The regulations, which officially took effect last December, were implemented by the government to address mounting concerns regarding the impact of social platforms on children’s mental health.\n\nThe move marks a significant escalation in how global platforms manage user access in restricted jurisdictions. While the deletions are currently localized to Australia, they underscore the growing friction between regulatory mandates and the user-retention models of major social media conglomerates.",
+    "hasImage": true,
+    "eventFingerprint": "7c95e02add3b06fa0436d1d4",
+    "timestamp": "2026-12-06T18:30:39.801Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1977,
+    "text": "Bitcoin volatility is set to reach a fever pitch this Friday.\n\nOptions data from Derive suggests a massive $12,000 range for this week’s expiry, placing the potential settlement window between $38,848 and $50,512.\n\nThe heightened uncertainty aligns with a high-stakes calendar, as the expiry follows both the Federal Reserve’s interest rate decision and the latest CPI print. \n\nMarket participants are bracing for the combined impact of macro shifts on BTC liquidity. Expect amplified swings as traders position for the post-Fed landscape.",
+    "hasImage": true,
+    "eventFingerprint": "64fa8cf498580504cd953561",
+    "timestamp": "2026-12-06T18:30:40.820Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1978,
+    "text": "Robert Kiyosaki has exited his crypto positions, citing the potential for AI-driven cyberattacks to compromise the ecosystem.\n\nThe author of \"Rich Dad Poor Dad\" claims that the risk of advanced AI hacking is sufficient to warrant a full liquidation. This follows his previous public comments regarding earlier Bitcoin sales and his long-standing criticism of traditional monetary policy.\n\nWhile Kiyosaki frames the move as a security precaution, cybersecurity researchers remain divided on the specific threat vector. While AI is undeniably evolving as a tool for malicious actors, there is no evidence to suggest a systemic vulnerability that threatens the fundamental integrity of established decentralized networks.\n\nThe current market volatility continues to be driven by broader macroeconomic shifts rather than individual retail exits.",
+    "hasImage": true,
+    "eventFingerprint": "102975500ce4f67af11b35dc",
+    "timestamp": "2026-12-06T18:31:12.794Z"
   }
 ]
