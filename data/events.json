@@ -78844,5 +78844,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "BlackRock&#8217;s Bitcoin ETF shrank 16.5 times faster than its gold fund during November&#8217;s selloff",
+    "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-lost-129m-shares-in-a-month-as-gold-held-on/",
+    "summary": "Both Bitcoin and gold experienced selloffs throughout November, leaving investors in two of Wall Street&#039;s flagship commodity funds nursing pretty painful paper losses. By the final trading session of the month, each share of BlackRock&#039;s iShares Bitcoin Trust ETF (IBIT) traded for 24% less than four weeks earlier, while shares of its iShares Gold Trust,…\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-gold-share-ledgers.webp",
+    "publishedAt": "2026-12-06T08:40:52.000Z",
+    "collectedAt": "2026-12-06T09:51:16.512Z",
+    "corroboratingSources": 1,
+    "fingerprint": "28649ffba24e99597972ee2f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-06T09:51:19.487Z",
+    "outcome": {
+      "event": {
+        "title": "BlackRock&#8217;s Bitcoin ETF shrank 16.5 times faster than its gold fund during November&#8217;s selloff",
+        "fingerprint": "28649ffba24e99597972ee2f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1969,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "XRP Ledger Strengthens Network Security With New 3.5.0 Software Release",
+    "link": "https://u.today/xrp-ledger-strengthens-network-security-with-new-350-software-release",
+    "summary": "XRP Ledger releases version 3.5.0 with major security hardening and performance fixes.",
+    "image": null,
+    "publishedAt": "2026-12-05T10:00:00.000Z",
+    "collectedAt": "2026-12-06T09:51:16.512Z",
+    "corroboratingSources": 1,
+    "fingerprint": "872a4ae283471c6e02754d0a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-06T09:51:21.630Z",
+    "outcome": {
+      "event": {
+        "title": "XRP Ledger Strengthens Network Security With New 3.5.0 Software Release",
+        "fingerprint": "872a4ae283471c6e02754d0a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1970,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Shiba Inu (SHIB) Crosses Historic 1 Trillion Threshold in Exchange Outflows",
+    "link": "https://u.today/shiba-inu-shib-crosses-historic-1-trillion-threshold-in-exchange-outflows",
+    "summary": "Shiba Inu records unusual exchange outflows exceeding 1 trillion SHIB in 24 hours, but weak whale accumulation and bearish technical indicators suggest the token remains under pressure.",
+    "image": null,
+    "publishedAt": "2026-12-06T09:15:00.000Z",
+    "collectedAt": "2026-12-06T09:51:16.512Z",
+    "corroboratingSources": 1,
+    "fingerprint": "364295980fb4d8722753a215",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 5,
+    "processedAt": "2026-12-06T09:51:23.075Z",
+    "outcome": {
+      "event": {
+        "title": "Shiba Inu (SHIB) Crosses Historic 1 Trillion Threshold in Exchange Outflows",
+        "fingerprint": "364295980fb4d8722753a215"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1971,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Decrypt",
+    "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+    "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+    "summary": "The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range.",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/trump-decrypt-style-01-gID_7.png",
+    "publishedAt": "2026-12-04T22:06:02.000Z",
+    "collectedAt": "2026-12-06T09:51:16.512Z",
+    "corroboratingSources": 1,
+    "fingerprint": "fb8210f3a1d6653c514cd17b",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-06T09:51:24.402Z",
+    "outcome": {
+      "event": {
+        "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+        "fingerprint": "fb8210f3a1d6653c514cd17b"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1972,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "XRP Ledger Is On the Rise: Can XRP Defy Crypto Market?",
+    "link": "https://u.today/opinions/xrp-ledger-is-on-the-rise-can-xrp-defy-crypto-market",
+    "summary": "The XRP Ledger is expanding beyond cross-border payments, with new institutional partnerships, tokenization initiatives and DeFi development. However, the postponement of its proposed native lending protocol highlights the technical challenges facing the.",
+    "image": null,
+    "publishedAt": "2026-12-06T02:27:52.000Z",
+    "collectedAt": "2026-12-06T09:51:16.512Z",
+    "corroboratingSources": 1,
+    "fingerprint": "3335371be45c2bf9ce705d41",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-06T09:51:26.070Z",
+    "outcome": {
+      "event": {
+        "title": "XRP Ledger Is On the Rise: Can XRP Defy Crypto Market?",
+        "fingerprint": "3335371be45c2bf9ce705d41"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1973,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

@@ -14827,5 +14827,45 @@
     "hasImage": true,
     "eventFingerprint": "1e234bf94ea9a9744b7ab4b0",
     "timestamp": "2026-12-06T01:27:35.566Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1969,
+    "text": "BlackRock’s flagship Bitcoin ETF faced significantly sharper outflows than its gold counterpart during November’s market correction.\n\nData from the final trading session of the month shows IBIT shares dropped 24% in value over four weeks. In comparison, BlackRock’s iShares Gold Trust saw a decline 16.5 times smaller than the Bitcoin fund during the same period.\n\nThe divergence highlights the heightened volatility profile of digital assets compared to traditional safe-haven commodities during periods of broad market pressure. \n\nRead the full report via CryptoSlate: https://cryptoslate.com/blackrocks-bitcoin-etf-shrank-16-5-times-faster-than-its-gold-fund-during-novembers-selloff/",
+    "hasImage": true,
+    "eventFingerprint": "28649ffba24e99597972ee2f",
+    "timestamp": "2026-12-06T09:51:19.469Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1970,
+    "text": "Infrastructure hardening: The XRP Ledger has officially moved to version 3.5.0.\n\nThis software release introduces critical security patches and performance optimizations designed to bolster network resilience. \n\nValidators and node operators are expected to migrate to the new build to maintain compatibility and network integrity. Ensure you are running the latest version if you manage infrastructure on the ledger. \n\n#XRPL",
+    "hasImage": true,
+    "eventFingerprint": "872a4ae283471c6e02754d0a",
+    "timestamp": "2026-12-06T09:51:21.614Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1971,
+    "text": "A massive 1 trillion SHIB exit from exchanges has triggered a spike in on-chain activity.\n\nWhile the sheer volume suggests a significant shift in custody, the broader trend remains cautious. Whale accumulation has not tracked with these outflows, leaving the asset vulnerable to further downward pressure.\n\nTechnical indicators are currently flashing bearish, signaling that the movement of supply may not equate to a shift in market sentiment. Monitor local support levels closely.\n\n#ShibaInu",
+    "hasImage": true,
+    "eventFingerprint": "364295980fb4d8722753a215",
+    "timestamp": "2026-12-06T09:51:23.059Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1972,
+    "text": "Trump Media’s exposure to Bitcoin just hit a critical pressure point.\n\nThe underlying Bitcoin index tied to the company’s loan agreement has dipped below the estimated liquidation threshold. This move highlights the unique risks of holding crypto-linked collateral during periods of high volatility.\n\nDo you view this as a manageable technical hurdle or a fundamental flaw in the balance sheet structure? 📉\n\n#Crypto",
+    "hasImage": true,
+    "eventFingerprint": "fb8210f3a1d6653c514cd17b",
+    "timestamp": "2026-12-06T09:51:24.385Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1973,
+    "text": "Can XRP maintain its momentum as the Ledger pivots toward DeFi?\n\nThe XRP Ledger is aggressively expanding its scope, moving beyond traditional cross-border payments into institutional tokenization and decentralized finance.\n\nProgress is evident on the development front, but the roadmap faces friction. The proposed native lending protocol has been officially postponed, underscoring the complex technical hurdles currently facing the network.\n\nWhile infrastructure growth provides a bullish narrative for the ecosystem, the delay serves as a reminder of the execution risks inherent in scaling the protocol.\n\n#XRP",
+    "hasImage": true,
+    "eventFingerprint": "3335371be45c2bf9ce705d41",
+    "timestamp": "2026-12-06T09:51:26.054Z"
   }
 ]
