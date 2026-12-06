@@ -14787,5 +14787,45 @@
     "hasImage": true,
     "eventFingerprint": "b9965510c6b2af54db4d23a7",
     "timestamp": "2026-12-05T19:03:08.845Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1964,
+    "text": "Your private keys have a shelf life, and Anthropic just moved the expiration date closer.\n\nNew research into quantum cryptanalysis suggests that 2027 could be the year current encryption standards hit a wall. While the industry has long treated quantum threats as a \"future problem,\" the window for migration to quantum-resistant algorithms is shrinking faster than expected.\n\nIf the math holds, the \"code is law\" narrative is about to face its biggest stress test yet. Prepare for a decade of cryptographic upgrades or risk the eventual obsolescence of the current ledger. ⚠️",
+    "hasImage": true,
+    "eventFingerprint": "e658e7d6c8910ff26939b594",
+    "timestamp": "2026-12-06T01:27:29.561Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1965,
+    "text": "⚠️ Watch your credentials: A Bronx man has been charged in connection to an alleged $6M crypto theft.\n\nFederal prosecutors claim the suspect and his co-conspirators targeted over 50 Coinbase customers by impersonating support staff.\n\nThese remain unconfirmed reports at this stage of the ongoing legal proceedings. The charges center on sophisticated social engineering tactics used to gain unauthorized access to user accounts.",
+    "hasImage": true,
+    "eventFingerprint": "f4daeabab8b83e56c91b0455",
+    "timestamp": "2026-12-06T01:27:31.015Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1966,
+    "text": "The market is pricing in a December rate hike while ETF flows flip negative. \n\nBitcoin is showing signs of tension as the Fed meeting approaches. With futures leaning toward a 25bps increase and institutional appetite cooling via spot ETF outflows, the setup for this week is looking increasingly cautious.\n\nIs this just a classic \"sell the news\" pre-game, or are we seeing a structural shift in risk appetite heading into year-end?",
+    "hasImage": true,
+    "eventFingerprint": "c8fa98c0a30eb435484e7f65",
+    "timestamp": "2026-12-06T01:27:32.261Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1967,
+    "text": "Is the deleveraging cycle finally hitting a floor, or is this the start of a broader liquidity washout?\n\nBitcoin has dipped below $42,000 as market data shows over $7 billion in crypto liquidations wiped out across just 48 hours. With more than 832,000 positions liquidated in two days, the market is seeing a rapid contraction in speculative exposure.\n\nThe Fear & Greed Index is sliding, reflecting a sharp shift in sentiment as leverage leaves the system.\n\nAre you treating this drop as a mid-cycle correction to load up, or are you waiting for more volatility to clear before re-entering?",
+    "hasImage": true,
+    "eventFingerprint": "52c5ae917a9e2369b99bceb4",
+    "timestamp": "2026-12-06T01:27:34.379Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1968,
+    "text": "Institutional conviction remains unshaken despite broader market turbulence.\n\nXRP spot ETF products have now marked eight consecutive days without a single withdrawal. \n\nThis sustained streak suggests that institutional holders are showing resilience, opting to maintain their positions rather than capitulate during the current volatility. \n\nWhile market sentiment fluctuates, the data indicates a lack of selling pressure originating from these specific investment vehicles.",
+    "hasImage": true,
+    "eventFingerprint": "1e234bf94ea9a9744b7ab4b0",
+    "timestamp": "2026-12-06T01:27:35.566Z"
   }
 ]
