@@ -79254,5 +79254,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Kraken clears a federal hurdle to offer fund managers a second US custody option",
+    "link": "https://cryptoslate.com/kraken-clears-a-federal-hurdle-to-offer-fund-managers-a-second-us-custody-option/",
+    "summary": "Payward says it received conditional OCC approval for a trust company that would join Kraken’s Wyoming bank as a custody option for Prime clients.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/kraken-custody-blueprint.webp",
+    "publishedAt": "2026-12-06T22:10:21.000Z",
+    "collectedAt": "2026-12-07T00:54:46.236Z",
+    "corroboratingSources": 1,
+    "fingerprint": "54723c2e39257a6c46df4667",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-07T00:54:50.349Z",
+    "outcome": {
+      "event": {
+        "title": "Kraken clears a federal hurdle to offer fund managers a second US custody option",
+        "fingerprint": "54723c2e39257a6c46df4667"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1979,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+    "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+    "summary": "Saylor says Bitcoin's cryptography remains secure against quantum threats and backs an optional \"Quantum Transition,\" while hinting at more BTC buys.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2235778540-scaled.jpg",
+    "publishedAt": "2026-12-06T22:39:01.000Z",
+    "collectedAt": "2026-12-07T00:54:46.236Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f9bd86f7bc06217c0c840fc5",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-07T00:54:51.732Z",
+    "outcome": {
+      "event": {
+        "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+        "fingerprint": "f9bd86f7bc06217c0c840fc5"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1980,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "XRP and Shiba Inu (SHIB) Price Analysis for December 7: Market's Chance to Make It Back",
+    "link": "https://u.today/price-analysis/xrp-and-shiba-inu-shib-price-analysis-for-december-7-markets-chance-to-make-it-back",
+    "summary": "XRP and Shiba Inu are attempting to rebound after a brutal market-wide sell-off, but persistent bearish trends and unresolved quantum-security concerns leave their recovery prospects uncertain.",
+    "image": null,
+    "publishedAt": "2026-12-07T00:01:00.000Z",
+    "collectedAt": "2026-12-07T00:54:46.236Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a0daec4844cf4206bc0671d5",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-07T00:54:53.922Z",
+    "outcome": {
+      "event": {
+        "title": "XRP and Shiba Inu (SHIB) Price Analysis for December 7: Market's Chance to Make It Back",
+        "fingerprint": "a0daec4844cf4206bc0671d5"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1981,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Monero (XMR) Rebounds 20% After 60% Drop: What the New Post-Quantum Plan Changes",
+    "link": "https://u.today/monero-xmr-rebounds-20-after-60-drop-what-the-new-post-quantum-plan-changes",
+    "summary": "Following November delistings on centralized exchanges, XMR jumped from $247.53 to $297.93 after Monero made its post-quantum roadmap a top priority.",
+    "image": null,
+    "publishedAt": "2026-12-06T15:06:30.000Z",
+    "collectedAt": "2026-12-07T00:54:46.236Z",
+    "corroboratingSources": 1,
+    "fingerprint": "d6b53a280473e042b4e9eb78",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-07T00:54:55.073Z",
+    "outcome": {
+      "event": {
+        "title": "Monero (XMR) Rebounds 20% After 60% Drop: What the New Post-Quantum Plan Changes",
+        "fingerprint": "d6b53a280473e042b4e9eb78"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1982,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "XRP's Return to $1 Could Take Months as Price Breaks Below Bollinger Bands at $0.76",
+    "link": "https://u.today/xrps-return-to-1-could-take-months-as-price-breaks-below-bollinger-bands-at-076",
+    "summary": "XRP broke below its daily and weekly Bollinger Bands after a drop to $0.65, leaving three price levels to reclaim on the way back to $1.",
+    "image": null,
+    "publishedAt": "2026-12-06T11:22:35.000Z",
+    "collectedAt": "2026-12-07T00:54:46.236Z",
+    "corroboratingSources": 1,
+    "fingerprint": "1eb40e5bf4231f62d3d7a545",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-07T00:54:58.950Z",
+    "outcome": {
+      "event": {
+        "title": "XRP's Return to $1 Could Take Months as Price Breaks Below Bollinger Bands at $0.76",
+        "fingerprint": "1eb40e5bf4231f62d3d7a545"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1983,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

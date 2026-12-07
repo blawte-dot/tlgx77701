@@ -13043,5 +13043,40 @@
     "hasImage": true,
     "eventFingerprint": "102975500ce4f67af11b35dc",
     "timestamp": "2026-12-06T18:31:12.780Z"
+  },
+  {
+    "messageId": 1979,
+    "text": "Institutional custody in the U.S. just became more crowded.\n\nPayward, the parent company of Kraken, has secured conditional approval from the Office of the Comptroller of the Currency (OCC) to launch a new trust company. This entity is designed to operate as a custody option specifically for Kraken’s institutional \"Prime\" clients.\n\nThe move marks a departure from Kraken’s existing reliance on its Wyoming-chartered Special Purpose Depository Institution (SPDI). By adding an OCC-regulated trust, Kraken is positioning itself to bypass some of the jurisdictional limitations that have historically hindered crypto firms seeking to hold assets for major fund managers.\n\nThe approval remains conditional, meaning the firm must still satisfy specific regulatory mandates before the trust is fully operational. If successful, this creates a secondary, federally-backed custody path that could pull market share away from established incumbents like Coinbase Custody and Fidelity Digital Assets.\n\nFor institutional participants, the value proposition is clear: more competition in the custody space typically leads to better pricing and more robust insurance coverage for large-scale digital asset holdings.",
+    "hasImage": true,
+    "eventFingerprint": "54723c2e39257a6c46df4667",
+    "timestamp": "2026-12-07T00:54:50.319Z"
+  },
+  {
+    "messageId": 1980,
+    "text": "Quantum computing is not the existential threat to Bitcoin that skeptics often claim.\n\nMichael Saylor is pushing back against concerns regarding post-quantum cryptography, confirming that Bitcoin’s architecture remains robust. He pointed to the potential for an optional \"Quantum Transition\" as a safeguard, should current standards ever be outpaced by processing power.\n\nBeyond the technical defense, the MicroStrategy executive hinted that the firm’s accumulation strategy is far from over. \n\nWhile the exact timeline for future purchases remains internal, the focus stays squarely on long-term supply scarcity—quantum-resistant or otherwise.",
+    "hasImage": true,
+    "eventFingerprint": "f9bd86f7bc06217c0c840fc5",
+    "timestamp": "2026-12-07T00:54:51.705Z"
+  },
+  {
+    "messageId": 1981,
+    "text": "The market is trying to stage a comeback, but some ghosts don't stay buried.\n\nXRP and Shiba Inu are attempting to shake off this week’s sell-off, yet the charts are still nursing heavy wounds. While holders look for a reversal, the combination of stubborn bearish momentum and lingering questions about quantum-security risks makes for a shaky floor.\n\nRecovery is a nice narrative. Reality currently looks more like a grind.",
+    "hasImage": true,
+    "eventFingerprint": "a0daec4844cf4206bc0671d5",
+    "timestamp": "2026-12-07T00:54:53.891Z"
+  },
+  {
+    "messageId": 1982,
+    "text": "Monero is mounting a comeback after its darkest month.\n\nFollowing a 60% cratering triggered by recent CEX delistings, XMR has rallied 20%—moving from $247.53 to $297.93—as the project pivots toward a post-quantum security roadmap.\n\nThe market is currently pricing in the network's technical resilience over the loss of centralized liquidity.\n\nDoes this rebound signal that the privacy narrative has finally decoupled from exchange availability, or is this simply a dead-cat bounce for a network losing its primary on-ramps?",
+    "hasImage": true,
+    "eventFingerprint": "d6b53a280473e042b4e9eb78",
+    "timestamp": "2026-12-07T00:54:55.043Z"
+  },
+  {
+    "messageId": 1983,
+    "text": "XRP’s path to $1 just got significantly steeper.\n\nThe asset has breached both its daily and weekly Bollinger Bands following a sharp retreat to $0.65. This breakdown signals a shift in momentum that may keep price action range-bound for the coming months.\n\nTo regain bullish footing, XRP must now clear three distinct resistance levels before it can realistically test the $1 psychological threshold. Technical indicators suggest that the current volatility is cooling, leaving the market in a consolidation phase until reclaimed support levels are established.",
+    "hasImage": true,
+    "eventFingerprint": "1eb40e5bf4231f62d3d7a545",
+    "timestamp": "2026-12-07T00:54:58.919Z"
   }
 ]
