@@ -14947,5 +14947,45 @@
     "hasImage": true,
     "eventFingerprint": "1eb40e5bf4231f62d3d7a545",
     "timestamp": "2026-12-07T00:54:58.936Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1984,
+    "text": "Is the institutional appetite for spot Bitcoin ETFs finally hitting a wall?\n\nData from the past week confirms a stark reality: the sector just recorded its second-worst outflow performance in history. This marks the sixth consecutive week of net negative flows, signaling a clear shift in sentiment among institutional participants. \n\nWhile earlier months were defined by aggressive accumulation, the current streak reflects a cooling period. Market analysts are now monitoring whether this sustained selling pressure represents a temporary rotation into other assets or a more fundamental reassessment of Bitcoin’s short-term institutional demand. \n\nAs the net outflow trend deepens, the focus shifts to whether current support levels can hold under this persistent supply-side weight.",
+    "hasImage": true,
+    "eventFingerprint": "37709510a69af9c78b6300fa",
+    "timestamp": "2026-12-07T09:24:35.303Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1985,
+    "text": "Institutional capital is retreating from Bitcoin at its fastest pace in months.\n\nUS spot Bitcoin ETFs saw assets under management drop to $56 billion this week, fueled by $1.8 billion in net outflows. The sharp 21% decline reflects a broader shift in market sentiment as macro uncertainty collides with emerging structural fears.\n\nConcerns regarding the long-term impact of quantum computing and AI advancements on cryptographic security have weighed on investor confidence. While the technical threat to blockchain remains theoretical and distant, the narrative has provided a catalyst for recent profit-taking.\n\nMarket participants are now closely watching support levels to see if the recent liquidity bleed indicates a temporary pullback or a deeper shift in institutional appetite.",
+    "hasImage": true,
+    "eventFingerprint": "75b6493b9c55c0d1833ff9a5",
+    "timestamp": "2026-12-07T09:24:36.515Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1986,
+    "text": "The XRP Ledger is preparing for a post-quantum future.\n\nThe XRP Ledger Foundation has successfully tested quantum-resistant signatures on its experimental network. The trial demonstrated the ability to transition security keys without triggering a network restart or interrupting ongoing payment flows.\n\nWhile this marks a technical milestone for blockchain longevity, the implementation remains in the evaluation phase. There is currently no timeline for integrating these features into the live mainnet.",
+    "hasImage": true,
+    "eventFingerprint": "74e1bf41bc70ed300f47c7b5",
+    "timestamp": "2026-12-07T09:24:39.288Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1987,
+    "text": "BTC has reclaimed $48,500 in a sharp 10.4% surge over the last 24 hours.\n\nThis sudden move tests levels we haven't seen in months, effectively forcing a structural rethink of the short-term trend. \n\nAre you viewing this breakout as a genuine reversal of the recent downtrend, or is this volatility a liquidity trap ahead of further consolidation?",
+    "hasImage": true,
+    "eventFingerprint": "757d9b8b2cb72273df98df3b",
+    "timestamp": "2026-12-07T09:24:44.990Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 1988,
+    "text": "Institutional adoption in the U.K. just hit a major milestone.\n\nLloyds Bank, the country’s third-largest lender, has officially joined the Financial Conduct Authority’s (FCA) crypto asset register as of December 4.\n\nThe move marks a significant shift for a traditional banking giant into the digital asset space. While specific product details remain limited, the registration signals a formal step toward regulatory compliance for crypto-related services within the bank's infrastructure.",
+    "hasImage": true,
+    "eventFingerprint": "10315c3037bd9c46c92bf8ca",
+    "timestamp": "2026-12-07T09:24:46.469Z"
   }
 ]

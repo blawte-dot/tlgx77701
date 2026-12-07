@@ -79459,5 +79459,243 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Bitcoin ETFs Saw Second-Worst Week in History",
+    "link": "https://cryptopotato.com/bitcoin-etfs-saw-second-worst-week-in-history/",
+    "summary": "This was the sixth consecutive red week for spot BTC ETFs.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2026/08/macro_red_bitcoin_cover.png",
+    "publishedAt": "2026-12-07T07:35:38.000Z",
+    "collectedAt": "2026-12-07T09:24:31.020Z",
+    "corroboratingSources": 1,
+    "fingerprint": "37709510a69af9c78b6300fa",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-07T09:24:35.316Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin ETFs Saw Second-Worst Week in History",
+        "fingerprint": "37709510a69af9c78b6300fa"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1984,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+    "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2M5WQHM74XV1CTRDCQ9ZXS3/bitcoin-etf-4.jpg",
+    "publishedAt": "2026-12-07T08:40:22.000Z",
+    "collectedAt": "2026-12-07T09:24:31.020Z",
+    "corroboratingSources": 1,
+    "fingerprint": "75b6493b9c55c0d1833ff9a5",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-07T09:24:36.527Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+        "fingerprint": "75b6493b9c55c0d1833ff9a5"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1985,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "XRP Ledger tests quantum-safe security without restarting its network",
+    "link": "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network",
+    "summary": "The XRP Ledger Foundation successfully tested new quantum-resistant signatures across its experimental network, changing security keys without interrupting payments. The technology is still being evaluated before any upgrade to the live blockchain.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/052f35c2c6aad46cbdd3ec5d8408c614bf907010-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-07T05:02:08.000Z",
+    "collectedAt": "2026-12-07T09:24:31.020Z",
+    "corroboratingSources": 1,
+    "fingerprint": "74e1bf41bc70ed300f47c7b5",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-07T09:24:39.301Z",
+    "outcome": {
+      "event": {
+        "title": "XRP Ledger tests quantum-safe security without restarting its network",
+        "fingerprint": "74e1bf41bc70ed300f47c7b5"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1986,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "market_move",
+    "source": "CoinGecko",
+    "title": "BTC up 10.4% in 24h",
+    "link": null,
+    "summary": "BTC is trading at $48,509, up 10.4% over the last 24 hours.",
+    "image": null,
+    "publishedAt": "2026-12-07T09:24:31.031Z",
+    "collectedAt": "2026-12-07T09:24:31.031Z",
+    "meta": {
+      "id": "bitcoin",
+      "symbol": "BTC",
+      "price": 48509,
+      "change24h": 10.35334,
+      "marketCap": 975995105984,
+      "sparkline": [
+        43935.21170337426,
+        44568.96592630187,
+        44904.78477379986,
+        44974.03736253747,
+        46515.29144682669,
+        46030.5331247257,
+        45939.732348637735,
+        46396.76840213511,
+        46671.32494225103,
+        46393.576313152626,
+        46049.987874355684,
+        46641.53116791956,
+        46747.132179513916,
+        46496.95114972535,
+        45781.434504873454,
+        46403.45911215113,
+        46153.76191668426,
+        46577.26313812432,
+        47208.59755656702,
+        47166.222098417085,
+        47494.22834449839,
+        47805.57164583379,
+        48088.56639963057,
+        47865.23028534253
+      ]
+    },
+    "corroboratingSources": 1,
+    "fingerprint": "757d9b8b2cb72273df98df3b",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-07T09:24:45.002Z",
+    "outcome": {
+      "event": {
+        "title": "BTC up 10.4% in 24h",
+        "fingerprint": "757d9b8b2cb72273df98df3b"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1987,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "U.K.'s third-largest lender, Lloyds Bank, joins the FCA’s crypto asset register",
+    "link": "https://www.coindesk.com/business/2026/12/07/u-k-highstreet-lender-lloyds-bank-joins-the-fca-s-crypto-asset-register",
+    "summary": "The bank joined the FCA’s crypto asset register on Dec. 4.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/782395a860074eb0195d57786a3b6f0d1bb741a0-1000x667.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-07T05:15:43.000Z",
+    "collectedAt": "2026-12-07T09:24:31.020Z",
+    "corroboratingSources": 1,
+    "fingerprint": "10315c3037bd9c46c92bf8ca",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-07T09:24:46.481Z",
+    "outcome": {
+      "event": {
+        "title": "U.K.'s third-largest lender, Lloyds Bank, joins the FCA’s crypto asset register",
+        "fingerprint": "10315c3037bd9c46c92bf8ca"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1988,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
