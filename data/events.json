@@ -79697,5 +79697,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
+    "summary": "The Bitcoin Security Consortium, which includes financial heavyweights, pledged to fund, review and test quantum-resistant signature upgrades.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/coinstash-australia-hh22RaX2vQs-unsplash-scaled.jpg",
+    "publishedAt": "2026-12-07T16:17:54.000Z",
+    "collectedAt": "2026-12-07T23:32:59.326Z",
+    "corroboratingSources": 3,
+    "fingerprint": "fab70dc24bf467edb166e226",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-07T23:33:01.721Z",
+    "outcome": {
+      "event": {
+        "title": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push",
+        "fingerprint": "fab70dc24bf467edb166e226"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1989,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+    "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992MQ7GK67VNMY4MT68XN6Z/hi-what-determines-bitcoins-price-across-exchanges.png",
+    "publishedAt": "2026-12-07T21:21:48.000Z",
+    "collectedAt": "2026-12-07T23:32:59.326Z",
+    "corroboratingSources": 1,
+    "fingerprint": "32de473e5d6ba23febdb302f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-07T23:33:03.047Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+        "fingerprint": "32de473e5d6ba23febdb302f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1990,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "AMBCrypto",
+    "title": "Bank of America explores XRPL settlements &#038; THESE tests quantum defense",
+    "link": "https://ambcrypto.com/bank-of-america-explores-xrpl-settlements-these-tests-quantum-defense/",
+    "summary": "Bank of America’s patent and AlphaNet testing highlight XRPL’s growing role in banking and post-quantum security.",
+    "image": null,
+    "publishedAt": "2026-12-07T22:00:34.000Z",
+    "collectedAt": "2026-12-07T23:32:59.326Z",
+    "corroboratingSources": 1,
+    "fingerprint": "4367ea81466275302e2d03da",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-07T23:33:14.121Z",
+    "outcome": {
+      "event": {
+        "title": "Bank of America explores XRPL settlements &#038; THESE tests quantum defense",
+        "fingerprint": "4367ea81466275302e2d03da"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 1991,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "H100 Loses 92.8 Bitcoin in Deribit Liquidations Days After Launching Active Trading Pool",
+    "link": "https://bitcoinmagazine.com/news/h100-loses-92-8-bitcoin-in-deribit",
+    "summary": "Bitcoin Magazine\n\nH100 Loses 92.8 Bitcoin in Deribit Liquidations Days After Launching Active Trading Pool\nH100 Group lost a preliminary 92.8 BTC and $845,000 when Deribit force-closed positions in its newly launched active trading pool during Friday's crash, and its board has moved to wind the strategy down six days after announcing it.\nThis post H100 Loses 92.8 Bitcoin in Deribit Liquidations Days After Launching Active Trading Pool first appeared on Bitcoin Magazine and is written by Micah Zi",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/03/H100-Eyes-Strategic-Bitcoin-Acquisition-to-Triple-its-BTC-Holdings-and-Expand-Institutional-Scale.jpg",
+    "publishedAt": "2026-12-07T15:15:00.000Z",
+    "collectedAt": "2026-12-07T23:32:59.326Z",
+    "corroboratingSources": 1,
+    "fingerprint": "4c31b21106054007b60de0a0",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-07T23:33:18.015Z",
+    "outcome": {
+      "event": {
+        "title": "H100 Loses 92.8 Bitcoin in Deribit Liquidations Days After Launching Active Trading Pool",
+        "fingerprint": "4c31b21106054007b60de0a0"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1992,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
+    "link": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "The endorsement follows months of bank lobbying in Washington to restrict stablecoin rewards that could compete with traditional deposits.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M994G2KZQVADQYV32E6K8CDK/falling-tokens-capitol.png",
+    "publishedAt": "2026-12-07T22:05:31.000Z",
+    "collectedAt": "2026-12-07T23:32:59.326Z",
+    "corroboratingSources": 1,
+    "fingerprint": "e7d8cb2c80bdc14f82cabbc0",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-07T23:33:19.116Z",
+    "outcome": {
+      "event": {
+        "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
+        "fingerprint": "e7d8cb2c80bdc14f82cabbc0"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1993,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
