@@ -13148,5 +13148,40 @@
     "hasImage": true,
     "eventFingerprint": "e7d8cb2c80bdc14f82cabbc0",
     "timestamp": "2026-12-07T23:33:19.087Z"
+  },
+  {
+    "messageId": 1994,
+    "text": "Is Bitcoin finally breaking its correlation with Wall Street right when it matters most?\n\nBTC is holding firm near $47,000 following a sharp recovery from the weekend sell-off, completely ignoring the risk-off bleeding across US equities. \n\nWall Street is currently bracing for Wednesday's Federal Reserve interest rate decision, with traders aggressively pricing in a December rate hike. Yet, instead of tracking the tech-heavy Nasdaq downward, the leading cryptocurrency is showing notable resilience.\n\nMarkets are entering a high-volatility window as macro headwinds collide with localized recovery momentum. Wednesday's FOMC outcome will likely test whether this decoupling is genuine strength or a temporary divergence.",
+    "hasImage": true,
+    "eventFingerprint": "3a72dbc819b82b2ad463b1c1",
+    "timestamp": "2026-12-08T09:43:21.356Z"
+  },
+  {
+    "messageId": 1995,
+    "text": "Who really holds the cards when a multi-million dollar position meets the order book?\n\nA prominent whale has deployed roughly $4 million into NEAR, betting heavily on a price recovery against the broader market trend. \n\nOn-chain data tells a more fragile story beneath the surface. \n\nPosition mapping from a December 8 snapshot reveals several oversized long positions sitting considerably closer to liquidation thresholds than visible short exposure. \n\nWith leveraged capital stacked heavily on the upside, the market's next move could easily trigger a cascade in either direction. \n\nLiquidity is clustering near key inflection points. Watch how price interacts with these leveraged clusters as volatility builds.",
+    "hasImage": true,
+    "eventFingerprint": "6fc97a591a7ce0af87af83e4",
+    "timestamp": "2026-12-08T09:43:22.783Z"
+  },
+  {
+    "messageId": 1996,
+    "text": "Fidelity just outpaced BlackRock to break a multi-day bleeding streak for US spot Bitcoin funds.\n\nMonday saw a net inflow of $214 million across the sector, driven largely by a $340 million haul into Fidelity’s FBTC. \n\nThe surge offset $120 million in outflows from BlackRock's IBIT, helping the broader ETF market claw back momentum after a sluggish stretch. \n\n#Bitcoin",
+    "hasImage": true,
+    "eventFingerprint": "903a3dd6741f69fe054107fa",
+    "timestamp": "2026-12-08T09:43:24.316Z"
+  },
+  {
+    "messageId": 1997,
+    "text": "What happens when billions in Bitcoin redemptions collide with a network-wide cryptographic overhaul? \n\nBlackRock’s spot ETF recently cleared $2.04 billion in in-kind BTC payouts, highlighting the massive scale of institutional redemption mechanics now tied to the blockchain. \n\nIndustry engineers are already mapping out eventual migrations to quantum-resistant addresses to secure the network against future computing threats. \n\nIf a major redemption cycle lands right in the middle of that multi-stage address transition, liquidity logistics could get complicated fast. ⚡",
+    "hasImage": true,
+    "eventFingerprint": "d16721ae477d190ea0bbf7e5",
+    "timestamp": "2026-12-08T09:43:25.610Z"
+  },
+  {
+    "messageId": 1998,
+    "text": "Over twelve million Bitcoin are now underwater. \n\nThe weekend selloff pushed leveraged futures liquidations to $5.6 billion across both Saturday and Sunday, marking the largest wipeout since 2021 according to CoinDesk data. \n\nTotal supply held at a loss climbed to a record 12.5 million BTC as spot prices broke key support levels.",
+    "hasImage": true,
+    "eventFingerprint": "a22e825f401867bbeaf701db",
+    "timestamp": "2026-12-08T09:43:31.122Z"
   }
 ]

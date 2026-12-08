@@ -79902,5 +79902,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Bitcoin Defies Wall Street Sell-Off as Markets Brace for December Fed Rate Hike",
+    "link": "https://cryptopotato.com/bitcoin-defies-wall-street-sell-off-as-markets-brace-for-december-fed-rate-hike/",
+    "summary": "Bitcoin has been defying the broader risk-off trend throughout the last trading session, stabilizing around $47K following a sharp yet partial recovery from the weekend&#8217;s massive collapse. Interestingly, this happened as US equities extended their losses just ahead of the Federal Reserve&#8217;s highly anticipated interest rate decision on Wednesday. The Nasdaq Composite closed Monday&#8217;s session [&#8230;]",
+    "image": "https://cryptopotato.com/wp-content/uploads/2025/09/bitcoin_volatility_cover.jpg",
+    "publishedAt": "2026-12-08T08:22:28.000Z",
+    "collectedAt": "2026-12-08T09:43:13.460Z",
+    "corroboratingSources": 1,
+    "fingerprint": "3a72dbc819b82b2ad463b1c1",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-08T09:43:21.394Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin Defies Wall Street Sell-Off as Markets Brace for December Fed Rate Hike",
+        "fingerprint": "3a72dbc819b82b2ad463b1c1"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1994,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "NEAR Price: Whale Makes $4 Million Bet Against the Bears",
+    "link": "https://www.newsbtc.com/altcoin/near-price-whale-4-million-long/",
+    "summary": "A whale is betting millions on a NEAR price recovery, but a December 8 snapshot shows several large longs closer to liquidation than the visible shorts.",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/near-whale-long-featured-750x422.jpg",
+    "publishedAt": "2026-12-08T04:00:14.000Z",
+    "collectedAt": "2026-12-08T09:43:13.460Z",
+    "corroboratingSources": 1,
+    "fingerprint": "6fc97a591a7ce0af87af83e4",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-08T09:43:22.813Z",
+    "outcome": {
+      "event": {
+        "title": "NEAR Price: Whale Makes $4 Million Bet Against the Bears",
+        "fingerprint": "6fc97a591a7ce0af87af83e4"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1995,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+    "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3BNHNN1HMXCX6AA83T10V84/bitcoin-etf-5.jpg",
+    "publishedAt": "2026-12-08T08:31:57.000Z",
+    "collectedAt": "2026-12-08T09:43:13.460Z",
+    "corroboratingSources": 1,
+    "fingerprint": "903a3dd6741f69fe054107fa",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-08T09:43:24.349Z",
+    "outcome": {
+      "event": {
+        "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+        "fingerprint": "903a3dd6741f69fe054107fa"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1996,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+    "link": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S2WWX28WTFRBM0ZT2S613A/magazineq-day-fact-check-all-21m-bitcoin-are-at-risk-to-quantum-computers.jpg",
+    "publishedAt": "2026-12-08T05:57:10.000Z",
+    "collectedAt": "2026-12-08T09:43:13.460Z",
+    "corroboratingSources": 1,
+    "fingerprint": "d16721ae477d190ea0bbf7e5",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-08T09:43:25.641Z",
+    "outcome": {
+      "event": {
+        "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+        "fingerprint": "d16721ae477d190ea0bbf7e5"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1997,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
+    "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
+    "summary": "Futures liquidations hit $5.6 billion on both Saturday and Sunday as the supply held at a loss climbed to a record 12.5 million BTC.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/9e9835c4078ebd18ffa3aa261886931ea92bf420-3200x1800.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-07T16:47:27.000Z",
+    "collectedAt": "2026-12-08T09:43:13.460Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a22e825f401867bbeaf701db",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-08T09:43:31.168Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
+        "fingerprint": "a22e825f401867bbeaf701db"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1998,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
