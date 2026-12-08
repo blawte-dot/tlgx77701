@@ -80107,5 +80107,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Extreme Fear Hits 7: Is Bitcoin’s $47K Bounce the Bottom or Just a Liquidation Pause Before the Fed?",
+    "link": "https://cryptopotato.com/extreme-fear-hits-7-is-bitcoins-47k-bounce-the-bottom-or-just-a-liquidation-pause-before-the-fed/",
+    "summary": "All eyes are now locked on Fed's crucial interest rate decision.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2026/12/Bitcoin_Federal_Reserve.jpg",
+    "publishedAt": "2026-12-08T13:10:02.000Z",
+    "collectedAt": "2026-12-08T21:44:41.202Z",
+    "corroboratingSources": 1,
+    "fingerprint": "bfa9124b6a33a9441f86c499",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-08T21:44:43.768Z",
+    "outcome": {
+      "event": {
+        "title": "Extreme Fear Hits 7: Is Bitcoin’s $47K Bounce the Bottom or Just a Liquidation Pause Before the Fed?",
+        "fingerprint": "bfa9124b6a33a9441f86c499"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 1999,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Bank of England Opens Door to Circle's Stablecoins",
+    "link": "https://u.today/bank-of-england-opens-door-to-circles-stablecoins",
+    "summary": "Circle has secured a major regulatory win in the UK, with the Bank of England and FCA opening the door to USDC and EURC for tokenized securities settlement.",
+    "image": null,
+    "publishedAt": "2026-12-08T21:28:55.000Z",
+    "collectedAt": "2026-12-08T21:44:41.202Z",
+    "corroboratingSources": 1,
+    "fingerprint": "4f9d3b83a70ad91fca930eaa",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-08T21:44:45.433Z",
+    "outcome": {
+      "event": {
+        "title": "Bank of England Opens Door to Circle's Stablecoins",
+        "fingerprint": "4f9d3b83a70ad91fca930eaa"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2000,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
+    "link": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+    "summary": "Bitcoin (BTC) has gained 1% since midnight UTC as traders look to the Fed decision on Wednesday, with options still showing demand for downside protection.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/712a311c449a7e3468178ac95dffe0fc66af5bf0-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-08T11:37:00.000Z",
+    "collectedAt": "2026-12-08T21:44:41.202Z",
+    "corroboratingSources": 1,
+    "fingerprint": "d9184c73cbe29d6cf3d290a9",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-08T21:44:46.665Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
+        "fingerprint": "d9184c73cbe29d6cf3d290a9"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2001,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+    "link": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Blockchain security firm Immunefi confirmed 37 critical security flaws in November, up from six a year earlier, with 19 putting user funds directly at risk.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2.jpg",
+    "publishedAt": "2026-12-08T15:29:27.000Z",
+    "collectedAt": "2026-12-08T21:44:41.202Z",
+    "corroboratingSources": 1,
+    "fingerprint": "fcdfe12868860d2fe34ecb6e",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-08T21:44:59.669Z",
+    "outcome": {
+      "event": {
+        "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+        "fingerprint": "fcdfe12868860d2fe34ecb6e"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2002,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
+    "link": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Yuga Labs said a patch passed initial tests and was under external review ahead of ApeChain’s planned restart, a week after the $9.9 million exploit.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AK1ZWSJFEPGBGJZJ780XMG/apecoin-token.jpg",
+    "publishedAt": "2026-12-08T11:00:47.000Z",
+    "collectedAt": "2026-12-08T21:44:41.202Z",
+    "corroboratingSources": 1,
+    "fingerprint": "354c0023fd4fa3ed291710d3",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-08T21:45:00.901Z",
+    "outcome": {
+      "event": {
+        "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
+        "fingerprint": "354c0023fd4fa3ed291710d3"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2003,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
