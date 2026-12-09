@@ -80517,5 +80517,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Decrypt",
+    "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+    "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+    "summary": "The Federal Reserve raised borrowing costs at its final meeting of 2026 despite President Donald Trump's calls for lower interest rates, as inflation remains well above the central bank's target.",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/08/Federal-Reserve-Bank-gID_7.jpg",
+    "publishedAt": "2026-12-09T19:10:07.000Z",
+    "collectedAt": "2026-12-09T21:59:55.503Z",
+    "corroboratingSources": 1,
+    "fingerprint": "6e26e24561c3b138e3979275",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-09T21:59:57.986Z",
+    "outcome": {
+      "event": {
+        "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+        "fingerprint": "6e26e24561c3b138e3979275"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2009,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "XRP Prints 3,053% Liquidation Imbalance as Short Sellers Scramble Before Fed Decision",
+    "link": "https://u.today/xrp-prints-3053-liquidation-imbalance-as-short-sellers-scramble-before-fed-decision",
+    "summary": "XRP short liquidations reached $512,340 in four hours as the token held above $0.80, part of a $56 million crypto short squeeze ahead of the Fed.",
+    "image": null,
+    "publishedAt": "2026-12-09T12:07:20.000Z",
+    "collectedAt": "2026-12-09T21:59:55.503Z",
+    "corroboratingSources": 1,
+    "fingerprint": "8f993afb36abf03a1b6f123f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-09T22:00:06.780Z",
+    "outcome": {
+      "event": {
+        "title": "XRP Prints 3,053% Liquidation Imbalance as Short Sellers Scramble Before Fed Decision",
+        "fingerprint": "8f993afb36abf03a1b6f123f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2010,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Coinbase 2027 Cleanup List: Five Crypto Assets Facing Early Delisting",
+    "link": "https://u.today/coinbase-2027-cleanup-list-five-crypto-assets-facing-early-delisting",
+    "summary": "Major crypto exchange Coinbase has revealed the first tranche of its asset delistings in the coming year 2027.",
+    "image": null,
+    "publishedAt": "2026-12-09T10:55:21.000Z",
+    "collectedAt": "2026-12-09T21:59:55.503Z",
+    "corroboratingSources": 1,
+    "fingerprint": "c85a70a774285720b41c2691",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-09T22:00:08.584Z",
+    "outcome": {
+      "event": {
+        "title": "Coinbase 2027 Cleanup List: Five Crypto Assets Facing Early Delisting",
+        "fingerprint": "c85a70a774285720b41c2691"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2011,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "BoursoBank Plans Direct Crypto Trading in 2027: Report",
+    "link": "https://thedefiant.io/converge/tradfi-and-fintech/boursobank-plans-direct-crypto-trading-in-2027-report",
+    "summary": "Bitpanda would run the service under the French online bank’s brand and receive a share of trading fees, journalist Grégory Raymond reported.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/0b23e4b2d0883a5e50c8460c64cbe0b96416fb71-2048x1152.webp?fm=webp&q=85",
+    "publishedAt": "2026-12-09T21:18:01.000Z",
+    "collectedAt": "2026-12-09T21:59:55.503Z",
+    "corroboratingSources": 1,
+    "fingerprint": "ffb4f6fc5e02c43468a3e99a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-09T22:00:09.652Z",
+    "outcome": {
+      "event": {
+        "title": "BoursoBank Plans Direct Crypto Trading in 2027: Report",
+        "fingerprint": "ffb4f6fc5e02c43468a3e99a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2012,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Fed is about to make a big mistake, experts say",
+    "link": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
+    "summary": "Several prominent analysts say a Federal Reserve interest-rate increase is a big mistake. The central bank is expected to hike its borrowing cost by 25 basis points on Wednesday.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/dac6b40648bfca7f7ad8e408d3240b1934842e14-3052x1717.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-09T10:19:09.000Z",
+    "collectedAt": "2026-12-09T21:59:55.503Z",
+    "corroboratingSources": 1,
+    "fingerprint": "279b1df4ae88bbad173e0265",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-09T22:00:11.034Z",
+    "outcome": {
+      "event": {
+        "title": "Fed is about to make a big mistake, experts say",
+        "fingerprint": "279b1df4ae88bbad173e0265"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2013,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
