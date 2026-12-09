@@ -80312,5 +80312,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Decrypt",
+    "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
+    "link": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
+    "summary": "Markets are almost certain the Fed will raise interest rates on Wednesday, despite Donald Trump’s demands for a cut. For Bitcoin traders, the bigger concern is what happens in 2027.",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/09/federal-reserve-decrypt-style-02-gID_7.jpg",
+    "publishedAt": "2026-12-08T19:16:03.000Z",
+    "collectedAt": "2026-12-09T06:23:26.921Z",
+    "corroboratingSources": 1,
+    "fingerprint": "c6a658e62ae2342e197927ce",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-09T06:23:31.132Z",
+    "outcome": {
+      "event": {
+        "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
+        "fingerprint": "c6a658e62ae2342e197927ce"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2004,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin&#8217;s Post-Quantum Replacements",
+    "link": "https://bitcoinmagazine.com/news/anthropic-bans-claude-from-cryptography",
+    "summary": "Bitcoin Magazine\n\nAnthropic Bans Claude From Breaking Cryptography, Including Bitcoin&#8217;s Post-Quantum Replacements\nAnthropic has restricted Claude’s cryptographic attack research amid growing AI-driven cybersecurity and post-quantum encryption concerns.\nThis post Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin&#8217;s Post-Quantum Replacements first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Anthropic-Bans-Claude-From-Breaking-Cryptography-Including-Bitcoins-Post-Quantum-Replacements.jpg",
+    "publishedAt": "2026-12-08T19:25:16.000Z",
+    "collectedAt": "2026-12-09T06:23:26.921Z",
+    "corroboratingSources": 1,
+    "fingerprint": "7b331e8a02f18e2e70abb163",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-09T06:23:32.237Z",
+    "outcome": {
+      "event": {
+        "title": "Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin&#8217;s Post-Quantum Replacements",
+        "fingerprint": "7b331e8a02f18e2e70abb163"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2005,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "UK opens the door to stablecoins in tokenized bond markets as banks secure an early advantage",
+    "link": "https://cryptoslate.com/uk-opens-the-door-to-stablecoins-in-tokenized-bond-markets-as-banks-secure-an-early-advantage/",
+    "summary": "The Bank of England already takes token-specific applications, while the planned digital gilt shows how banks would handle payment.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/sterling-bond-settlement-drawbridge.webp",
+    "publishedAt": "2026-12-09T02:10:04.000Z",
+    "collectedAt": "2026-12-09T06:23:26.921Z",
+    "corroboratingSources": 1,
+    "fingerprint": "3eea2783487f201f591198a7",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-09T06:23:36.954Z",
+    "outcome": {
+      "event": {
+        "title": "UK opens the door to stablecoins in tokenized bond markets as banks secure an early advantage",
+        "fingerprint": "3eea2783487f201f591198a7"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2006,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "IOTA Breaks Silence on Exploit, Vows to Cover Losses",
+    "link": "https://u.today/iota-breaks-silence-on-exploit-vows-to-cover-losses",
+    "summary": "IOTA has pledged to fully cover losses stemming from a recent security exploit, assuring users that their funds remain safe.",
+    "image": null,
+    "publishedAt": "2026-12-08T13:42:37.000Z",
+    "collectedAt": "2026-12-09T06:23:26.922Z",
+    "corroboratingSources": 1,
+    "fingerprint": "705ae4836347dde898cce0a9",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-09T06:23:38.867Z",
+    "outcome": {
+      "event": {
+        "title": "IOTA Breaks Silence on Exploit, Vows to Cover Losses",
+        "fingerprint": "705ae4836347dde898cce0a9"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2007,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
+    "link": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
+    "summary": "The SEC closed an inquiry into World Liberty Financial just a few weeks after President Donald Trump was inaugurated for his second term.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2308333095-594x594-1.jpg",
+    "publishedAt": "2026-12-08T17:21:09.000Z",
+    "collectedAt": "2026-12-09T06:23:26.921Z",
+    "corroboratingSources": 1,
+    "fingerprint": "c6842a49dcd8a0b75f06f04b",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-09T06:23:43.657Z",
+    "outcome": {
+      "event": {
+        "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
+        "fingerprint": "c6842a49dcd8a0b75f06f04b"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2008,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
