@@ -80722,5 +80722,200 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages",
+    "link": "https://bitcoinmagazine.com/videos/bitcoin-fires-back-at-cloudflare-ceo-with-reported-widespread-outages",
+    "summary": "&#9654;Bitcoin Magazine\n\nBitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages\nLast week Cloudflare CEO Matthew Prince posted \"Yes, we were briefed on something.\nThis post Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/VxSULLHBcks/hqdefault.jpg",
+    "publishedAt": "2026-12-09T21:55:13.000Z",
+    "collectedAt": "2026-12-10T10:17:45.133Z",
+    "corroboratingSources": 1,
+    "fingerprint": "20955df5a091ecaaeb2ee0cd",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-10T10:17:47.776Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages",
+        "fingerprint": "20955df5a091ecaaeb2ee0cd"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2014,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Bitget Plans ACE Refunds and Delisting After Bridge Hack",
+    "link": "https://thedefiant.io/news/cefi/bitget-plans-ace-refunds-and-delisting-after-bridge-hack",
+    "summary": "Bitget says it will swap eligible pre-hack balances 1:1 and refund eligible later purchases in USDT. Its notice gives two times for the final balance check.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/e384b497fc5be856ccd5b00f72ec52a13ecf82f8-2048x1152.webp?fm=webp&q=85",
+    "publishedAt": "2026-12-10T10:12:14.000Z",
+    "collectedAt": "2026-12-10T10:17:45.133Z",
+    "corroboratingSources": 1,
+    "fingerprint": "6f615f8c5487b2e907af1471",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-10T10:17:49.658Z",
+    "outcome": {
+      "event": {
+        "title": "Bitget Plans ACE Refunds and Delisting After Bridge Hack",
+        "fingerprint": "6f615f8c5487b2e907af1471"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2015,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
+    "link": "https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork",
+    "summary": "Sen. Cynthia Lummis introduced a bill on Wednesday that would force single-asset crypto ETFs to hold forked coins for 180 days. BlackRock's IBIT, the largest bitcoin ETF at roughly 801,000 BTC, can currently abandon them.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/01d0c944fddf68f63ab3aad72a8140ea9b33b42d-2549x1433.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-10T05:55:04.000Z",
+    "collectedAt": "2026-12-10T10:17:45.133Z",
+    "corroboratingSources": 1,
+    "fingerprint": "54281d8ccbf5f4c80ac24d42",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-10T10:17:52.127Z",
+    "outcome": {
+      "event": {
+        "title": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
+        "fingerprint": "54281d8ccbf5f4c80ac24d42"
+      },
+      "x": null,
+      "telegram": {
+        "error": "Gemini API error (400) on gemini-3.8-flash-lite-tts: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Developer instruction is not enabled for this model\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
+    "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E26R13N4H1C1C29N9AZAZ4/kevin-warsh-fed-2.jpg",
+    "publishedAt": "2026-12-09T19:05:45.000Z",
+    "collectedAt": "2026-12-10T10:17:45.133Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b86b0df4f3304a9eef2ea440",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-10T10:17:53.549Z",
+    "outcome": {
+      "event": {
+        "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
+        "fingerprint": "b86b0df4f3304a9eef2ea440"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2016,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "The Fed Raises Interest Rates, Bitcoin (BTC) Reacts",
+    "link": "https://cryptopotato.com/the-fed-raises-interest-rates-bitcoin-btc-reacts/",
+    "summary": "This was the second rate increase in 2026.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2023/02/federal_reserve_bitcoin_cover.jpg",
+    "publishedAt": "2026-12-09T19:20:20.000Z",
+    "collectedAt": "2026-12-10T10:17:45.133Z",
+    "corroboratingSources": 1,
+    "fingerprint": "5ee69aa0df197a193eeb6714",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-10T10:17:54.920Z",
+    "outcome": {
+      "event": {
+        "title": "The Fed Raises Interest Rates, Bitcoin (BTC) Reacts",
+        "fingerprint": "5ee69aa0df197a193eeb6714"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2017,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

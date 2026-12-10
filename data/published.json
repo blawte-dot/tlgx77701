@@ -15187,5 +15187,37 @@
     "hasImage": true,
     "eventFingerprint": "279b1df4ae88bbad173e0265",
     "timestamp": "2026-12-09T22:00:11.019Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2014,
+    "text": "Corporate hubris rarely meets an immediate, public counter.\n\nLast week, Cloudflare CEO Matthew Prince dismissed Bitcoin with a brief dismissive remark online. \n\nDays later, unconfirmed reports across crypto channels pointed to widespread network disruptions hitting infrastructure relying on Cloudflare services. \n\nWhether poetic justice or pure coincidence, the timing fueled plenty of irony across markets. \n\nCentralized gatekeepers often underestimate decentralized networks. The internet's plumbing remains fragile; open-source ledgers do not.",
+    "hasImage": true,
+    "eventFingerprint": "20955df5a091ecaaeb2ee0cd",
+    "timestamp": "2026-12-10T10:17:47.763Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2015,
+    "text": "What happens to user balances when a bridge exploit hits a major exchange?\n\nBitget is moving to compensate holders affected by the recent ACE bridge hack. \n\nThe exchange announced plans to swap eligible pre-hack balances at a 1:1 ratio while refunding subsequent purchases in USDT. \n\nAffected users should note that the platform's notice outlines two specific timestamps for the final balance verification before the asset is delisted entirely. \n\n#Bitget",
+    "hasImage": true,
+    "eventFingerprint": "6f615f8c5487b2e907af1471",
+    "timestamp": "2026-12-10T10:17:49.645Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2016,
+    "text": "Sticky inflation just forced the Fed's hand again.\n\nThe central bank delivered a 25 basis point rate hike today, keeping monetary policy restrictive as price growth stubbornly holds above the 2 percent target. \n\nMarkets are already looking past the immediate move, turning their attention to new projections extending out to 2027. \n\nRisk assets face a longer horizon of elevated borrowing costs than many bulls had anticipated. \n\n#Macro",
+    "hasImage": true,
+    "eventFingerprint": "b86b0df4f3304a9eef2ea440",
+    "timestamp": "2026-12-10T10:17:53.537Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2017,
+    "text": "Nobody expected the Fed to move twice this early in the year. \n\nToday's rate hike marks the second increase of 2026, catching several traditional markets off guard. \n\nBitcoin's initial reaction was immediate volatility. Spot prices saw sharp swings as leveraged positions cleared out within minutes of the announcement. \n\nMacro conditions continue to dictate short-term crypto momentum. Liquidity is tightening faster than consensus models anticipated, leaving risk assets to reprice in real time. \n\nAll eyes now turn to the upcoming press conference for clues on the path ahead.",
+    "hasImage": true,
+    "eventFingerprint": "5ee69aa0df197a193eeb6714",
+    "timestamp": "2026-12-10T10:17:54.907Z"
   }
 ]
