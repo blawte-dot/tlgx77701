@@ -81122,5 +81122,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
+    "link": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches",
+    "summary": "The bank withdrew its Bitcoin Premium Income ETF in a Form AW filing, days after closing a $2.25 billion deal for options-ETF shop NEOS.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/6e308fd5611b99a28681624fa86cfb997170605c-1500x879.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-11T06:06:46.000Z",
+    "collectedAt": "2026-12-11T21:41:14.932Z",
+    "corroboratingSources": 1,
+    "fingerprint": "5fc463cfe13d8d6baa62c1a3",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-11T21:41:17.293Z",
+    "outcome": {
+      "event": {
+        "title": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
+        "fingerprint": "5fc463cfe13d8d6baa62c1a3"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2023,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+    "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+    "summary": "Goldman Sachs asked the SEC to withdraw its Bitcoin Premium Income ETF after seven delays, after buying income ETF issuer NEOS Investments.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1638089906-scaled.jpg",
+    "publishedAt": "2026-12-11T17:51:22.000Z",
+    "collectedAt": "2026-12-11T21:41:14.932Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b944e8090094fa3102fd0275",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-11T21:41:18.490Z",
+    "outcome": {
+      "event": {
+        "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+        "fingerprint": "b944e8090094fa3102fd0275"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2024,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
+    "summary": "In today's newsletter, bitcoin long liquidations near $10 billion in Q4; a dormant bitcoin whale moves $28 million after more than 15 years; and more.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1319490313-scaled.jpg",
+    "publishedAt": "2026-12-11T05:35:00.000Z",
+    "collectedAt": "2026-12-11T21:41:14.932Z",
+    "corroboratingSources": 1,
+    "fingerprint": "6209ada1f08f3f21c85bb915",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-11T21:41:19.703Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
+        "fingerprint": "6209ada1f08f3f21c85bb915"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2025,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+    "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JV9FC824AWPEFVNASC1KQB/hi-goldman-sachs-and-bitcoin-etf-1.png",
+    "publishedAt": "2026-12-11T17:05:44.000Z",
+    "collectedAt": "2026-12-11T21:41:14.932Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f023e3bf72bf0079ac6c4aee",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-11T21:41:20.940Z",
+    "outcome": {
+      "event": {
+        "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+        "fingerprint": "f023e3bf72bf0079ac6c4aee"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2026,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
+    "link": "https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin",
+    "summary": "Bitcoin Magazine\n\nGoldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch\nGoldman Sachs ETF Trust asked the SEC on Thursday to withdraw its Bitcoin Premium Income ETF, eight days after Goldman closed its purchase of options-fund manager NEOS Investments.\nThis post Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Goldman-Sachs-Withdraws-Planned-Bitcoin-Premium-Income-ETF-Before-Launch.jpg",
+    "publishedAt": "2026-12-11T17:15:00.000Z",
+    "collectedAt": "2026-12-11T21:41:14.932Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b0d49a3f5af511b0ce232e37",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-11T21:41:22.103Z",
+    "outcome": {
+      "event": {
+        "title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
+        "fingerprint": "b0d49a3f5af511b0ce232e37"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2027,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
