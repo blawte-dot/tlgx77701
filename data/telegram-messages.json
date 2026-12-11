@@ -13316,5 +13316,40 @@
     "hasImage": true,
     "eventFingerprint": "5ee69aa0df197a193eeb6714",
     "timestamp": "2026-12-10T10:17:54.896Z"
+  },
+  {
+    "messageId": 2018,
+    "text": "Are markets celebrating a cool headline while ignoring the persistent heat underneath?\n\nNovember’s U.S. CPI print showed headline inflation ticking lower, yet core price pressures continue to run stubbornly hot well above the Federal Reserve's 2% objective. \n\nThe data arrived barely 24 hours after the central bank delivered another rate hike alongside guidance pointing to a higher-for-longer path extending deep into 2027. \n\nEquities and crypto initially caught a relief bid on the softer headline number, but the underlying arithmetic leaves little room for an imminent policy pivot. \n\n#Macro",
+    "hasImage": true,
+    "eventFingerprint": "ca1364abaeef0f793d3dc15d",
+    "timestamp": "2026-12-11T04:06:49.135Z"
+  },
+  {
+    "messageId": 2019,
+    "text": "Leverage unwinds rarely happen in isolation. \n\nBitcoin long liquidations have surged toward $10 billion with three full weeks left in the fourth quarter. \n\nData from The Block shows forced closures have more than tripled compared to the previous quarter, marking the second-highest quarterly washout on record. \n\nWhen positioning skews this heavily in one direction, the resulting cascade tends to clean out open interest faster than spot demand can absorb it.",
+    "hasImage": true,
+    "eventFingerprint": "bc3f7d9ff50a721b7c4e088f",
+    "timestamp": "2026-12-11T04:06:50.117Z"
+  },
+  {
+    "messageId": 2020,
+    "text": "Could legacy financial institutions adapt to post-quantum cryptography faster than a decentralized network bound by consensus? \n\nMacro analyst publication Doomberg argued this week that bitcoin may actually harden itself against quantum computing threats before traditional banking systems catch up. \n\nPointing to the inertia of legacy tech stacks in global finance, the commentary suggests bureaucratic hurdles could leave conventional banks exposed far longer than an asset capable of coordinated network upgrades. \n\nDoomberg also weighed in on central bank policy during the same remarks, characterizing past Federal Reserve rate hikes as deliberate theater designed to engineer the very liquidity strains used to justify subsequent money printing. \n\nWhile the timeline for commercially viable quantum decryption remains heavily debated by computer scientists, the structural differences in how decentralized protocols versus centralized institutions upgrade security continue to draw close scrutiny from macro observers.",
+    "hasImage": true,
+    "eventFingerprint": "1571201188aa148ca9377f25",
+    "timestamp": "2026-12-11T04:06:51.370Z"
+  },
+  {
+    "messageId": 2021,
+    "text": "That is the percentage by which core equity capital requirements are projected to drop for smaller US lenders under finalized regulatory adjustments.\n\nThe Federal Reserve also estimates a 3.5% reduction for the nation's largest, most internationally active institutions as aggregate capital rules undergo a rewrite. \n\nWhile smaller firms see the steepest relief, the recalibration shifts how systemic players will calculate balance sheet buffers going forward.",
+    "hasImage": true,
+    "eventFingerprint": "a7e6aad472b3b3800f3f7a6f",
+    "timestamp": "2026-12-11T04:06:52.365Z"
+  },
+  {
+    "messageId": 2022,
+    "text": "Automated code reviews can’t afford to miss a single line when millions are on the line. \n\nBitGo is rolling out a new enterprise offering called Managed Security, designed to combine AI-assisted infrastructure and code audits with oversight from its human security engineers. \n\nThe service targets both native crypto firms and traditional businesses expanding into digital assets, aiming to catch vulnerabilities before they reach production. \n\nAs automated deployment accelerates across the sector, institutional-grade defense tooling is shifting from optional to standard infrastructure. \n\n#BitGo",
+    "hasImage": true,
+    "eventFingerprint": "ea9f6244c7c0caec5a3cb7a1",
+    "timestamp": "2026-12-11T04:06:55.070Z"
   }
 ]

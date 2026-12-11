@@ -80917,5 +80917,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "U.S. CPI fell in November, but core inflation pressures remained well above Fed's 2% target",
+    "link": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target",
+    "summary": "The report hit one day after the Federal Reserve raised interest rates and pledged continued rate hikes in 2027.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/f5b0c9644ee95194f7128c1593262be6f72f733f-1920x1060.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-10T11:11:25.000Z",
+    "collectedAt": "2026-12-11T04:06:47.094Z",
+    "corroboratingSources": 1,
+    "fingerprint": "ca1364abaeef0f793d3dc15d",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-11T04:06:49.162Z",
+    "outcome": {
+      "event": {
+        "title": "U.S. CPI fell in November, but core inflation pressures remained well above Fed's 2% target",
+        "fingerprint": "ca1364abaeef0f793d3dc15d"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2018,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
+    "link": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
+    "summary": "Bitcoin long liquidations have more than tripled from the previous quarter, with three weeks still remaining in Q4.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1318617593-e1796923409349.jpg",
+    "publishedAt": "2026-12-10T18:57:02.000Z",
+    "collectedAt": "2026-12-11T04:06:47.094Z",
+    "corroboratingSources": 1,
+    "fingerprint": "bc3f7d9ff50a721b7c4e088f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-11T04:06:50.144Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
+        "fingerprint": "bc3f7d9ff50a721b7c4e088f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2019,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do",
+    "link": "https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden",
+    "summary": "Bitcoin Magazine\n\nDoomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do\nDoomberg said Thursday that bitcoin could harden against quantum threats before banks do, and called the Fed’s rate hike “theater to provoke the crisis that’s needed to print.”\nThis post Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://www.youtube.com/embed/XNuDoZWVr_w",
+    "publishedAt": "2026-12-10T21:03:11.000Z",
+    "collectedAt": "2026-12-11T04:06:47.094Z",
+    "corroboratingSources": 1,
+    "fingerprint": "1571201188aa148ca9377f25",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-11T04:06:51.394Z",
+    "outcome": {
+      "event": {
+        "title": "Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do",
+        "fingerprint": "1571201188aa148ca9377f25"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2020,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "US Regulators Finalize Bank Capital Rules, Project Cuts",
+    "link": "https://thedefiant.io/converge/regulation/us-regulators-finalize-bank-capital-rules-project-cuts",
+    "summary": "Fed staff project that aggregate core equity capital requirements will fall 7.9% for smaller banks as a group and 3.5% for the largest, most internationally active firms as a group.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/93f3ef29b9c84094114e373f713830dd9d84b281-2048x1152.webp?fm=webp&q=85",
+    "publishedAt": "2026-12-10T17:05:58.000Z",
+    "collectedAt": "2026-12-11T04:06:47.094Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a7e6aad472b3b3800f3f7a6f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-11T04:06:52.387Z",
+    "outcome": {
+      "event": {
+        "title": "US Regulators Finalize Bank Capital Rules, Project Cuts",
+        "fingerprint": "a7e6aad472b3b3800f3f7a6f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2021,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "BitGo launches AI-assisted security service for businesses in and beyond crypto",
+    "link": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
+    "summary": "BitGo launched Managed Security, offering businesses AI-assisted reviews of code and infrastructure backed by its security engineers.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Screenshot-2026-12-10-at-12.55.39.png",
+    "publishedAt": "2026-12-10T13:01:19.000Z",
+    "collectedAt": "2026-12-11T04:06:47.094Z",
+    "corroboratingSources": 1,
+    "fingerprint": "ea9f6244c7c0caec5a3cb7a1",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-11T04:06:55.097Z",
+    "outcome": {
+      "event": {
+        "title": "BitGo launches AI-assisted security service for businesses in and beyond crypto",
+        "fingerprint": "ea9f6244c7c0caec5a3cb7a1"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2022,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
