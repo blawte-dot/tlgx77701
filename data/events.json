@@ -81327,5 +81327,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market",
+    "link": "https://cryptoslate.com/fed-raises-rates-us-job-losses-bitcoin-bear-market/",
+    "summary": "Slowing American hiring usually gives financial markets a cushion: once job growth stalls, the Federal Reserve typically trims interest rates to keep the economy moving. But in December 2026, that playbook broke down, trapping Bitcoin between fading payrolls and elevated consumer prices. Because Bitcoin has historically rallied when cheap money encourages investors to take bigger…\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-fed-rate-squeeze.webp",
+    "publishedAt": "2026-12-12T11:30:40.000Z",
+    "collectedAt": "2026-12-12T11:42:09.371Z",
+    "corroboratingSources": 1,
+    "fingerprint": "3e33e03285e5489ca80a1c38",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-12T11:42:11.954Z",
+    "outcome": {
+      "event": {
+        "title": "The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market",
+        "fingerprint": "3e33e03285e5489ca80a1c38"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2028,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "The Fed can make Bitcoin trades cheaper to finance without cutting interest rates",
+    "link": "https://cryptoslate.com/the-fed-can-make-bitcoin-trades-cheaper-to-finance-without-cutting-interest-rates/",
+    "summary": "The New York Fed scheduled a return to reserve-management purchases after four monthly schedules at zero, with borrowing costs and spot ETF flows offering distinct signals.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/01-two-controls.webp",
+    "publishedAt": "2026-12-12T03:30:58.000Z",
+    "collectedAt": "2026-12-12T11:42:09.371Z",
+    "corroboratingSources": 1,
+    "fingerprint": "69c4c4bad056fc907d2c4c27",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-12T11:42:13.595Z",
+    "outcome": {
+      "event": {
+        "title": "The Fed can make Bitcoin trades cheaper to finance without cutting interest rates",
+        "fingerprint": "69c4c4bad056fc907d2c4c27"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2029,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Trump Sets Cybersecurity Deadlines for Civilian Agencies",
+    "link": "https://thedefiant.io/frontier/regulation/trump-sets-cybersecurity-deadlines-for-civilian-agencies",
+    "summary": "The Dec. 11 directive calls for voluntary work with AI firms and could tie some federal infrastructure funding to minimum, risk-based cybersecurity practices.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/7955f97a566fdc6ab0331e6a4f3d069e9fa891b8-2048x1152.webp?fm=webp&q=85",
+    "publishedAt": "2026-12-11T22:43:04.000Z",
+    "collectedAt": "2026-12-12T11:42:09.372Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b8cf8ed88c4e02daca0cb00b",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-12T11:42:14.862Z",
+    "outcome": {
+      "event": {
+        "title": "Trump Sets Cybersecurity Deadlines for Civilian Agencies",
+        "fingerprint": "b8cf8ed88c4e02daca0cb00b"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2030,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design",
+    "link": "https://bitcoinmagazine.com/news/block-xyz-speeds-up-post-quantum",
+    "summary": "Bitcoin Magazine\n\nBlock (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design\nBlock said Thursday it is speeding up post-quantum work across Cash App, Square, Bitkey and Proto, and welcomed the bitcoin developers’ cryptography upgrade design.\nThis post Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/Bitcoin-Maxi-Jack-Dorsey-Unveils-Chat-App.jpg",
+    "publishedAt": "2026-12-11T14:55:00.000Z",
+    "collectedAt": "2026-12-12T11:42:09.371Z",
+    "corroboratingSources": 1,
+    "fingerprint": "dfbd4a2cbab5f8d40de6a799",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-12T11:42:16.051Z",
+    "outcome": {
+      "event": {
+        "title": "Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design",
+        "fingerprint": "dfbd4a2cbab5f8d40de6a799"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2031,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Fed Plans $10 Billion in T-Bill Buys to Bolster Reserves",
+    "link": "https://thedefiant.io/converge/markets/fed-plans-10-billion-in-t-bill-buys-to-bolster-reserves",
+    "summary": "The New York Fed scheduled six bill-buying operations through Jan. 12, covering about $12.4 billion in reinvestments and the first planned reserve-management purchases since the July–August period.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/c30a51960f3d2b956d2baffc0dcd2a595180ca26-2048x1152.webp?fm=webp&q=85",
+    "publishedAt": "2026-12-12T02:48:29.000Z",
+    "collectedAt": "2026-12-12T11:42:09.372Z",
+    "corroboratingSources": 1,
+    "fingerprint": "cc7853933dc7e36566bbf820",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-12T11:42:17.217Z",
+    "outcome": {
+      "event": {
+        "title": "Fed Plans $10 Billion in T-Bill Buys to Bolster Reserves",
+        "fingerprint": "cc7853933dc7e36566bbf820"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2032,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
