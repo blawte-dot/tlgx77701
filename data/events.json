@@ -81532,5 +81532,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+    "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+    "summary": "About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: \"gg no re see you on x.com.\"",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/de-an-sun-ItMMYe6t5BQ-unsplash-scaled.jpg",
+    "publishedAt": "2026-12-12T16:12:33.000Z",
+    "collectedAt": "2026-12-13T03:52:51.438Z",
+    "corroboratingSources": 1,
+    "fingerprint": "4b7e0b15fe78104451cf30a3",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-13T03:52:53.408Z",
+    "outcome": {
+      "event": {
+        "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+        "fingerprint": "4b7e0b15fe78104451cf30a3"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2033,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again",
+    "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etf-cme-short-unwind/",
+    "summary": "Bitcoin ETFs finished the week with fresh outflows on Friday, while CME leveraged funds increased net shorts in the latest weekly report. The two figures reveal a more complicated picture of institutional demand.",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-etf-outflows-cme-hedge-fund-shorts-256911b40169-750x422.jpg",
+    "publishedAt": "2026-12-13T03:42:21.000Z",
+    "collectedAt": "2026-12-13T03:52:51.438Z",
+    "corroboratingSources": 1,
+    "fingerprint": "c1264449e07f0822f00c6213",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-13T03:52:54.461Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again",
+        "fingerprint": "c1264449e07f0822f00c6213"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2034,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Bitcoin Whales Stay Active Below $50,000, but Are They Buying?",
+    "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-whales-below-50000/",
+    "summary": "Large Bitcoin trades remain active despite the recent market crash. But spot trading data and ETF flows suggest that a lasting recovery still needs stronger demand.",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-whales-selloff-featured-2a43551cb63a-750x422.jpg",
+    "publishedAt": "2026-12-13T02:18:55.000Z",
+    "collectedAt": "2026-12-13T03:52:51.438Z",
+    "corroboratingSources": 1,
+    "fingerprint": "243923a006bca700af88b640",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-13T03:52:55.538Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin Whales Stay Active Below $50,000, but Are They Buying?",
+        "fingerprint": "243923a006bca700af88b640"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2035,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+    "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+    "summary": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2309058996-scaled.jpg",
+    "publishedAt": "2026-12-12T19:01:02.000Z",
+    "collectedAt": "2026-12-13T03:52:51.438Z",
+    "corroboratingSources": 1,
+    "fingerprint": "34ddec6afda95b440be76935",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-13T03:52:56.756Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+        "fingerprint": "34ddec6afda95b440be76935"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2036,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "EchoTrade Completed 200 Token Launches in 2026: Numbers and Growth Report",
+    "link": "https://cryptoslate.com/echotrade-completed-200-token-launches-in-2026-numbers-and-growth-report/",
+    "summary": "EchoTrade, a Dubai-based crypto market maker founded in 2023, supported 200 token launches in 2026. Forty of this year&#039;s launches went through Binance Alpha, and 80% of EchoTrade&#039;s Binance Alpha clients moved on to Binance futures after their listing. The wider crypto market shifted in 2026 and is now in a bear phase, yet EchoTrade…\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/echotrade-200-token-launches-2026-growth-report.jpg",
+    "publishedAt": "2026-12-12T15:19:28.000Z",
+    "collectedAt": "2026-12-13T03:52:51.438Z",
+    "corroboratingSources": 1,
+    "fingerprint": "565d9c60503e97e84c9de335",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-13T03:52:57.823Z",
+    "outcome": {
+      "event": {
+        "title": "EchoTrade Completed 200 Token Launches in 2026: Numbers and Growth Report",
+        "fingerprint": "565d9c60503e97e84c9de335"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2037,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

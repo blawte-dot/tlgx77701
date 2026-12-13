@@ -13421,5 +13421,40 @@
     "hasImage": true,
     "eventFingerprint": "cc7853933dc7e36566bbf820",
     "timestamp": "2026-12-12T11:42:17.195Z"
+  },
+  {
+    "messageId": 2033,
+    "text": "12 seconds was all it took. \n\nA hacker drained $5.2 million from Solana-based protocol Hylo in a lightning-fast exploit, leaving the team with virtually no window to react.\n\nRoughly 40 minutes later, the attacker's wallet broadcasted a final onchain taunt directly to the ledger: \"gg no re see you on x.com.\"\n\nSecurity researchers are currently dissecting the transactions to trace the funds as the protocol works to assess the full extent of the damage.",
+    "hasImage": true,
+    "eventFingerprint": "4b7e0b15fe78104451cf30a3",
+    "timestamp": "2026-12-13T03:52:53.381Z"
+  },
+  {
+    "messageId": 2034,
+    "text": "Institutional caution is creeping back into the order books just as price action tests market resolve.\n\nSpot Bitcoin ETFs wrapped up the week with $197 million in net outflows on Friday, capping off a fragile stretch for exchange-traded products. \n\nAt the same time, the latest CFTC data shows CME leveraged funds expanding their net short positions. \n\nWhen both ETF allocators and macro futures traders step back simultaneously, it signals more than routine volatility. It points to a defensive posture across institutional desks as broader risk markets search for direction.",
+    "hasImage": true,
+    "eventFingerprint": "c1264449e07f0822f00c6213",
+    "timestamp": "2026-12-13T03:52:54.438Z"
+  },
+  {
+    "messageId": 2035,
+    "text": "Whales are panic-scrolling just like the rest of us, they just have an extra comma in their balance sheets.\n\nOn-chain data shows heavy movement below the $50k mark following the latest market washout. \n\nThe catch? Spot volume and ETF flows aren't backing up the dip-buying narrative yet. \n\nMoving coins around a ledger isn't the same thing as catching a falling knife.",
+    "hasImage": true,
+    "eventFingerprint": "243923a006bca700af88b640",
+    "timestamp": "2026-12-13T03:52:55.513Z"
+  },
+  {
+    "messageId": 2036,
+    "text": "Six weeks of bleeding finally came to an end. \n\nU.S. spot Bitcoin ETFs pulled in $571 million net over the past week, snapping a persistent outflow streak even as prices stumbled into the weekend with Friday losses. \n\nData shows Bitcoin and Hyperliquid products stood alone as the only two crypto fund categories to post weekly gains out of 15 tracked sectors. Total U.S. spot crypto ETF inflows finished the week at roughly $493.3 million combined, according to reports from The Block.",
+    "hasImage": true,
+    "eventFingerprint": "34ddec6afda95b440be76935",
+    "timestamp": "2026-12-13T03:52:56.732Z"
+  },
+  {
+    "messageId": 2037,
+    "text": "Liquidity metrics tell one story while broader market conditions tell another. \n\nDubai-based market maker EchoTrade reports supporting 200 token launches across 2026, with 40 listings making it to Binance Alpha. \n\nInternal data shared by the firm indicates that 80 percent of those Binance Alpha clients transitioned to Binance futures following their debut. \n\nThese figures arrive as the wider digital asset market navigates a confirmed bear phase, highlighting a persistent divergence between primary issuance activity and prevailing macro sentiment. \n\n#EchoTrade",
+    "hasImage": true,
+    "eventFingerprint": "565d9c60503e97e84c9de335",
+    "timestamp": "2026-12-13T03:52:57.801Z"
   }
 ]
