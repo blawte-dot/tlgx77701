@@ -81737,5 +81737,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Why Goldman Sachs Quietly Pulled the Plug on Its Bitcoin ETF Just Before Launch",
+    "link": "https://cryptopotato.com/why-goldman-sachs-quietly-pulled-the-plug-on-its-bitcoin-etf-just-before-launch/",
+    "summary": "Goldman Sachs pulled its ETF after numerous delays.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2021/03/GoldmanBitcoin.jpg",
+    "publishedAt": "2026-12-13T18:25:19.000Z",
+    "collectedAt": "2026-12-13T18:48:55.751Z",
+    "corroboratingSources": 1,
+    "fingerprint": "0119daf190681b96464db366",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-13T18:48:57.587Z",
+    "outcome": {
+      "event": {
+        "title": "Why Goldman Sachs Quietly Pulled the Plug on Its Bitcoin ETF Just Before Launch",
+        "fingerprint": "0119daf190681b96464db366"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2038,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+    "link": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+    "summary": "The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/529bca0429dd58d74ed5af749ac6b629b6aecccf-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-13T17:56:09.000Z",
+    "collectedAt": "2026-12-13T18:48:55.751Z",
+    "corroboratingSources": 1,
+    "fingerprint": "54c99493ebad62dc71bddc30",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-13T18:48:59.196Z",
+    "outcome": {
+      "event": {
+        "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+        "fingerprint": "54c99493ebad62dc71bddc30"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2039,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+    "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "“For the average citizen, online sports betting is inescapable,” the report said.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9QMT4QTYGX3B5HM4WQSCXC2/sports-fan-football-1.jpg",
+    "publishedAt": "2026-12-13T12:15:00.000Z",
+    "collectedAt": "2026-12-13T18:48:55.751Z",
+    "corroboratingSources": 1,
+    "fingerprint": "5014ccf46ae54f840b540f89",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": true
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-13T18:49:00.260Z",
+    "outcome": {
+      "event": {
+        "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+        "fingerprint": "5014ccf46ae54f840b540f89"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2040,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Bitcoin Whale Moves $28M in BTC for the First Time in 15 Years",
+    "link": "https://cryptopotato.com/bitcoin-whale-moves-28m-in-btc-for-the-first-time-in-15-years/",
+    "summary": "The whale's own address had shown its public key on-chain since its first outgoing transfers in 2011.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2024/09/BTC-Whales_CB.jpg",
+    "publishedAt": "2026-12-13T17:06:53.000Z",
+    "collectedAt": "2026-12-13T18:48:55.751Z",
+    "corroboratingSources": 1,
+    "fingerprint": "08f8a847e720a3535de74e41",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-13T18:49:01.456Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin Whale Moves $28M in BTC for the First Time in 15 Years",
+        "fingerprint": "08f8a847e720a3535de74e41"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2041,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+    "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1.jpg",
+    "publishedAt": "2026-12-13T10:11:00.000Z",
+    "collectedAt": "2026-12-13T18:48:55.751Z",
+    "corroboratingSources": 1,
+    "fingerprint": "390fdab61302324c2103658a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-13T18:49:02.353Z",
+    "outcome": {
+      "event": {
+        "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+        "fingerprint": "390fdab61302324c2103658a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2042,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

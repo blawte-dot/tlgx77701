@@ -15379,5 +15379,45 @@
     "hasImage": true,
     "eventFingerprint": "565d9c60503e97e84c9de335",
     "timestamp": "2026-12-13T03:52:57.812Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2038,
+    "text": "The timeline for institutional crypto access just hit another unexpected speedbump. 📉\n\nGoldman Sachs has quietly shelved its planned Bitcoin ETF product, walking away from the filing following a prolonged series of regulatory delays and shifting internal priorities. \n\nWhile competitors rushed to capture market share in the spot ETF arena, Wall Street's legacy banking giant opted to step back rather than push forward into an increasingly crowded and heavily contested field. \n\nFor now, the bank's digital asset strategy remains focused on infrastructure and private client services rather than a retail-facing fund.",
+    "hasImage": true,
+    "eventFingerprint": "0119daf190681b96464db366",
+    "timestamp": "2026-12-13T18:48:57.576Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2039,
+    "text": "Could autonomous AI agents trigger a bank run before human executives even realize the liquidity drain has begun?\n\nThat exact threat is driving a new structural bet in Wyoming. \n\nN3XT has launched as a blockchain-based bank operating on a strict full-reserve model, backing every dollar of customer deposits 1:1 with cash and short-term US Treasuries. \n\nThe strategy is designed to eliminate traditional fractional-reserve vulnerability while supporting instant, around-the-clock settlement. \n\nAs automated trading systems and AI algorithms compress financial reaction times from hours to milliseconds, standard banking architecture is facing unprecedented stress tests. Full-reserve digital banking is positioning itself as the structural answer.",
+    "hasImage": true,
+    "eventFingerprint": "54c99493ebad62dc71bddc30",
+    "timestamp": "2026-12-13T18:48:59.186Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2040,
+    "text": "Can the gamification of risk-taking bleed far beyond digital assets and into the broader economy?\n\nUnconfirmed reports suggest a troubling correlation between the surge in online sports betting and rising rates of US bankruptcies and suicides. \n\nA newly circulating study points to the inescapable nature of mobile wagering platforms for average consumers. \n\nWhile precise causal links remain unverified by broader macroeconomic data, policymakers are increasingly scrutinizing how accessible leverage impacts household financial distress. \n\n#Macro",
+    "hasImage": true,
+    "eventFingerprint": "5014ccf46ae54f840b540f89",
+    "timestamp": "2026-12-13T18:49:00.251Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2041,
+    "text": "Satoshi-era coins waking up always demands a second look.\n\nOn-chain data shows a wallet holding roughly $28 million in Bitcoin just moved funds for the first time in 15 years. \n\nWhat makes this transfer notable beyond the age of the coins: the address had exposed its public key on-chain during outgoing transfers as far back as 2011, leaving it theoretically vulnerable to cryptographic signature reuse attacks if mishandled. \n\nWhether this is an early miner consolidating dust or an institutional custodian dusting off cold storage remains unconfirmed.\n\n#Bitcoin",
+    "hasImage": true,
+    "eventFingerprint": "08f8a847e720a3535de74e41",
+    "timestamp": "2026-12-13T18:49:01.445Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2042,
+    "text": "Can global leaders keep pace with an industry where security failures nearly tripled in a single year?\n\nAustralian Prime Minister Anthony Albanese is set to address the escalating wave of cyberattacks with artificial intelligence chiefs at the G-20 summit. \n\nThe discussions arrive as blockchain security platform Immunefi reports that crypto-related exploits nearly tripled during the first eleven months of 2026. \n\nCross-border coordination on AI and digital infrastructure remains a central focus as the summit gets underway.",
+    "hasImage": true,
+    "eventFingerprint": "390fdab61302324c2103658a",
+    "timestamp": "2026-12-13T18:49:02.344Z"
   }
 ]
