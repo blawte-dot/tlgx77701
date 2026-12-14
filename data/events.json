@@ -81942,5 +81942,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports",
+    "link": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
+    "summary": "Through the partnership, Kbank aims to cut overseas remittance times from several days to seconds or minutes while lowering fees.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kbank-e1797231997196.webp",
+    "publishedAt": "2026-12-14T07:26:27.000Z",
+    "collectedAt": "2026-12-14T08:28:45.825Z",
+    "corroboratingSources": 1,
+    "fingerprint": "bc28d491dae696ca08bc59cd",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-14T08:28:47.981Z",
+    "outcome": {
+      "event": {
+        "title": "South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports",
+        "fingerprint": "bc28d491dae696ca08bc59cd"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2043,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+    "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SNMB5YVF5RDY8PGH6CXG0Y/huge-bitcoin-walks-the-city.jpg",
+    "publishedAt": "2026-12-14T07:36:02.000Z",
+    "collectedAt": "2026-12-14T08:28:45.825Z",
+    "corroboratingSources": 1,
+    "fingerprint": "7f0db23f0c9339ea23867ce5",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-14T08:28:49.168Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+        "fingerprint": "7f0db23f0c9339ea23867ce5"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2044,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Ethereum's Lubin Sees 'Epic' Opportunity Amid AI Security Crisis",
+    "link": "https://u.today/ethereums-lubin-sees-epic-opportunity-amid-ai-security-crisis",
+    "summary": "Ethereum co-founder Joseph Lubin believes the AI cybersecurity crisis could become a historic catalyst for Ethereum's emergence as critical global infrastructure.",
+    "image": null,
+    "publishedAt": "2026-12-14T07:09:40.000Z",
+    "collectedAt": "2026-12-14T08:28:45.825Z",
+    "corroboratingSources": 1,
+    "fingerprint": "1bee387f7b6228b021f506c2",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-14T08:28:50.979Z",
+    "outcome": {
+      "event": {
+        "title": "Ethereum's Lubin Sees 'Epic' Opportunity Amid AI Security Crisis",
+        "fingerprint": "1bee387f7b6228b021f506c2"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2045,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
+    "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
+    "summary": "BitGo CEO Mike Belshe warns that SHRINCS, a leading post-quantum proposal, could weaken Bitcoin by making wallet security depend on flawlessly tracking every one-time key.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/422bf0c58d3c5d984b8ee7f8a379b85250db7bc2-6016x4016.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-14T05:16:13.000Z",
+    "collectedAt": "2026-12-14T08:28:45.825Z",
+    "corroboratingSources": 1,
+    "fingerprint": "e30edc7c0953721d675129b8",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-14T08:28:52.150Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
+        "fingerprint": "e30edc7c0953721d675129b8"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2046,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment?",
+    "link": "https://www.newsbtc.com/bitcoin-news/is-crypto-a-good-investment/",
+    "summary": "Crypto remains in extreme fear despite the return of Bitcoin ETF inflows. Is the latest sell-off a buying opportunity or a warning of further losses?",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/crypto-investment-extreme-fear-featured-11bbc9e3440f-750x422.jpg",
+    "publishedAt": "2026-12-14T08:14:01.000Z",
+    "collectedAt": "2026-12-14T08:28:45.825Z",
+    "corroboratingSources": 1,
+    "fingerprint": "7d7e11da39bc023bb6617b4c",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-14T08:28:53.517Z",
+    "outcome": {
+      "event": {
+        "title": "Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment?",
+        "fingerprint": "7d7e11da39bc023bb6617b4c"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2047,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

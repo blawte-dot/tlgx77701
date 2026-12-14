@@ -15419,5 +15419,45 @@
     "hasImage": true,
     "eventFingerprint": "390fdab61302324c2103658a",
     "timestamp": "2026-12-13T18:49:02.344Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2043,
+    "text": "Traditional cross-border payments remain an embarrassment to modern banking. \n\nSouth Korea's Kbank is moving to fix that by partnering with Japan's SBI Holdings to build a blockchain-based stablecoin remittance network. \n\nThe initiative aims to slash settlement times from several days down to seconds while cutting intermediary fees. \n\nRather than waiting on legacy correspondent banking rails, the system leverages digital assets to clear international transfers instantly. \n\nAdoption in Asian markets continues to quietly shift from speculative trading toward institutional infrastructure.",
+    "hasImage": true,
+    "eventFingerprint": "bc28d491dae696ca08bc59cd",
+    "timestamp": "2026-12-14T08:28:47.968Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2044,
+    "text": "Can seven weeks of bleeding capital reverse in just five days?\n\nUS spot Bitcoin ETFs pulled in $571 million last week, snapping a persistent six-week streak of net outflows that had weighed heavily on market sentiment. \n\nThe relief was short-lived. \n\nFresh withdrawals resumed almost immediately following the Federal Reserve's latest interest rate decision, signaling that macro headwinds continue to dictate institutional risk appetite. \n\nLiquidity remains highly reactive to central bank policy, with capital moving quickly at the first sign of shifting rate expectations.",
+    "hasImage": true,
+    "eventFingerprint": "7f0db23f0c9339ea23867ce5",
+    "timestamp": "2026-12-14T08:28:49.155Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2045,
+    "text": "Decentralized infrastructure is increasingly being framed as the only secure counterweight to modern artificial intelligence.\n\nEthereum co-founder Joseph Lubin argues that the escalating AI cybersecurity crisis could serve as a historic catalyst for the network, positioning it as foundational global settlement layers. \n\nCan decentralized trust realistically scale fast enough to secure an autonomous AI-driven economy, or is the technical friction still too high? Share your perspective below.",
+    "hasImage": true,
+    "eventFingerprint": "1bee387f7b6228b021f506c2",
+    "timestamp": "2026-12-14T08:28:50.968Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2046,
+    "text": "Post-quantum cryptography is supposed to save Bitcoin from future supercomputers.\n\nInstead, a leading proposal might just give us a new way to brick our own wallets.\n\nBitGo CEO Mike Belshe pointed out the flaw in the SHRINCS framework this week: it shifts security away from pure mathematics and onto the flawless tracking of every single one-time key ever used. \n\nOne missed UTXO, and the scheme falls apart. \n\nFixing the quantum threat by introducing a massive human or software bookkeeping error doesn't sound like an upgrade.",
+    "hasImage": true,
+    "eventFingerprint": "e30edc7c0953721d675129b8",
+    "timestamp": "2026-12-14T08:28:52.137Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2047,
+    "text": "Extreme fear readings rarely mark the absolute bottom, but they have historically signaled major accumulation zones for patient capital. \n\nThe Crypto Fear and Greed Index just plunged to 6 out of 100, even as Bitcoin ETFs start seeing inflows return. \n\nAre you treating this washout as a generational entry point, or do the macro headwinds suggest further downside is incoming? Drop your take below.",
+    "hasImage": true,
+    "eventFingerprint": "7d7e11da39bc023bb6617b4c",
+    "timestamp": "2026-12-14T08:28:53.505Z"
   }
 ]
