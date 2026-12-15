@@ -82147,5 +82147,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+    "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W2E36HMTCP0ZWHJ8PK72HW/hi-crypto-needs-to-self-regulate-before-regulators-crack-down.jpg",
+    "publishedAt": "2026-12-15T05:38:11.000Z",
+    "collectedAt": "2026-12-15T06:04:31.409Z",
+    "corroboratingSources": 1,
+    "fingerprint": "0f76301dbf470abe66f42772",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-15T06:04:35.398Z",
+    "outcome": {
+      "event": {
+        "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+        "fingerprint": "0f76301dbf470abe66f42772"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2048,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "KBank’s Partnership With SBI Holdings Opens Potential Opportunities for Ripple",
+    "link": "https://u.today/kbanks-partnership-with-sbi-holdings-opens-potential-opportunities-for-ripple",
+    "summary": "KBank and SBI Holdings sign a memorandum of understanding (MoU) to explore cross-border transfers using stablecoins.",
+    "image": null,
+    "publishedAt": "2026-12-14T12:26:06.000Z",
+    "collectedAt": "2026-12-15T06:04:31.409Z",
+    "corroboratingSources": 1,
+    "fingerprint": "7e4afeeb8e2a1de52199decd",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-15T06:04:38.801Z",
+    "outcome": {
+      "event": {
+        "title": "KBank’s Partnership With SBI Holdings Opens Potential Opportunities for Ripple",
+        "fingerprint": "7e4afeeb8e2a1de52199decd"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2049,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Decrypt",
+    "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
+    "link": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
+    "summary": "Researchers uncovered an AI-assisted hacking campaign targeting dozens of U.S. government agencies, days after Microsoft released a patch for the vulnerability.",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/08/crime_hacker-gID_7.png",
+    "publishedAt": "2026-12-14T17:06:54.000Z",
+    "collectedAt": "2026-12-15T06:04:31.409Z",
+    "corroboratingSources": 1,
+    "fingerprint": "6296960040bb941af507ee67",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-15T06:04:41.323Z",
+    "outcome": {
+      "event": {
+        "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
+        "fingerprint": "6296960040bb941af507ee67"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2050,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Shiba Inu Dev Warns: Hold Off on Etherscan Wallet Connections Amid Security Scare",
+    "link": "https://u.today/shiba-inu-dev-warns-hold-off-on-etherscan-wallet-connections-amid-security-scare",
+    "summary": "Etherscan revealed attackers had exploited two recently identified Microsoft security vulnerabilities to compromise some of its servers.",
+    "image": null,
+    "publishedAt": "2026-12-14T14:30:24.000Z",
+    "collectedAt": "2026-12-15T06:04:31.409Z",
+    "corroboratingSources": 1,
+    "fingerprint": "20838cf3abd458765fb01ecc",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-15T06:04:44.021Z",
+    "outcome": {
+      "event": {
+        "title": "Shiba Inu Dev Warns: Hold Off on Etherscan Wallet Connections Amid Security Scare",
+        "fingerprint": "20838cf3abd458765fb01ecc"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2051,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "AMBCrypto",
+    "title": "Extreme Fear remains for 10 days straight &#8211; Bitcoin whales are buying anyway",
+    "link": "https://ambcrypto.com/extreme-fear-remains-for-10-days-straight-bitcoin-whales-are-buying-anyway/",
+    "summary": "Bitcoin whales and ETFs diverge from extreme fear as bottom signals emerge.",
+    "image": null,
+    "publishedAt": "2026-12-14T14:00:54.000Z",
+    "collectedAt": "2026-12-15T06:04:31.409Z",
+    "corroboratingSources": 1,
+    "fingerprint": "2d4027c4ddf5ff888efb2aac",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-15T06:04:47.259Z",
+    "outcome": {
+      "event": {
+        "title": "Extreme Fear remains for 10 days straight &#8211; Bitcoin whales are buying anyway",
+        "fingerprint": "2d4027c4ddf5ff888efb2aac"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2052,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
