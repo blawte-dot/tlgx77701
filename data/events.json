@@ -82557,5 +82557,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
+    "link": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
+    "summary": "Coinbase launches tokens tracking 11 BlackRock iShares ETFs, including IBIT, IVV, SOXX, and IAU, offering eligible non-U.S. investors 24/7 trading on Base.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-169190676-scaled.jpg",
+    "publishedAt": "2026-12-16T13:00:00.000Z",
+    "collectedAt": "2026-12-16T13:56:39.621Z",
+    "corroboratingSources": 1,
+    "fingerprint": "aa4147d6493bea8b14f0609b",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-16T13:56:42.595Z",
+    "outcome": {
+      "event": {
+        "title": "Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
+        "fingerprint": "aa4147d6493bea8b14f0609b"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2058,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
+    "link": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
+    "summary": "Coinbase is rolling out tokens backed by 11 BlackRock ETFs, giving investors access to a broader range of assets through blockchain-based markets.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/26cc03f1fcde435550e8c780b6b3c3763037444e-3840x2160.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-16T13:00:00.000Z",
+    "collectedAt": "2026-12-16T13:56:39.621Z",
+    "corroboratingSources": 1,
+    "fingerprint": "6568b3329263fbe0f40f5ed6",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-16T13:56:44.552Z",
+    "outcome": {
+      "event": {
+        "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
+        "fingerprint": "6568b3329263fbe0f40f5ed6"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2059,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "ZKsync Reports Sub-Second Median for Ethereum Proofs",
+    "link": "https://thedefiant.io/news/infrastructure/zksync-reports-sub-second-median-for-ethereum-proofs",
+    "summary": "Earthbender took a median 0.75 seconds on one server GPU across 7,200 past mainnet blocks, ZKsync said. The test stopped at proof generation.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/6e0737473890fca8528d32ce6f8e9da0ebfd07ff-2048x1152.webp?fm=webp&q=85",
+    "publishedAt": "2026-12-15T15:46:10.000Z",
+    "collectedAt": "2026-12-16T13:56:39.621Z",
+    "corroboratingSources": 1,
+    "fingerprint": "db5dca630dd01b49a6d7f0cb",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-16T13:56:51.769Z",
+    "outcome": {
+      "event": {
+        "title": "ZKsync Reports Sub-Second Median for Ethereum Proofs",
+        "fingerprint": "db5dca630dd01b49a6d7f0cb"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2060,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "XRP Whale Withdrawals Crash 76% on Binance, Hitting a Six Year Low",
+    "link": "https://www.newsbtc.com/altcoin-news/xrp-whale-outflows-binance-six-year-low/",
+    "summary": "XRP whale withdrawals from Binance have fallen to a reported low since 2020. The 76% drop since October offers little evidence that large buyers are returning.",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/xrp-whale-outflows-binance-featured-80969e443f5f-750x422.jpg",
+    "publishedAt": "2026-12-16T08:34:04.000Z",
+    "collectedAt": "2026-12-16T13:56:39.621Z",
+    "corroboratingSources": 1,
+    "fingerprint": "d0ef8a6561c4ede0a3614ea7",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-16T13:56:58.011Z",
+    "outcome": {
+      "event": {
+        "title": "XRP Whale Withdrawals Crash 76% on Binance, Hitting a Six Year Low",
+        "fingerprint": "d0ef8a6561c4ede0a3614ea7"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2061,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "AMBCrypto",
+    "title": "Crypto theft surges 210% in 2026 as hackers steal nearly $9B &#8211; Report",
+    "link": "https://ambcrypto.com/crypto-theft-surges-210-in-2026-as-hackers-steal-nearly-9b-report/",
+    "summary": "Crypto theft reached a record high in 2026, with the Binance hack accounting for nearly 70% of total losses.",
+    "image": null,
+    "publishedAt": "2026-12-16T01:00:03.000Z",
+    "collectedAt": "2026-12-16T13:56:39.621Z",
+    "corroboratingSources": 1,
+    "fingerprint": "ab1006e908760b633393d1e3",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-16T13:57:02.705Z",
+    "outcome": {
+      "event": {
+        "title": "Crypto theft surges 210% in 2026 as hackers steal nearly $9B &#8211; Report",
+        "fingerprint": "ab1006e908760b633393d1e3"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2062,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

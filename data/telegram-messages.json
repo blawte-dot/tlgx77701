@@ -13596,5 +13596,40 @@
     "hasImage": true,
     "eventFingerprint": "a6b7158e80f4661591778d1b",
     "timestamp": "2026-12-16T02:47:34.823Z"
+  },
+  {
+    "messageId": 2058,
+    "text": "Is traditional finance finally operating on a 24-hour clock?\n\nCoinbase has just bridged traditional markets onto its Layer 2 network Base by launching tokenized versions of eleven BlackRock iShares exchange-traded funds. \n\nEligible non-U.S. investors can now trade products tracking the iShares Bitcoin Trust, the S&P 500, gold, and semiconductor stocks around the clock. \n\nThe move represents a significant push to bring mainstream financial instruments directly on-chain, removing standard market hours for participating users. \n\nSettlement mechanics and regulatory perimeters for these wrapped assets outside the United States remain the primary variables to watch as adoption scales.",
+    "hasImage": true,
+    "eventFingerprint": "aa4147d6493bea8b14f0609b",
+    "timestamp": "2026-12-16T13:56:42.570Z"
+  },
+  {
+    "messageId": 2059,
+    "text": "Wall Street is moving its ledger onto the blockchain.\n\nCoinbase has launched a suite of tokenized assets backed by 11 BlackRock iShares ETFs, marking a significant bridge between traditional financial products and the Base ecosystem. \n\nThis infrastructure allows investors to interact with institutional-grade funds directly on-chain. Rather than tracking synthetic derivatives, these tokens are designed to provide exposure to the underlying ETF performance.\n\nThe move signals a shift in how asset managers view liquidity. By leveraging Coinbase’s layer-2 network, BlackRock is pushing for faster settlement times and 24/7 accessibility for products previously locked within standard market hours.\n\nWhile the current rollout focuses on accessibility, the underlying technology points to a broader trend: the inevitable tokenization of global debt and equity markets. \n\n#Tokenization",
+    "hasImage": true,
+    "eventFingerprint": "6568b3329263fbe0f40f5ed6",
+    "timestamp": "2026-12-16T13:56:44.531Z"
+  },
+  {
+    "messageId": 2060,
+    "text": "Zero-knowledge proofs on Ethereum just hit a major speed milestone.\n\nZKsync’s latest performance test for its \"Earthbender\" prover shows a median proof generation time of 0.75 seconds. This metric was derived from processing 7,200 historical mainnet blocks on a single server-grade GPU.\n\nWhile proof generation has historically been a significant bottleneck for scaling, this result suggests the latency gap is closing rapidly. It is important to note these figures reflect the proof generation stage in isolation, rather than the full transaction lifecycle or finality on Layer 1.\n\nIf these speeds prove sustainable under live, heavy-load conditions, the overhead required to maintain Ethereum’s security while scaling throughput will drop substantially. ⚡",
+    "hasImage": true,
+    "eventFingerprint": "db5dca630dd01b49a6d7f0cb",
+    "timestamp": "2026-12-16T13:56:51.743Z"
+  },
+  {
+    "messageId": 2061,
+    "text": "XRP whale activity on Binance has evaporated.\n\nWithdrawals by large holders have plummeted 76% since October, marking the lowest levels of movement seen on the exchange since 2020. \n\nThe data suggests a lack of conviction from institutional players at current price levels. With whale interest hitting a six-year floor, the market is currently seeing minimal signs of a significant accumulation trend.\n\n#XRP",
+    "hasImage": true,
+    "eventFingerprint": "d0ef8a6561c4ede0a3614ea7",
+    "timestamp": "2026-12-16T13:56:57.989Z"
+  },
+  {
+    "messageId": 2062,
+    "text": "Security across the crypto sector suffered a catastrophic year in 2026.\n\nTotal losses from hacks and exploits surged 210% compared to the previous year, with theft reaching a record $9 billion. \n\nData from AMBCrypto indicates the Binance breach was the primary driver of this spike, accounting for nearly 70% of the total stolen volume. \n\nThe scale of these losses highlights a significant shift in the sophistication of threat actors targeting major liquidity hubs. Market participants are increasingly looking toward improved custody and decentralized security protocols as the primary defense against systemic vulnerabilities.",
+    "hasImage": true,
+    "eventFingerprint": "ab1006e908760b633393d1e3",
+    "timestamp": "2026-12-16T13:57:02.680Z"
   }
 ]
