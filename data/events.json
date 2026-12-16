@@ -82762,5 +82762,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Why Bitcoin is The Cybersecurity Highground",
+    "link": "https://bitcoinmagazine.com/videos/why-bitcoin-is-the-cybersecurity-highground",
+    "summary": "&#9654;Bitcoin Magazine\n\nWhy Bitcoin is The Cybersecurity Highground\nAI hacking is heating up, from nuclear labs and NASA to federal courts, the Patent Office and local governments in 24 states.\nThis post Why Bitcoin is The Cybersecurity Highground first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/9RCIQVjYlCc/hqdefault.jpg",
+    "publishedAt": "2026-12-16T17:30:18.000Z",
+    "collectedAt": "2026-12-16T22:04:27.542Z",
+    "corroboratingSources": 1,
+    "fingerprint": "90100938f66a0334bd05f4d4",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-16T22:04:29.757Z",
+    "outcome": {
+      "event": {
+        "title": "Why Bitcoin is The Cybersecurity Highground",
+        "fingerprint": "90100938f66a0334bd05f4d4"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2063,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
+    "link": "https://bitcoinmagazine.com/news/coinbase-launches-11-tokens-tracking",
+    "summary": "Bitcoin Magazine\n\nCoinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base\nCoinbase added 11 tokens referencing BlackRock’s iShares ETFs to its tokenized stock lineup on Base, each backed by an ETF share in custody, and said its tokenized stocks have passed $11 billion in trading volume since August.\nThis post Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Gives-1-Million-to-Localhost-Research-for-Quantum-Resistant-Bitcoin-Signatures.jpg",
+    "publishedAt": "2026-12-16T14:58:00.000Z",
+    "collectedAt": "2026-12-16T22:04:27.542Z",
+    "corroboratingSources": 2,
+    "fingerprint": "c8f4a0401a6668958a218b44",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9.5,
+    "processedAt": "2026-12-16T22:04:32.991Z",
+    "outcome": {
+      "event": {
+        "title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
+        "fingerprint": "c8f4a0401a6668958a218b44"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2064,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
+    "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+    "summary": "Robinhood Markets is seeking a federal bank charter from the Office of the Comptroller of the Currency to offer custody services.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2305766397-594x594-1.jpg",
+    "publishedAt": "2026-12-16T19:21:42.000Z",
+    "collectedAt": "2026-12-16T22:04:27.541Z",
+    "corroboratingSources": 1,
+    "fingerprint": "8fc72a60a8300d92c0104dae",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-16T22:04:35.256Z",
+    "outcome": {
+      "event": {
+        "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
+        "fingerprint": "8fc72a60a8300d92c0104dae"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2065,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Decrypt",
+    "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+    "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+    "summary": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/12/DOJ-gID_7.jpg",
+    "publishedAt": "2026-12-16T18:19:29.000Z",
+    "collectedAt": "2026-12-16T22:04:27.542Z",
+    "corroboratingSources": 1,
+    "fingerprint": "908e0b5a42dfeb1550808e39",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": true
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-16T22:04:37.730Z",
+    "outcome": {
+      "event": {
+        "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+        "fingerprint": "908e0b5a42dfeb1550808e39"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2066,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "DOJ Names Five Banks in Political Debanking Report",
+    "link": "https://thedefiant.io/converge/regulation/doj-names-five-banks-in-political-debanking-report",
+    "summary": "Federal investigators said political and religious views played a role in some decisions to deny or cut off financial services. The release announced no charges.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/f23d9afd1ff3a3d892834cec8938a1f80ddcf833-2048x1152.webp?fm=webp&q=85",
+    "publishedAt": "2026-12-16T17:21:40.000Z",
+    "collectedAt": "2026-12-16T22:04:27.542Z",
+    "corroboratingSources": 1,
+    "fingerprint": "74b23925eb850bd77c9f51e4",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-16T22:04:39.317Z",
+    "outcome": {
+      "event": {
+        "title": "DOJ Names Five Banks in Political Debanking Report",
+        "fingerprint": "74b23925eb850bd77c9f51e4"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2067,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
