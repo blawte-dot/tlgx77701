@@ -82352,5 +82352,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+    "link": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
+    "summary": "The SEC staff's no-action letter could provide a blueprint for other asset managers looking to issue blockchain-based shares within regulated ETFs.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/2a2c6916605bafe81e688286a284650877fbdff1-1920x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-15T17:43:48.000Z",
+    "collectedAt": "2026-12-16T02:47:09.719Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a6fd4ea987cb37990279ff3f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-16T02:47:17.719Z",
+    "outcome": {
+      "event": {
+        "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+        "fingerprint": "a6fd4ea987cb37990279ff3f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2053,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
+    "link": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+    "summary": "On Tuesday, the SEC's Division of Corporation Finance said it would not recommend charges against WisdomTree for its operation of that ETF.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2261265088-594x594-1.jpg",
+    "publishedAt": "2026-12-15T17:37:29.000Z",
+    "collectedAt": "2026-12-16T02:47:09.719Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b5a5d75e33f5305c2cdc405b",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-16T02:47:26.198Z",
+    "outcome": {
+      "event": {
+        "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
+        "fingerprint": "b5a5d75e33f5305c2cdc405b"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2054,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Lyn Alden on Bitcoin &#038; AI Hacking’s Threat to Markets",
+    "link": "https://bitcoinmagazine.com/videos/lyn-alden-on-bitcoin-ai-hackings-threat-to-markets",
+    "summary": "&#9654;Bitcoin Magazine\n\nLyn Alden on Bitcoin &amp; AI Hacking’s Threat to Markets\nLyn Alden, founder of Lyn Alden Investment Strategy, says the hacks on Bitcoin are still alleged, while Microsoft and other companies face real security issues.\nThis post Lyn Alden on Bitcoin &amp; AI Hacking’s Threat to Markets first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/xVD7HicfNIo/hqdefault.jpg",
+    "publishedAt": "2026-12-15T20:00:53.000Z",
+    "collectedAt": "2026-12-16T02:47:09.719Z",
+    "corroboratingSources": 1,
+    "fingerprint": "836b09cd30ebc3182f256b46",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": true
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-16T02:47:27.800Z",
+    "outcome": {
+      "event": {
+        "title": "Lyn Alden on Bitcoin &#038; AI Hacking’s Threat to Markets",
+        "fingerprint": "836b09cd30ebc3182f256b46"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2055,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+    "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XG0QYEBFZGMX2DMHA0TF9W/hi-why-weisdomtree-needs-a-stablecoin-1.png",
+    "publishedAt": "2026-12-15T21:47:40.000Z",
+    "collectedAt": "2026-12-16T02:47:09.719Z",
+    "corroboratingSources": 1,
+    "fingerprint": "1d199bbd535832394b7a4433",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-16T02:47:31.229Z",
+    "outcome": {
+      "event": {
+        "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+        "fingerprint": "1d199bbd535832394b7a4433"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2056,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+    "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2.jpg",
+    "publishedAt": "2026-12-15T09:48:27.000Z",
+    "collectedAt": "2026-12-16T02:47:09.719Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a6b7158e80f4661591778d1b",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-16T02:47:34.856Z",
+    "outcome": {
+      "event": {
+        "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+        "fingerprint": "a6b7158e80f4661591778d1b"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2057,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
