@@ -13736,5 +13736,40 @@
     "hasImage": true,
     "eventFingerprint": "2b573a9e2e567d3866ebdd0a",
     "timestamp": "2026-12-17T09:33:16.224Z"
+  },
+  {
+    "messageId": 2078,
+    "text": "Ten billion dollars vanished from crypto ecosystems over the course of 2026, marking a historic high for digital asset theft.\n\nNew data from Chainalysis points to a sharp escalation in code-related exploits, driven largely by the misuse of advanced AI models. \n\nState-sponsored operations drove the surge. \n\nSuspected North Korean groups alone accounted for roughly $8 billion of the total losses, weaponizing automated tools to scan for and breach protocol vulnerabilities faster than ever. \n\nAs automated threat vectors mature, security infrastructure across the industry faces a structural reckoning.",
+    "hasImage": true,
+    "eventFingerprint": "cf764b22d50962824fbb11b0",
+    "timestamp": "2026-12-17T16:15:23.884Z"
+  },
+  {
+    "messageId": 2079,
+    "text": "Europe just drew another hard line on Russian exposure, and KuCoin is pushing back.\n\nThe exchange announced plans to contest a broad EU transaction ban tied to ongoing sanctions. \n\nFor now, the operational fallout is immediate: users caught in the crosshairs have until January 7 to withdraw their funds. \n\nRegulatory friction across European jurisdictions continues to tighten, forcing platforms and traders alike to navigate an increasingly rigid compliance landscape.",
+    "hasImage": true,
+    "eventFingerprint": "336b7603b6093c36b13f983d",
+    "timestamp": "2026-12-17T16:15:25.171Z"
+  },
+  {
+    "messageId": 2080,
+    "text": "The SEC just handed decentralized Bitcoin lending a rare regulatory carve-out. \n\nStaff at the Division of Corporation Finance confirmed that permissionless onchain lending pools for Bitcoin and non-security assets do not trigger securities laws, provided no central authority controls lender yields. \n\nThe guidance applies specifically to fully automated setups where parameters cannot be altered by an intermediary. \n\n#Bitcoin",
+    "hasImage": true,
+    "eventFingerprint": "4356e1da07a71ad680a663f0",
+    "timestamp": "2026-12-17T16:15:27.340Z"
+  },
+  {
+    "messageId": 2081,
+    "text": "Semiconductor momentum is decoupling from the broader market today.\n\nNvidia is leading the charge with a 5.5% jump in premarket trading, signaling renewed appetite for AI-linked infrastructure.\n\nThe iShares Semiconductor ETF (SOXX) has climbed 3.2%, significantly outperforming the 1.2% gain seen in S&P 500 tracking funds. \n\nBuying pressure is broad across the sector, with notable pre-open gains for AMD, Oracle, and Micron. Markets appear to be pricing in a strong appetite for hardware as core tech earnings remain in focus. 📈",
+    "hasImage": true,
+    "eventFingerprint": "ce406962f53aa7f210a3d280",
+    "timestamp": "2026-12-17T16:15:38.976Z"
+  },
+  {
+    "messageId": 2082,
+    "text": "3 major Japanese megabanks are preparing to launch a shared yen stablecoin by March 2027.\n\nMUFG, Mizuho, and SMBC are reportedly seeking FSA registration to facilitate live transactions through a centralized trust-based model. This move marks a significant shift toward institutionalizing digital assets within Japan’s traditional banking infrastructure.\n\nDoes the involvement of these massive legacy institutions make you more or less optimistic about the future of decentralized stablecoins? \n\n#Stablecoins",
+    "hasImage": true,
+    "eventFingerprint": "326f420951ae571b5d630655",
+    "timestamp": "2026-12-17T16:15:39.939Z"
   }
 ]

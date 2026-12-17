@@ -83377,5 +83377,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+    "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA080GQPFBA2ZHBX2AD5TW57/hi-north-korea-hack-ai.png",
+    "publishedAt": "2026-12-17T14:00:00.000Z",
+    "collectedAt": "2026-12-17T16:15:14.513Z",
+    "corroboratingSources": 1,
+    "fingerprint": "cf764b22d50962824fbb11b0",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-17T16:15:23.922Z",
+    "outcome": {
+      "event": {
+        "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+        "fingerprint": "cf764b22d50962824fbb11b0"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2078,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds",
+    "link": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938",
+    "summary": "KuCoin Global plans to challenge an EU transaction ban and has advised affected users to withdraw funds before Jan. 7.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-936871094-scaled.jpg",
+    "publishedAt": "2026-12-17T15:17:39.000Z",
+    "collectedAt": "2026-12-17T16:15:14.513Z",
+    "corroboratingSources": 1,
+    "fingerprint": "336b7603b6093c36b13f983d",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-17T16:15:25.208Z",
+    "outcome": {
+      "event": {
+        "title": "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds",
+        "fingerprint": "336b7603b6093c36b13f983d"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2079,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
+    "link": "https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending",
+    "summary": "Bitcoin Magazine\n\nSEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws\nThe SEC’s Division of Corporation Finance said permissionless lending pools for bitcoin and other non-security crypto assets do not involve securities offerings when no one can change what lenders earn.\nThis post SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/SEC-Staff-Says-Permissionless-Onchain-Lending-Pools-for-Bitcoin-Fall-Outside-Securities-Laws.jpg",
+    "publishedAt": "2026-12-17T14:58:00.000Z",
+    "collectedAt": "2026-12-17T16:15:14.513Z",
+    "corroboratingSources": 1,
+    "fingerprint": "4356e1da07a71ad680a663f0",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-17T16:15:27.369Z",
+    "outcome": {
+      "event": {
+        "title": "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
+        "fingerprint": "4356e1da07a71ad680a663f0"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2080,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Nvidia Gains 5.5% Premarket as Chip ETF Outpaces S&P 500 Tracker",
+    "link": "https://thedefiant.io/frontier/markets/nvidia-gains-5-5-premarket-as-chip-etf-outpaces-s-p-500-tracker",
+    "summary": "The iShares Semiconductor ETF rose 3.2% before the US open, versus 1.2% for an S&P 500 tracker. AMD, Oracle and Micron also gained.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/7e731813d8a550cc9797359f36b213465e6f0abe-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-17T14:20:58.000Z",
+    "collectedAt": "2026-12-17T16:15:14.513Z",
+    "corroboratingSources": 1,
+    "fingerprint": "ce406962f53aa7f210a3d280",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-17T16:15:39.019Z",
+    "outcome": {
+      "event": {
+        "title": "Nvidia Gains 5.5% Premarket as Chip ETF Outpaces S&P 500 Tracker",
+        "fingerprint": "ce406962f53aa7f210a3d280"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2081,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Japan’s FSA Leans Toward Stablecoin Trading Registrations for Megabanks: Report",
+    "link": "https://thedefiant.io/converge/regulation/japan-s-fsa-leans-toward-stablecoin-trading-registrations-for-megabanks-report",
+    "summary": "MUFG, Mizuho and SMBC are targeting live transactions with a shared yen token by the end of March 2027. A trust bank or similar institution would issue it.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/6ead6cb8fdb2313c4347f0ea85027306320b2ef3-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-17T12:31:40.000Z",
+    "collectedAt": "2026-12-17T16:15:14.513Z",
+    "corroboratingSources": 1,
+    "fingerprint": "326f420951ae571b5d630655",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-17T16:15:39.970Z",
+    "outcome": {
+      "event": {
+        "title": "Japan’s FSA Leans Toward Stablecoin Trading Registrations for Megabanks: Report",
+        "fingerprint": "326f420951ae571b5d630655"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2082,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
