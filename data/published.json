@@ -15619,5 +15619,45 @@
     "hasImage": true,
     "eventFingerprint": "74b23925eb850bd77c9f51e4",
     "timestamp": "2026-12-16T22:04:39.302Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2068,
+    "text": "Traditional finance is quietly testing the plumbing for on-chain treasury management.\n\nSociété Générale has reportedly deployed its EURCV euro stablecoin for internal bank transfers, according to an investigation by *The Big Whale*.\n\nOn-chain data confirms three separate Ethereum mints deposited a total of 500 million EURCV into a single wallet address. However, public blockchain records do not explicitly link those specific minting events to the bank's operational rollout. \n\nMajor institutions continue to build out private and permissioned settlement rails, even as public markets focus on retail price action.",
+    "hasImage": true,
+    "eventFingerprint": "570b970f49cfee75a3c4ce55",
+    "timestamp": "2026-12-17T02:59:11.113Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2069,
+    "text": "The people building frontier AI models are raising alarm bells, and the paper trail is finally reaching a federal court. \n\nSworn statements filed in Rhode Island reveal troubling details about how safety guardrails were handled behind closed doors. \n\nFormer OpenAI and Anthropic employees point to acute internal pressure: outside testing timelines reportedly cut short at OpenAI, while Anthropic narrowed a key security rule just ahead of the Claude Opus 4 rollout. \n\nRegulatory scrutiny over AI safety and corporate governance is moving from op-eds into the courtroom. \n\n#ArtificialIntelligence",
+    "hasImage": true,
+    "eventFingerprint": "b098a11f73a556e5f63a17a9",
+    "timestamp": "2026-12-17T02:59:13.694Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2070,
+    "text": "Seized digital assets are increasingly becoming state-level fiscal tools during times of conflict.\n\nUkraine has successfully raised $7.7 million through its first-ever auction of confiscated cryptocurrency. \n\nState prosecutors announced the funds will be split between national defense efforts and compensating victims of a major hacking syndicate responsible for over $100 million in cumulative losses. \n\nThe transaction marks a notable shift in how law enforcement agencies liquidate and repurpose recovered blockchain holdings.\n\nSource: CoinDesk",
+    "hasImage": true,
+    "eventFingerprint": "1cbb44045f1ab576866d49d3",
+    "timestamp": "2026-12-17T02:59:14.665Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2071,
+    "text": "DeFi just caught an unexpected regulatory break from an unlikely place.\n\nThe SEC clarified Wednesday that certain crypto lending pools fall outside standard securities registration requirements, opening a potential compliance pathway for vaults as the industry debates proper oversight.\n\nWhere does this leave the rest of the sector? \n\nDrop your read below.\n\n#CryptoMarkets",
+    "hasImage": true,
+    "eventFingerprint": "35ad7b5cfcf4955aac6f7b23",
+    "timestamp": "2026-12-17T02:59:18.584Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2072,
+    "text": "Three security failures in less than two months underscore mounting pressure across the ecosystem. \n\nInitia has suffered its third exploit since late October, with the latest incident resulting in approximately $3.5 million in losses. \n\nTotal losses from the string of attacks now stand at roughly $6.8 million. \n\nThe recurring vulnerabilities highlight ongoing risks within multi-protocol deployments. Further updates are expected as development teams audit the affected contracts.",
+    "hasImage": true,
+    "eventFingerprint": "ec597e90db2538773cf5e3be",
+    "timestamp": "2026-12-17T02:59:25.243Z"
   }
 ]

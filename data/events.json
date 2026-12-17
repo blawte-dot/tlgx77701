@@ -82967,5 +82967,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Société Générale Uses EURCV in Treasury, Report Says",
+    "link": "https://thedefiant.io/converge/tradfi-and-fintech/soci-t-g-n-rale-uses-eurcv-in-treasury-report-says",
+    "summary": "The bank uses its euro stablecoin for internal transfers, The Big Whale reports. Ethereum records show three mints put 500 million EURCV in one wallet but do not link the mints to the rollout.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/396d850e2096be368717f576f41824fbc3fcf03f-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-17T02:23:23.000Z",
+    "collectedAt": "2026-12-17T02:59:06.325Z",
+    "corroboratingSources": 1,
+    "fingerprint": "570b970f49cfee75a3c4ce55",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-17T02:59:11.123Z",
+    "outcome": {
+      "event": {
+        "title": "Société Générale Uses EURCV in Treasury, Report Says",
+        "fingerprint": "570b970f49cfee75a3c4ce55"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2068,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Ex-OpenAI and Anthropic Staff Question Safety Decisions",
+    "link": "https://thedefiant.io/frontier/ai/ex-openai-and-anthropic-staff-question-safety-decisions",
+    "summary": "Sworn statements filed in Rhode Island federal court describe pressure to shorten outside testing at OpenAI and a security rule Anthropic narrowed before launching Claude Opus 4.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/cbb0cef1b8b8f1af7013a6bcfe688a62e0fb05cb-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-17T00:41:25.000Z",
+    "collectedAt": "2026-12-17T02:59:06.325Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b098a11f73a556e5f63a17a9",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-17T02:59:13.703Z",
+    "outcome": {
+      "event": {
+        "title": "Ex-OpenAI and Anthropic Staff Question Safety Decisions",
+        "fingerprint": "b098a11f73a556e5f63a17a9"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2069,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
+    "link": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
+    "summary": "Prosecutors plan to use the proceeds for Ukraine's defense and to compensate victims of a hacking group accused of causing over $100 million in losses.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/ac6842abf59685d7a979fa176e4dc1908a44ebdf-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-16T17:53:34.000Z",
+    "collectedAt": "2026-12-17T02:59:06.324Z",
+    "corroboratingSources": 1,
+    "fingerprint": "1cbb44045f1ab576866d49d3",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-17T02:59:14.675Z",
+    "outcome": {
+      "event": {
+        "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
+        "fingerprint": "1cbb44045f1ab576866d49d3"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2070,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+    "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+    "summary": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2291185387-594x594-1.jpg",
+    "publishedAt": "2026-12-16T22:35:09.000Z",
+    "collectedAt": "2026-12-17T02:59:06.324Z",
+    "corroboratingSources": 1,
+    "fingerprint": "35ad7b5cfcf4955aac6f7b23",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-17T02:59:18.593Z",
+    "outcome": {
+      "event": {
+        "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+        "fingerprint": "35ad7b5cfcf4955aac6f7b23"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2071,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+    "summary": "Three exploits on Initia since late October have resulted in roughly $6.8 million in losses.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-940720432-scaled.jpg",
+    "publishedAt": "2026-12-16T16:07:03.000Z",
+    "collectedAt": "2026-12-17T02:59:06.324Z",
+    "corroboratingSources": 1,
+    "fingerprint": "ec597e90db2538773cf5e3be",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-17T02:59:25.253Z",
+    "outcome": {
+      "event": {
+        "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
+        "fingerprint": "ec597e90db2538773cf5e3be"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2072,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
