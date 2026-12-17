@@ -83582,5 +83582,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "House of Doge Drops Nasdaq Appeal, Faces $5.82M Demand",
+    "link": "https://thedefiant.io/news/cefi/house-of-doge-drops-nasdaq-appeal-faces-5-82m-demand",
+    "summary": "Garrington demanded full repayment of a secured loan after missed payments. House of Doge and McQueen Labs also signed an agreement to abandon a planned acquisition.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/0dfd625aaaf2ea6075a4765979a3c39056a2248a-2048x1152.png?w=800&fit=max&fm=jpg&q=70&bg=ffffff",
+    "publishedAt": "2026-12-17T16:58:29.000Z",
+    "collectedAt": "2026-12-17T20:55:37.296Z",
+    "corroboratingSources": 1,
+    "fingerprint": "c8e471d9ba96b1f6a1752d46",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-17T20:55:39.399Z",
+    "outcome": {
+      "event": {
+        "title": "House of Doge Drops Nasdaq Appeal, Faces $5.82M Demand",
+        "fingerprint": "c8e471d9ba96b1f6a1752d46"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2083,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Robinhood Seeks US Trust Bank Charter for Crypto Custody",
+    "link": "https://thedefiant.io/converge/tradfi-and-fintech/robinhood-seeks-us-trust-bank-charter-for-crypto-custody",
+    "summary": "The OCC recorded receipt on Dec. 9 and lists Jan. 7 as the end of the public comment period. The proposed bank would hold crypto for Robinhood customers.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/37fbed402d2b3111043780c5e6f1be71939cb65a-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-17T19:14:07.000Z",
+    "collectedAt": "2026-12-17T20:55:37.296Z",
+    "corroboratingSources": 2,
+    "fingerprint": "bd1aba2bc1f9416ff406947f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8.5,
+    "processedAt": "2026-12-17T20:55:40.996Z",
+    "outcome": {
+      "event": {
+        "title": "Robinhood Seeks US Trust Bank Charter for Crypto Custody",
+        "fingerprint": "bd1aba2bc1f9416ff406947f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2084,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Lutnick Says Suspicion Would Warrant Nvidia CEO Probe",
+    "link": "https://thedefiant.io/frontier/regulation/lutnick-says-suspicion-would-warrant-nvidia-ceo-probe",
+    "summary": "Sen. Jim Banks pressed the commerce secretary on whether the Justice Department had investigated Jensen Huang over alleged chip diversion to China. Lutnick did not confirm a probe.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/b5c5b0a87e648b3d92cf1a01de37807bcd881154-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-17T20:10:29.000Z",
+    "collectedAt": "2026-12-17T20:55:37.296Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a7fb3f752c63fe73e798ae96",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": true
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-17T20:55:42.240Z",
+    "outcome": {
+      "event": {
+        "title": "Lutnick Says Suspicion Would Warrant Nvidia CEO Probe",
+        "fingerprint": "a7fb3f752c63fe73e798ae96"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2085,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Liquidations Drive Aave to a Monthly Revenue Record",
+    "link": "https://thedefiant.io/news/defi/liquidations-drive-aave-to-a-monthly-revenue-record",
+    "summary": "A Dec. 17 breakdown put the lending protocol’s revenue at $17.56 million for the month so far, with about four-fifths tied to liquidations.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/0dfd625aaaf2ea6075a4765979a3c39056a2248a-2048x1152.png?w=800&fit=max&fm=jpg&q=70&bg=ffffff",
+    "publishedAt": "2026-12-17T20:08:06.000Z",
+    "collectedAt": "2026-12-17T20:55:37.296Z",
+    "corroboratingSources": 1,
+    "fingerprint": "76410355c474a25caaedd452",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-17T20:55:43.478Z",
+    "outcome": {
+      "event": {
+        "title": "Liquidations Drive Aave to a Monthly Revenue Record",
+        "fingerprint": "76410355c474a25caaedd452"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2086,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
+    "link": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+    "summary": "Binance has set early 2027 deadlines for its post-quantum infrastructure and cold-wallet security upgrades.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2302659435-scaled.jpg",
+    "publishedAt": "2026-12-17T19:08:48.000Z",
+    "collectedAt": "2026-12-17T20:55:37.296Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a5b5899910c7c9b9348f1669",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-17T20:55:44.666Z",
+    "outcome": {
+      "event": {
+        "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
+        "fingerprint": "a5b5899910c7c9b9348f1669"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2087,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

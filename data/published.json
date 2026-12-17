@@ -15739,5 +15739,45 @@
     "hasImage": true,
     "eventFingerprint": "326f420951ae571b5d630655",
     "timestamp": "2026-12-17T16:15:39.953Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2083,
+    "text": "The collapse of a major M&A deal signals deeper liquidity stress in the sector.\n\nHouse of Doge has officially dropped its Nasdaq appeal, signaling a pivot from expansion to survival. The decision follows a formal demand from Garrington for the immediate repayment of a $5.82 million secured loan after the firm missed critical payment deadlines.\n\nThe fallout extends to the corporate structure: House of Doge and McQueen Labs have signed an agreement to terminate their planned acquisition. \n\nThis retreat highlights a tightening credit environment for mid-sized crypto entities. With the secured debt now due and the acquisition off the table, the firm faces significant hurdles to maintaining its operational runway.\n\n#CryptoMarkets",
+    "hasImage": true,
+    "eventFingerprint": "c8e471d9ba96b1f6a1752d46",
+    "timestamp": "2026-12-17T20:55:39.380Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2084,
+    "text": "Robinhood is moving to cut out the middleman in its digital asset strategy.\n\nThe brokerage has officially filed for a U.S. trust bank charter with the Office of the Comptroller of the Currency (OCC). If approved, this entity would allow Robinhood to hold crypto assets directly for its customers, rather than relying on third-party custodians.\n\nThe timing is critical. While the OCC received the application on December 9 and opened a public comment period ending January 7, the move signals a broader institutional pivot. \n\nBy seeking the status of a bank, Robinhood is positioning itself to bring crypto custody in-house, likely aimed at lowering operational costs and tightening control over its retail user base. This is a clear indicator that the platform views digital assets as a permanent, long-term pillar of its core business model.\n\nWe are watching the regulatory feedback closely. If successful, this effectively upgrades Robinhood from a mere trading venue to a self-sufficient crypto financial institution.",
+    "hasImage": true,
+    "eventFingerprint": "bd1aba2bc1f9416ff406947f",
+    "timestamp": "2026-12-17T20:55:40.973Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2085,
+    "text": "Washington is turning its sights toward the epicenter of the AI boom.\n\nCommerce Secretary Howard Lutnick faced pointed questioning today regarding Jensen Huang and the potential circumvention of U.S. export controls. During the hearing, Senator Jim Banks raised concerns over whether the Department of Justice has launched an investigation into the Nvidia CEO for alleged chip diversion to China.\n\nLutnick stopped short of confirming any such probe, leaving the status of the executive under a cloud of uncertainty. \n\nIt is important to note that these allegations remain unverified at this stage. No official charges have been brought, and the Department of Justice has not released a formal statement regarding an active investigation into Nvidia leadership. \n\nThe exchange highlights the escalating tension between domestic tech giants and federal regulators as AI hardware becomes a matter of national security. Markets will be watching closely for any subsequent confirmation or denial from federal authorities.",
+    "hasImage": true,
+    "eventFingerprint": "a7fb3f752c63fe73e798ae96",
+    "timestamp": "2026-12-17T20:55:42.221Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2086,
+    "text": "Aave is capturing record-breaking revenue as market volatility triggers a cascade of liquidations.\n\nData through Dec. 17 shows the protocol has generated $17.56 million in revenue this month. This surge pushes Aave to a new monthly high, driven almost entirely by liquidations, which account for approximately 80% of the total intake.\n\nWhen price action forces debt positions underwater, the protocol’s automated mechanism liquidates collateral to cover loans, capturing a fee in the process. While this highlights the robustness of Aave’s risk management during turbulence, it also serves as a stark reminder of the leverage currently deployed across the ecosystem.",
+    "hasImage": true,
+    "eventFingerprint": "76410355c474a25caaedd452",
+    "timestamp": "2026-12-17T20:55:43.460Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2087,
+    "text": "Binance is racing to future-proof its ecosystem against the threat of quantum computing.\n\nThe exchange has formally outlined a roadmap to overhaul its infrastructure and cold-wallet security, setting a firm deadline for early 2027. \n\nKey details of the initiative include:\n\n• A total of $10 million earmarked for security upgrades.\n• A comprehensive migration of cold-wallet storage systems.\n• Development of post-quantum cryptographic standards to safeguard user assets.\n\nThe move marks a proactive shift to address the long-term risk of quantum-enabled decryption, which analysts have flagged as a looming structural threat to blockchain security.",
+    "hasImage": true,
+    "eventFingerprint": "a5b5899910c7c9b9348f1669",
+    "timestamp": "2026-12-17T20:55:44.648Z"
   }
 ]
