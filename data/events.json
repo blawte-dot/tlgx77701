@@ -83172,5 +83172,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+    "link": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+    "summary": "Bitcoin trades below $44,000 as four days of spot ETF outflows nearly erase last week's $809 million in net inflows.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1310443789-scaled.jpg",
+    "publishedAt": "2026-12-16T15:15:50.000Z",
+    "collectedAt": "2026-12-17T09:33:02.748Z",
+    "corroboratingSources": 1,
+    "fingerprint": "33ed1027b3b923f59e064e56",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-17T09:33:04.778Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+        "fingerprint": "33ed1027b3b923f59e064e56"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2073,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
+    "link": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
+    "summary": "Securitize adds Neuberger's HINC, a AAA CLO fund, and Hamilton Lane's SCOPE to Injective, where the tokenized funds can be used as DeFi collateral.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2264548467-scaled.jpg",
+    "publishedAt": "2026-12-16T14:00:00.000Z",
+    "collectedAt": "2026-12-17T09:33:02.748Z",
+    "corroboratingSources": 1,
+    "fingerprint": "d65cea9d125e5c727a16d823",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-17T09:33:06.194Z",
+    "outcome": {
+      "event": {
+        "title": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
+        "fingerprint": "d65cea9d125e5c727a16d823"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2074,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Robinhood joins crypto firms seeking US national bank charters",
+    "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg",
+    "publishedAt": "2026-12-16T23:54:23.000Z",
+    "collectedAt": "2026-12-17T09:33:02.748Z",
+    "corroboratingSources": 1,
+    "fingerprint": "981e55d0e48305df85760136",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-17T09:33:07.396Z",
+    "outcome": {
+      "event": {
+        "title": "Robinhood joins crypto firms seeking US national bank charters",
+        "fingerprint": "981e55d0e48305df85760136"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2075,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+    "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZPZVE7DED0HDMVZXDX5VA9/analysic-analytics-coat-of-arms-red-bear-bitcoin-1.jpg",
+    "publishedAt": "2026-12-16T16:24:15.000Z",
+    "collectedAt": "2026-12-17T09:33:02.748Z",
+    "corroboratingSources": 1,
+    "fingerprint": "37f038ce06408bc08d15e637",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-17T09:33:11.582Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+        "fingerprint": "37f038ce06408bc08d15e637"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2076,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave",
+    "link": "https://bitcoinmagazine.com/news/justice-department-emergency-alert-system",
+    "summary": "Bitcoin Magazine\n\nJustice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave\nHackers using AI-powered tools targeted the Justice Department’s emergency alert system for employees as part of a wave of attacks on government servers, and the department said it is assessing the impact of the Microsoft flaw the hackers exploited.\nThis post Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave first appeared on Bitcoin Magazine and is written by Micah Zimmerman",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Justice-Department-Emergency-Alert-System-Hit-in-AI-Powered-Cyberattack-Wave.jpg",
+    "publishedAt": "2026-12-16T20:03:36.000Z",
+    "collectedAt": "2026-12-17T09:33:02.748Z",
+    "corroboratingSources": 1,
+    "fingerprint": "2b573a9e2e567d3866ebdd0a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-17T09:33:16.246Z",
+    "outcome": {
+      "event": {
+        "title": "Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave",
+        "fingerprint": "2b573a9e2e567d3866ebdd0a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2077,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

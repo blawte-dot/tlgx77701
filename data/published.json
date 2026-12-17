@@ -15659,5 +15659,45 @@
     "hasImage": true,
     "eventFingerprint": "ec597e90db2538773cf5e3be",
     "timestamp": "2026-12-17T02:59:25.243Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2073,
+    "text": "Is the post-ETF honeymoon already over for Bitcoin? \n\nBTC is stalling below the $44,000 mark this morning. \n\nFour consecutive days of spot ETF outflows have wiped out nearly all of last week's $809 million in net inflows. \n\nTraders are closely watching whether institutional demand can find a floor at current levels, or if a deeper correction is on the horizon.",
+    "hasImage": true,
+    "eventFingerprint": "33ed1027b3b923f59e064e56",
+    "timestamp": "2026-12-17T09:33:04.767Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2074,
+    "text": "Institutional credit is moving deeper into decentralized liquidity rails.\n\nSecuritize has integrated two major tokenized traditional funds onto Injective: Neuberger Berman’s HINC, a AAA-rated CLO fund, and Hamilton Lane’s SCOPE.\n\nBoth assets can now be deployed directly as collateral across Injective's DeFi ecosystem, bridging regulated private markets with on-chain lending protocols.\n\n#Injective",
+    "hasImage": true,
+    "eventFingerprint": "d65cea9d125e5c727a16d823",
+    "timestamp": "2026-12-17T09:33:06.184Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2075,
+    "text": "Remember when fintechs pretended they didn't need the traditional banking system?\n\nRobinhood just joined OKX and MoonPay in applying for a US national trust bank charter, effectively doing the very thing crypto was designed to bypass.\n\nRegulation isn't just coming for the industry anymore. The industry is actively knocking on its door.",
+    "hasImage": true,
+    "eventFingerprint": "981e55d0e48305df85760136",
+    "timestamp": "2026-12-17T09:33:07.387Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2076,
+    "text": "Macro pressure just hit the crypto complex hard. \n\nBitcoin dropped under $43,000 today as net outflows across spot exchange-traded funds hit $780 million in a single session. \n\nMarkets are repositioning ahead of potential interest rate decisions in the UK and Japan this week, compounded by early signs of friction in US-China trade talks looking toward 2027. \n\nLiquidity is retreating as risk assets reprice the shifting global monetary outlook.\n\n#Bitcoin",
+    "hasImage": true,
+    "eventFingerprint": "37f038ce06408bc08d15e637",
+    "timestamp": "2026-12-17T09:33:11.571Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2077,
+    "text": "Critical infrastructure is increasingly exposed as generative tools lower the technical barrier to sophisticated exploits.\n\nHackers leveraged an unpatched Microsoft flaw to target internal DOJ emergency systems in a coordinated wave of automated attacks. \n\nFederal investigators are still assessing the full scope of the breach.",
+    "hasImage": true,
+    "eventFingerprint": "2b573a9e2e567d3866ebdd0a",
+    "timestamp": "2026-12-17T09:33:16.236Z"
   }
 ]
