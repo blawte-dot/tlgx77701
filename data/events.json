@@ -83787,5 +83787,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Japan’s megabanks near stablecoin trading approval: Report",
+    "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2QN2A35212W0B0EV78Y6DC/skjapan.png",
+    "publishedAt": "2026-12-17T20:55:43.000Z",
+    "collectedAt": "2026-12-18T00:12:05.216Z",
+    "corroboratingSources": 2,
+    "fingerprint": "c65ae1879468dd8967325f5a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8.5,
+    "processedAt": "2026-12-18T00:12:07.634Z",
+    "outcome": {
+      "event": {
+        "title": "Japan’s megabanks near stablecoin trading approval: Report",
+        "fingerprint": "c65ae1879468dd8967325f5a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2088,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+    "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png",
+    "publishedAt": "2026-12-17T22:02:28.000Z",
+    "collectedAt": "2026-12-18T00:12:05.216Z",
+    "corroboratingSources": 1,
+    "fingerprint": "cfcc3fd5eb2bedfa3b51efd6",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-18T00:12:08.705Z",
+    "outcome": {
+      "event": {
+        "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+        "fingerprint": "cfcc3fd5eb2bedfa3b51efd6"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": false,
+          "reason": "api_error",
+          "error": "Bad Request: failed to get HTTP URL content"
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+    "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+    "summary": "Block didn’t maintain an effective anti-money laundering program, the DOJ said.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/e1212396afff9d6b25bf11fb589808a5d8146ef0-3000x2000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-17T21:47:02.000Z",
+    "collectedAt": "2026-12-18T00:12:05.216Z",
+    "corroboratingSources": 1,
+    "fingerprint": "5a01b2e7cca8506e396c9daa",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-18T00:12:09.720Z",
+    "outcome": {
+      "event": {
+        "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+        "fingerprint": "5a01b2e7cca8506e396c9daa"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2089,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+    "link": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
+    "summary": "Bitcoin rose 6.3% over the past 24 hours to climb back above $45,500, with at least $500 million in crypto derivative liquidations.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1320843180-scaled.jpg",
+    "publishedAt": "2026-12-17T16:20:22.000Z",
+    "collectedAt": "2026-12-18T00:12:05.216Z",
+    "corroboratingSources": 1,
+    "fingerprint": "55408735688d265448d7b79f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-18T00:12:11.180Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+        "fingerprint": "55408735688d265448d7b79f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2090,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+    "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TB9GHZX23SVF3P7YQYGY1N/11111.jpeg",
+    "publishedAt": "2026-12-17T13:13:17.000Z",
+    "collectedAt": "2026-12-18T00:12:05.216Z",
+    "corroboratingSources": 1,
+    "fingerprint": "9d399698f50450c0c43aceea",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-18T00:12:12.226Z",
+    "outcome": {
+      "event": {
+        "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+        "fingerprint": "9d399698f50450c0c43aceea"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2091,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
