@@ -84607,5 +84607,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+    "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+    "summary": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-82880373-594x594-1.jpg",
+    "publishedAt": "2026-12-18T22:09:09.000Z",
+    "collectedAt": "2026-12-18T22:37:15.418Z",
+    "corroboratingSources": 1,
+    "fingerprint": "4146c12f7b7ca27f00fbc4d3",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-18T22:37:18.169Z",
+    "outcome": {
+      "event": {
+        "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+        "fingerprint": "4146c12f7b7ca27f00fbc4d3"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2107,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+    "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png",
+    "publishedAt": "2026-12-18T20:42:03.000Z",
+    "collectedAt": "2026-12-18T22:37:15.418Z",
+    "corroboratingSources": 1,
+    "fingerprint": "319cd91e6e6043549fa2abcc",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-18T22:37:19.519Z",
+    "outcome": {
+      "event": {
+        "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+        "fingerprint": "319cd91e6e6043549fa2abcc"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2108,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
+    "link": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+    "summary": "The partnership comes as tribal nations remain divided over prediction markets and how they should be regulated.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2308747225-594x594-1.jpg",
+    "publishedAt": "2026-12-18T20:48:09.000Z",
+    "collectedAt": "2026-12-18T22:37:15.418Z",
+    "corroboratingSources": 1,
+    "fingerprint": "e1a2ad5f9434d4977015852e",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-18T22:37:20.799Z",
+    "outcome": {
+      "event": {
+        "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
+        "fingerprint": "e1a2ad5f9434d4977015852e"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2109,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
+    "link": "https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/",
+    "summary": "BlackRock’s ETHA took in almost all of Thursday’s net Ether ETF inflow, while the firm’s Bitcoin fund posted net withdrawals.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/ether-etf-flow-collector.webp",
+    "publishedAt": "2026-12-18T13:50:26.000Z",
+    "collectedAt": "2026-12-18T22:37:15.418Z",
+    "corroboratingSources": 1,
+    "fingerprint": "43eb8c5b32bc17dd2ba2d63f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-18T22:37:21.943Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
+        "fingerprint": "43eb8c5b32bc17dd2ba2d63f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2110,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Citi’s $72,600 Bitcoin Price Target Has One Catch: Zero Net ETF Inflows",
+    "link": "https://www.newsbtc.com/bitcoin-news/citi-bitcoin-price-target-2027-etf-outlook/",
+    "summary": "Citi sees Bitcoin near $72,600 in 12 months, with no projected net crypto ETF inflows in 2027. Recent US fund flows show why that assumption matters.",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/citi-bitcoin-price-target-etf-outlook-featured-f3747ea75f78-750x422.jpg",
+    "publishedAt": "2026-12-18T13:45:50.000Z",
+    "collectedAt": "2026-12-18T22:37:15.418Z",
+    "corroboratingSources": 1,
+    "fingerprint": "d503408132fe958e68ce8142",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-18T22:37:23.119Z",
+    "outcome": {
+      "event": {
+        "title": "Citi’s $72,600 Bitcoin Price Target Has One Catch: Zero Net ETF Inflows",
+        "fingerprint": "d503408132fe958e68ce8142"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2111,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
