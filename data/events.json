@@ -84197,5 +84197,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Decrypt",
+    "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+    "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+    "summary": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies.",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/02/dprk-north-korea-hacker-decrypt-style-gID_7.jpg",
+    "publishedAt": "2026-12-18T13:18:36.000Z",
+    "collectedAt": "2026-12-18T13:37:31.981Z",
+    "corroboratingSources": 1,
+    "fingerprint": "5b4f70a7591b0f476afc0528",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-18T13:37:33.832Z",
+    "outcome": {
+      "event": {
+        "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+        "fingerprint": "5b4f70a7591b0f476afc0528"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2097,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "AMBCrypto",
+    "title": "&#8216;Stop killing and start negotiating&#8217;: EU bans KuCoin as part of its Russia sanctions package",
+    "link": "https://ambcrypto.com/stop-killing-and-start-negotiating-eu-bans-kucoin-as-part-of-its-russia-sanctions-package/",
+    "summary": "The EU’s sanctions package bans KuCoin Global and hits Kyrgyzstan with its first countrywide crypto ban.",
+    "image": null,
+    "publishedAt": "2026-12-18T12:00:43.000Z",
+    "collectedAt": "2026-12-18T13:37:31.981Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a38c181b8bc0d286f0dbc65b",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-18T13:37:35.712Z",
+    "outcome": {
+      "event": {
+        "title": "&#8216;Stop killing and start negotiating&#8217;: EU bans KuCoin as part of its Russia sanctions package",
+        "fingerprint": "a38c181b8bc0d286f0dbc65b"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2098,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+    "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3X4WBRWQRN3CP6RYNVS6XJ/hi-ethereum-eth-vs-tether.jpg",
+    "publishedAt": "2026-12-18T07:24:15.000Z",
+    "collectedAt": "2026-12-18T13:37:31.981Z",
+    "corroboratingSources": 1,
+    "fingerprint": "180c7bd7498b26bc4408fcc5",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-18T13:37:36.404Z",
+    "outcome": {
+      "event": {
+        "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+        "fingerprint": "180c7bd7498b26bc4408fcc5"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2099,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "SEC Clarifies Why Certain DeFi Lending Pools Are Not Securities",
+    "link": "https://cryptopotato.com/sec-clarifies-why-certain-defi-lending-pools-are-not-securities/",
+    "summary": "The SEC distinguished permissionless lending pools from crypto yield programs where users are promised repayment and interest.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2022/05/The_SEC.jpg",
+    "publishedAt": "2026-12-17T21:04:08.000Z",
+    "collectedAt": "2026-12-18T13:37:31.981Z",
+    "corroboratingSources": 1,
+    "fingerprint": "5e277ad8d92fdb2b0cddb5b3",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-18T13:37:37.628Z",
+    "outcome": {
+      "event": {
+        "title": "SEC Clarifies Why Certain DeFi Lending Pools Are Not Securities",
+        "fingerprint": "5e277ad8d92fdb2b0cddb5b3"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2100,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Micron Trims First-Half Capex Plan to About $24 Billion",
+    "link": "https://thedefiant.io/frontier/technology/micron-trims-first-half-capex-plan-to-about-24-billion",
+    "summary": "The chipmaker still expects to spend more in the second half of fiscal 2027 as construction picks up. Its high-bandwidth memory is already sold out for calendar 2027.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/e402add5ea7b0419c6842216b2991970e4b6af45-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-17T21:21:15.000Z",
+    "collectedAt": "2026-12-18T13:37:31.981Z",
+    "corroboratingSources": 1,
+    "fingerprint": "25cbffb9c3151e7527b57626",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-18T13:37:38.661Z",
+    "outcome": {
+      "event": {
+        "title": "Micron Trims First-Half Capex Plan to About $24 Billion",
+        "fingerprint": "25cbffb9c3151e7527b57626"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2101,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

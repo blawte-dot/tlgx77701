@@ -13869,5 +13869,40 @@
     "hasImage": true,
     "eventFingerprint": "3fa05b3e6e516ca4d8e3043d",
     "timestamp": "2026-12-18T06:12:11.676Z"
+  },
+  {
+    "messageId": 2097,
+    "text": "North Korean state-sponsored actors are weaponizing the job market to infiltrate crypto infrastructure.\n\nThe FBI has issued a warning regarding the group known as TraderTraitor, which is now impersonating a legitimate firm—CITA Lab—to target DevOps engineers. \n\nThe modus operandi is highly specific:\n- Attackers initiate contact via fake job listings on LinkedIn and other professional platforms.\n- Targets are invited to perform a \"code review test\" as part of the hiring process.\n- The provided test files contain malicious payloads designed to execute on the victim's machine.\n\nOnce the malware is installed, the attackers gain unauthorized access to internal systems, facilitating the theft of cryptocurrency assets and sensitive data.\n\nThe FBI advises firms to implement strict code integrity checks and verify the identities of all recruiters through official channels. If your organization recently hired or interviewed developers who sourced their own assessment files, audit those endpoints immediately.",
+    "hasImage": true,
+    "eventFingerprint": "5b4f70a7591b0f476afc0528",
+    "timestamp": "2026-12-18T13:37:33.811Z"
+  },
+  {
+    "messageId": 2098,
+    "text": "EU sanctions reach deep into the crypto sector with a new, aggressive enforcement package.\n\nThe European Union has officially banned KuCoin Global as part of its latest round of restrictions.\n\nThe move also marks a significant shift in regional policy: Kyrgyzstan has been hit with the EU’s first-ever countrywide crypto ban, signaling a tightening of sanctions oversight across Central Asia. \n\nOfficials framing the move cite the need to cut off support for the ongoing conflict in Ukraine, effectively targeting service providers seen as facilitating circumvention.",
+    "hasImage": true,
+    "eventFingerprint": "a38c181b8bc0d286f0dbc65b",
+    "timestamp": "2026-12-18T13:37:35.691Z"
+  },
+  {
+    "messageId": 2099,
+    "text": "Ether flips USDT: ETH reclaims the number two spot by market cap.\n\nBitcoin is currently struggling to maintain support, slipping below the $45,000 mark during today’s session. \n\nThe shift in market hierarchy follows a rebound in ETH ETF inflows and a surge in social media sentiment, which has hit its highest level in five months.",
+    "hasImage": true,
+    "eventFingerprint": "180c7bd7498b26bc4408fcc5",
+    "timestamp": "2026-12-18T13:37:36.385Z"
+  },
+  {
+    "messageId": 2100,
+    "text": "Are permissionless DeFi lending protocols finally finding a regulatory path forward?\n\nThe SEC has outlined a key distinction between decentralized liquidity pools and traditional yield programs. In its latest guidance, the agency suggests that permissionless lending pools—where no central party guarantees repayment or specific interest rates—may fall outside the classification of securities.\n\nThis clarifies a long-standing gray area. Unlike centralized platforms that promise returns based on their own management, purely autonomous pools governed by smart contracts do not necessarily fit the \"investment contract\" framework.\n\nThe regulatory environment remains complex, but this distinction provides a concrete framework for developers and protocols operating without intermediary oversight.",
+    "hasImage": true,
+    "eventFingerprint": "5e277ad8d92fdb2b0cddb5b3",
+    "timestamp": "2026-12-18T13:37:37.610Z"
+  },
+  {
+    "messageId": 2101,
+    "text": "Semiconductor supply constraints are tightening as Micron recalibrates its capital expenditure strategy.\n\nThe chipmaker confirmed plans to trim first-half capex to approximately $24 billion, signaling a strategic cooling period in infrastructure spend. However, management expects a sharp increase in activity throughout the second half of fiscal 2027 as construction timelines accelerate.\n\nDespite the reduced near-term outlay, demand remains aggressive. Micron has already reported that its high-bandwidth memory (HBM) supply is entirely sold out through the remainder of calendar 2027.\n\nThis mismatch between measured infrastructure investment and surging AI-driven demand highlights a persistent bottleneck in the hardware supply chain. Markets remain sensitive to any volatility in chip production capacity.",
+    "hasImage": true,
+    "eventFingerprint": "25cbffb9c3151e7527b57626",
+    "timestamp": "2026-12-18T13:37:38.642Z"
   }
 ]
