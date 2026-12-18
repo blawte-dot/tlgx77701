@@ -15891,5 +15891,45 @@
     "hasImage": true,
     "eventFingerprint": "25cbffb9c3151e7527b57626",
     "timestamp": "2026-12-18T13:37:38.652Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2102,
+    "text": "A nearly $1 billion penalty marks a major regulatory reckoning for Block.\n\nThe company has entered into a three-year deferred prosecution agreement after being charged with willful violations of the Bank Secrecy Act. Federal investigators pointed to systemic failures within Cash App’s compliance and anti-money laundering programs, citing insufficient oversight regarding customer transactions.\n\nAs part of the settlement, Block will pay $964.4 million in fines. \n\nThe agreement mandates rigorous internal reforms and external monitoring to ensure future adherence to federal banking standards. While the company avoids a criminal conviction by complying with the deferred prosecution terms, the settlement underscores the tightening regulatory scrutiny on fintech platforms operating within the crypto and digital payment space.\n\n#Crypto",
+    "hasImage": true,
+    "eventFingerprint": "ae3ba8ca7c3eacd467a68600",
+    "timestamp": "2026-12-18T18:37:24.406Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2103,
+    "text": "Global liquidity is shifting as Japan pivots away from decades of ultra-loose monetary policy.\n\nBitcoin has reclaimed the $45,000 level following the Bank of Japan’s decision to raise interest rates to their highest point since 1995. This move marks a historic shift for the world’s third-largest economy, signaling the official end of its negative interest rate era.\n\nFor years, the Japanese Yen served as the primary funding currency for the global carry trade. By borrowing in Yen at near-zero rates to invest in higher-yielding assets elsewhere, market participants fueled liquidity across risk-on sectors, including crypto. \n\nAs the Bank of Japan normalizes policy, that cheap capital is becoming more expensive to maintain. While the immediate price action shows resilience, the market is now recalibrating to a reality where the era of \"easy money\" from Japan is drawing to a close.",
+    "hasImage": true,
+    "eventFingerprint": "0cf35f833a51dfa9781225f9",
+    "timestamp": "2026-12-18T18:37:25.769Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2104,
+    "text": "5,700% gain realized in potential liquidation. \n\nAn early Bitcoin whale just moved approximately $23 million in BTC today—coins that sat untouched since 2011 when the total value was barely $4,000. \n\nWhile on-chain data shows the funds moving, there is no definitive evidence of an exchange deposit or sale yet. \n\nWith more early-era wallets reactivating lately, do you view these dormant moves as a bearish signal of long-term holders finally cashing out, or just routine wallet maintenance after a decade of gains?\n\n#Bitcoin",
+    "hasImage": true,
+    "eventFingerprint": "54d24a2395f620d5b2e15018",
+    "timestamp": "2026-12-18T18:37:26.990Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2105,
+    "text": "The \"whale accumulation\" narrative just hit a wall of cold, hard data.\n\nVanEck’s latest ChainCheck analysis pours water on the bullish chart patterns circulating lately. While many traders saw 1.01 million BTC moving as a sign of institutional hoarding, the firm clarifies it’s simply address migration.\n\nEssentially, older wallets are upgrading to newer address formats—not necessarily increasing their positions. \n\nMatthew Sigel put it bluntly: it isn't accumulation, it's housekeeping. Don’t mistake a technical upgrade for a conviction play.",
+    "hasImage": true,
+    "eventFingerprint": "c485bd1df985d24f5a6803b5",
+    "timestamp": "2026-12-18T18:37:28.762Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2106,
+    "text": "Is a broader liquidity crunch rippling through the markets?\n\nBitcoin has dipped below $44,000, touching $43,773 early Friday morning. The move follows a sharp 6.7% premarket decline in Micron shares after disappointing earnings.\n\nMacro sentiment is further pressured by the Bank of Japan’s move to hike interest rates, pulling back global risk appetite. \n\nWith legacy tech stumbling and central bank policy shifting, BTC is struggling to maintain its recent support levels.",
+    "hasImage": true,
+    "eventFingerprint": "b03252092a26ecde4f87fe11",
+    "timestamp": "2026-12-18T18:37:29.999Z"
   }
 ]
