@@ -83992,5 +83992,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+    "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg",
+    "publishedAt": "2026-12-18T00:18:02.000Z",
+    "collectedAt": "2026-12-18T06:12:05.306Z",
+    "corroboratingSources": 2,
+    "fingerprint": "ba87208005c96c7a01b4888c",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7.5,
+    "processedAt": "2026-12-18T06:12:07.160Z",
+    "outcome": {
+      "event": {
+        "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+        "fingerprint": "ba87208005c96c7a01b4888c"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2092,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "US Banks Face AI-Assisted Cyberattacks, WSJ Reports",
+    "link": "https://thedefiant.io/frontier/ai/us-banks-face-ai-assisted-cyberattacks-wsj-reports",
+    "summary": "Several major banks suspect China and other state actors were behind a significant share of the attacks. The Journal did not confirm any bank breaches.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/9b9f6e2935f11ceeb326dfb0a6d1ec401072239f-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-18T01:14:08.000Z",
+    "collectedAt": "2026-12-18T06:12:05.306Z",
+    "corroboratingSources": 1,
+    "fingerprint": "97a8f98e02717559a58c99b0",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-18T06:12:08.178Z",
+    "outcome": {
+      "event": {
+        "title": "US Banks Face AI-Assisted Cyberattacks, WSJ Reports",
+        "fingerprint": "97a8f98e02717559a58c99b0"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2093,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Decrypt",
+    "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+    "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+    "summary": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos reshaping crypto rules without binding force.",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/06/SecuritiesExchange_logo-gID_7.png",
+    "publishedAt": "2026-12-17T18:46:03.000Z",
+    "collectedAt": "2026-12-18T06:12:05.306Z",
+    "corroboratingSources": 1,
+    "fingerprint": "3efe9068214c759e619f0460",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-18T06:12:09.085Z",
+    "outcome": {
+      "event": {
+        "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+        "fingerprint": "3efe9068214c759e619f0460"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2094,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Joe Consorti: Fed Risks Massive Policy Error &#8211; Bitcoin to be the “Fastest Horse” in 2027",
+    "link": "https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027",
+    "summary": "&#9654;Bitcoin Magazine\n\nJoe Consorti: Fed Risks Massive Policy Error &#8211; Bitcoin to be the “Fastest Horse” in 2027\nTheya head of growth Joe Consorti warns the Fed risks a massive policy error by hiking rates to fight oil-driven inflation.\nThis post Joe Consorti: Fed Risks Massive Policy Error &#8211; Bitcoin to be the “Fastest Horse” in 2027 first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/sDZ0PExJwYQ/hqdefault.jpg",
+    "publishedAt": "2026-12-17T20:35:38.000Z",
+    "collectedAt": "2026-12-18T06:12:05.306Z",
+    "corroboratingSources": 1,
+    "fingerprint": "3ebaf87963de5cf6fb662a92",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-18T06:12:10.301Z",
+    "outcome": {
+      "event": {
+        "title": "Joe Consorti: Fed Risks Massive Policy Error &#8211; Bitcoin to be the “Fastest Horse” in 2027",
+        "fingerprint": "3ebaf87963de5cf6fb662a92"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2095,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin",
+    "link": "https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england",
+    "summary": "Bitcoin Magazine\n\nEuropean Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin\nThe European Central Bank raised its deposit rate to 2.75% on Thursday as staff lifted their inflation forecasts, while the Bank of England held at 4% but said a further increase “as soon as February is possible.”\nThis post European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zim",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/European-Central-Bank-Raises-Rates-and-Bank-of-England-Holds-at-4-Adding-to-Pressure-on-Bitcoin.jpg",
+    "publishedAt": "2026-12-17T16:55:00.000Z",
+    "collectedAt": "2026-12-18T06:12:05.306Z",
+    "corroboratingSources": 1,
+    "fingerprint": "3fa05b3e6e516ca4d8e3043d",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-18T06:12:11.699Z",
+    "outcome": {
+      "event": {
+        "title": "European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin",
+        "fingerprint": "3fa05b3e6e516ca4d8e3043d"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2096,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

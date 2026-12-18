@@ -13834,5 +13834,40 @@
     "hasImage": true,
     "eventFingerprint": "9d399698f50450c0c43aceea",
     "timestamp": "2026-12-18T00:12:12.195Z"
+  },
+  {
+    "messageId": 2092,
+    "text": "Financial regulators are tightening the net on crypto-linked payment platforms.\n\nBlock has agreed to a $964 million penalty following federal investigations into Cash App’s anti-money laundering (AML) compliance failures. Prosecutors allege the firm allowed criminals to exploit its platform for illicit transactions, ignoring internal warnings regarding Bitcoin-related money laundering risks.\n\nThe settlement underscores a shift in enforcement: authorities are no longer just targeting exchanges, but payment gateways that facilitate crypto on-ramps. This move signals heightened scrutiny for any fintech infrastructure handling digital assets in the US.\n\n#Block",
+    "hasImage": true,
+    "eventFingerprint": "ba87208005c96c7a01b4888c",
+    "timestamp": "2026-12-18T06:12:07.133Z"
+  },
+  {
+    "messageId": 2093,
+    "text": "Financial infrastructure is under siege from sophisticated AI-driven cyber threats.\n\nThe Wall Street Journal reports that major US banks are currently battling an influx of advanced attacks. Intelligence suggests that state-sponsored actors, with a focus on China, are behind a significant portion of the activity.\n\nWhile the investigation into the origins of these campaigns is ongoing, there have been no confirmed breaches of bank systems at this time. 🛡️",
+    "hasImage": true,
+    "eventFingerprint": "97a8f98e02717559a58c99b0",
+    "timestamp": "2026-12-18T06:12:08.154Z"
+  },
+  {
+    "messageId": 2094,
+    "text": "Regulatory goalposts in DeFi just shifted without a single vote.\n\nThe SEC’s Division of Corporation Finance has issued guidance suggesting that lending non-security crypto assets into permissionless pools does not constitute a securities transaction. \n\nWhile this memo provides a degree of clarity for DeFi lenders, it remains a staff-level interpretation rather than a binding rule or formal policy change. \n\nThe SEC continues to reshape the landscape of digital assets through \"regulation by memo,\" leaving the industry to navigate shifting standards in the absence of a clear legislative framework.",
+    "hasImage": true,
+    "eventFingerprint": "3efe9068214c759e619f0460",
+    "timestamp": "2026-12-18T06:12:09.057Z"
+  },
+  {
+    "messageId": 2095,
+    "text": "The Federal Reserve is heading toward a potential policy trap.\n\nJoe Consorti, Head of Growth at Theya, warns that the central bank risks a major miscalculation by aggressively hiking rates to combat oil-driven inflation. \n\nThe concern: monetary tightening may fail to solve supply-side shocks while simultaneously crushing economic growth. \n\nIf this policy error manifests, Consorti identifies Bitcoin as the \"fastest horse\" for the 2027 macro environment. The thesis hinges on the asset's role as a hedge against currency debasement and central bank mismanagement. \n\nMarket participants should note this as a contrarian view on how current fiscal and monetary friction may reshape capital allocation over the long term.",
+    "hasImage": true,
+    "eventFingerprint": "3ebaf87963de5cf6fb662a92",
+    "timestamp": "2026-12-18T06:12:10.276Z"
+  },
+  {
+    "messageId": 2096,
+    "text": "Central banks are tightening the screws again.\n\nThe European Central Bank has raised its deposit rate to 2.75%, citing upward pressure on long-term inflation forecasts. \n\nMeanwhile, the Bank of England opted to hold rates at 4%. However, policymakers signaled that further hikes could be imminent as soon as February.\n\nBroad monetary tightening continues to weigh on risk assets, with Bitcoin facing renewed downward pressure as liquidity conditions remain constrained.\n\n#Macro",
+    "hasImage": true,
+    "eventFingerprint": "3fa05b3e6e516ca4d8e3043d",
+    "timestamp": "2026-12-18T06:12:11.676Z"
   }
 ]
