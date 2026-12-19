@@ -85830,5 +85830,243 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+    "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+    "summary": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sasun-bughdaryan-KdCJ1nIkgOU-unsplash-scaled.jpg",
+    "publishedAt": "2026-12-19T21:47:34.000Z",
+    "collectedAt": "2026-12-19T21:51:56.177Z",
+    "corroboratingSources": 1,
+    "fingerprint": "60dc2bee3d469cf42f866b13",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-19T21:51:57.697Z",
+    "outcome": {
+      "event": {
+        "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+        "fingerprint": "60dc2bee3d469cf42f866b13"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2131,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+    "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+    "summary": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kier-in-sight-archives-GJr3JFS5Xls-unsplash-scaled.jpg",
+    "publishedAt": "2026-12-19T18:32:21.000Z",
+    "collectedAt": "2026-12-19T21:51:56.177Z",
+    "corroboratingSources": 1,
+    "fingerprint": "08a2c882841f245d5c2be728",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-19T21:51:58.726Z",
+    "outcome": {
+      "event": {
+        "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+        "fingerprint": "08a2c882841f245d5c2be728"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2132,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Report: Crypto Theft Hits Record High as North Korea Takes $8 Billion",
+    "link": "https://cryptopotato.com/report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion/",
+    "summary": "North Korean-linked hackers accounted for nearly 86% of stolen crypto value in 2026, despite being connected to only 41 of 350 attacks.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2020/12/Hacking-min.jpg",
+    "publishedAt": "2026-12-19T21:04:09.000Z",
+    "collectedAt": "2026-12-19T21:51:56.177Z",
+    "corroboratingSources": 1,
+    "fingerprint": "7a0d2f71ead38d6f3facb63c",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-19T21:51:59.685Z",
+    "outcome": {
+      "event": {
+        "title": "Report: Crypto Theft Hits Record High as North Korea Takes $8 Billion",
+        "fingerprint": "7a0d2f71ead38d6f3facb63c"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2133,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Japan could allow Bitcoin ETFs and still leave them out of NISA’s growth allowance",
+    "link": "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/",
+    "summary": "The coalition’s Dec. 18 proposal would exclude covered crypto funds from NISA if Japan amends its investment-trust rules.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/japan-bitcoin-etf-passage.webp",
+    "publishedAt": "2026-12-19T19:30:12.000Z",
+    "collectedAt": "2026-12-19T21:51:56.177Z",
+    "corroboratingSources": 1,
+    "fingerprint": "280a25c2222de56dd14407d5",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-19T21:52:01.570Z",
+    "outcome": {
+      "event": {
+        "title": "Japan could allow Bitcoin ETFs and still leave them out of NISA’s growth allowance",
+        "fingerprint": "280a25c2222de56dd14407d5"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2134,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "market_move",
+    "source": "CoinGecko",
+    "title": "SOL up 5.1% in 24h",
+    "link": null,
+    "summary": "SOL is trading at $60.37, up 5.1% over the last 24 hours.",
+    "image": null,
+    "publishedAt": "2026-12-19T21:51:56.186Z",
+    "collectedAt": "2026-12-19T21:51:56.186Z",
+    "meta": {
+      "id": "solana",
+      "symbol": "SOL",
+      "price": 60.37,
+      "change24h": 5.1307,
+      "marketCap": 35963380410,
+      "sparkline": [
+        57.25594700311804,
+        58.14540764545758,
+        57.73357398149778,
+        57.68823591579862,
+        59.03212210229841,
+        59.49472697061409,
+        59.259652885410155,
+        59.8116999084023,
+        59.67229960994062,
+        60.15863019198682,
+        60.08105589188061,
+        60.151221206047815,
+        60.322420391388015,
+        60.2014942625365,
+        59.968590514983,
+        60.44667090912057,
+        60.2142101651701,
+        60.26167774269837,
+        60.43443755451073,
+        60.27052169770554,
+        60.17434031281603,
+        59.5417436125247,
+        59.70069996434673,
+        59.82809559113158
+      ]
+    },
+    "corroboratingSources": 1,
+    "fingerprint": "3f3ff38f162d176e894daec3",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-19T21:52:03.867Z",
+    "outcome": {
+      "event": {
+        "title": "SOL up 5.1% in 24h",
+        "fingerprint": "3f3ff38f162d176e894daec3"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2135,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

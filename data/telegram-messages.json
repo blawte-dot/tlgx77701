@@ -14107,5 +14107,40 @@
     "hasImage": true,
     "eventFingerprint": "78a3cabd5053dd578c5970c2",
     "timestamp": "2026-12-19T18:04:12.546Z"
+  },
+  {
+    "messageId": 2131,
+    "text": "Security audits are no longer a guarantee of safety in DeFi.\n\nPanoptic and EVAA, two audited decentralized finance protocols, have fallen victim to exploits totaling over $1.5 million in combined losses.\n\nThe incidents highlight a persistent blind spot in the ecosystem: even vetted codebases remain vulnerable to novel exploit vectors that traditional audit firms often overlook. \n\nWhile auditing remains a standard practice for legitimacy, these breaches demonstrate that automated security checks and human reviews are increasingly failing to catch complex logic errors. \n\nAs protocols grow more sophisticated, the gap between \"audited\" and \"secure\" continues to widen, leaving liquidity at risk regardless of a project's track record.",
+    "hasImage": true,
+    "eventFingerprint": "60dc2bee3d469cf42f866b13",
+    "timestamp": "2026-12-19T21:51:57.675Z"
+  },
+  {
+    "messageId": 2132,
+    "text": "Gala Games bridge exploit marks a sophisticated failure in protocol security.\n\nThe attacker netted approximately $4.5 million after successfully bypassing manual intervention. While Gala team members attempted to mitigate the breach by pausing the Ethereum bridge, the perpetrator was able to re-enable the contract and resume the drain.\n\nSecurity researchers are now linking the methodology to the recent attack on Fusionist, suggesting a coordinated effort by a single actor or group. \n\nUsers should remain cautious while the team continues to stabilize the affected contracts.",
+    "hasImage": true,
+    "eventFingerprint": "08a2c882841f245d5c2be728",
+    "timestamp": "2026-12-19T21:51:58.706Z"
+  },
+  {
+    "messageId": 2133,
+    "text": "State-sponsored crypto theft is no longer a niche hobby; it is a national budget strategy.\n\nNew data reveals North Korean-linked actors are responsible for 86% of all stolen crypto value in 2026. While they were involved in only 41 of the 350 recorded attacks, the sheer scale of their hauls—totaling roughly $8 billion—dwarfs the rest of the ecosystem combined.\n\nThe math is simple: for the world's most sophisticated cyber-units, quality of execution is proving far more effective than frequency of attack.",
+    "hasImage": true,
+    "eventFingerprint": "7a0d2f71ead38d6f3facb63c",
+    "timestamp": "2026-12-19T21:51:59.663Z"
+  },
+  {
+    "messageId": 2134,
+    "text": "Is Japan actually opening the door to Bitcoin ETFs, or just leaving the screen door locked?\n\nThe latest proposal from the ruling coalition suggests a strange middle ground. Officials are looking at clearing the path for crypto-linked investment trusts, but with a major caveat: they remain excluded from the NISA growth allowance.\n\nIt’s the financial equivalent of inviting Bitcoin to the party, but banning it from the main dining table. \n\nFor retail investors eyeing tax-advantaged growth, this keeps the current incentive structure firmly tilted toward traditional assets. Japan is signaling they want the infrastructure, but they are clearly not ready to give crypto the full status of a tax-shielded core holding.",
+    "hasImage": true,
+    "eventFingerprint": "280a25c2222de56dd14407d5",
+    "timestamp": "2026-12-19T21:52:01.550Z"
+  },
+  {
+    "messageId": 2135,
+    "text": "Solana’s durability remains its most persistent feature.\n\nSOL is trading at $60.37, logging a 5.1% gain over the last 24 hours per CoinGecko data. \n\nWhile the broader market remains prone to fits of volatility, the network continues to defy the \"ghost chain\" narrative with sustained price action. \n\nAnother day, another deviation from the obituary writers.",
+    "hasImage": true,
+    "eventFingerprint": "3f3ff38f162d176e894daec3",
+    "timestamp": "2026-12-19T21:52:03.840Z"
   }
 ]
