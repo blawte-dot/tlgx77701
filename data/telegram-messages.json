@@ -14009,5 +14009,40 @@
     "hasImage": true,
     "eventFingerprint": "4fcde2da4ca2a1001b5c2f7b",
     "timestamp": "2026-12-19T01:52:53.614Z"
+  },
+  {
+    "messageId": 2117,
+    "text": "Is AI finally doing the work that keeps your DMs private?\n\nGoogle DeepMind just pushed machine-checked security proofs for an Arm build of libsignal. It’s a significant step toward automated verification for cryptographic code, but keep the expectations grounded.\n\nThese proofs cover specific security properties for Signal’s one-to-one messaging logic—not the entire application. It’s a specialized application of formal verification, not a magic bullet for global privacy. \n\nStill, moving security audits from human-only error to AI-assisted formal logic is the kind of technical infrastructure that actually matters for long-term network integrity. 🤖",
+    "hasImage": true,
+    "eventFingerprint": "0126941e6c18bc15c06de456",
+    "timestamp": "2026-12-19T07:25:09.146Z"
+  },
+  {
+    "messageId": 2118,
+    "text": "Ethereum is decoupling from its recent range with a sharp 9.6% move.\n\nETH currently sits at $1,566.64, snapping out of the consolidation that defined much of the week. This jump marks a significant shift in immediate momentum compared to the broader market.\n\nIs this move a genuine change in trend, or are you seeing this as an opportunity to look for exit liquidity?",
+    "hasImage": true,
+    "eventFingerprint": "e480c63444a263b78db2db0e",
+    "timestamp": "2026-12-19T07:25:12.537Z"
+  },
+  {
+    "messageId": 2119,
+    "text": "Solana is testing the $60 resistance level with an 8.2% surge over the last 24 hours.\n\nAfter weeks of choppy consolidation, this move marks a distinct shift in momentum for SOL. The token is currently trading at $60.15, reclaiming a key psychological threshold that has acted as a ceiling for much of the month.\n\nDo you view this breakout as the start of a sustained rally toward higher resistance, or is this merely a liquidity trap before a retest of lower support levels?",
+    "hasImage": true,
+    "eventFingerprint": "a79ceeef7d44a7bc77c0f78c",
+    "timestamp": "2026-12-19T07:25:14.307Z"
+  },
+  {
+    "messageId": 2120,
+    "text": "Aave is moving to plug a lingering hole in its balance sheet.\n\nGovernance proposals are underway to commit $53 million from the protocol's treasury to settle outstanding debt related to Kelp DAO's position on Ethereum.\n\nWhile December’s market volatility allowed Aave to recoup some funds through liquidations, a $40 million shortfall remains on Arbitrum. The DAO is now weighing how to address these remaining liabilities to restore full liquidity across chains.",
+    "hasImage": true,
+    "eventFingerprint": "ab180b96157d92efdbbce99c",
+    "timestamp": "2026-12-19T07:25:15.644Z"
+  },
+  {
+    "messageId": 2121,
+    "text": "The 2028 Bitcoin halving is already casting a long shadow over miner profitability.\n\nNew estimates suggest production costs could double following the next block subsidy reduction, potentially pushing the break-even price for miners toward $124,000. \n\nWhile some market analysts point to a theoretical $186,000 price target, the reality remains complex. Mining costs are only one variable in a broader equation. Network hash rate, transaction fee volatility, and global energy prices will ultimately dictate whether the network remains sustainable at those levels.\n\nMarket dynamics are rarely driven by supply-side costs alone.\n\n#Bitcoin",
+    "hasImage": true,
+    "eventFingerprint": "ebf00d1f1ef3799e300a0d4b",
+    "timestamp": "2026-12-19T07:25:16.602Z"
   }
 ]

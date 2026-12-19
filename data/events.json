@@ -85050,5 +85050,276 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "DeepMind Extends Security Proofs for an Arm Build of libsignal",
+    "link": "https://thedefiant.io/frontier/ai/deepmind-extends-security-proofs-for-an-arm-build-of-libsignal",
+    "summary": "Gemini agents wrote machine-checked proofs for selected security properties of Signal’s one-to-one messaging code, not the full app.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/d5029de387dd8606ac1d1f4a0c56f859c3787495-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-19T04:20:36.000Z",
+    "collectedAt": "2026-12-19T07:25:07.351Z",
+    "corroboratingSources": 1,
+    "fingerprint": "0126941e6c18bc15c06de456",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-19T07:25:09.223Z",
+    "outcome": {
+      "event": {
+        "title": "DeepMind Extends Security Proofs for an Arm Build of libsignal",
+        "fingerprint": "0126941e6c18bc15c06de456"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2117,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "market_move",
+    "source": "CoinGecko",
+    "title": "ETH up 9.6% in 24h",
+    "link": null,
+    "summary": "ETH is trading at $1,566.64, up 9.6% over the last 24 hours.",
+    "image": null,
+    "publishedAt": "2026-12-19T07:25:07.363Z",
+    "collectedAt": "2026-12-19T07:25:07.363Z",
+    "meta": {
+      "id": "ethereum",
+      "symbol": "ETH",
+      "price": 1566.64,
+      "change24h": 9.61139,
+      "marketCap": 191627797815,
+      "sparkline": [
+        1427.7627765634281,
+        1429.7064535275078,
+        1432.0933468858989,
+        1426.6264948102025,
+        1439.189816929849,
+        1438.1770547447938,
+        1430.2675675834103,
+        1425.540616115177,
+        1462.2092967146261,
+        1494.213828441041,
+        1499.9680842335954,
+        1495.2961828979276,
+        1499.6524419421103,
+        1497.992622786896,
+        1496.2068683878674,
+        1526.7911471007155,
+        1518.90855023166,
+        1514.8102564603178,
+        1542.1267182456697,
+        1561.4170738191049,
+        1554.5909424620208,
+        1557.4670671415975,
+        1555.6411638799766,
+        1566.3167927476793
+      ]
+    },
+    "corroboratingSources": 1,
+    "fingerprint": "e480c63444a263b78db2db0e",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-19T07:25:12.561Z",
+    "outcome": {
+      "event": {
+        "title": "ETH up 9.6% in 24h",
+        "fingerprint": "e480c63444a263b78db2db0e"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2118,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "market_move",
+    "source": "CoinGecko",
+    "title": "SOL up 8.2% in 24h",
+    "link": null,
+    "summary": "SOL is trading at $60.15, up 8.2% over the last 24 hours.",
+    "image": null,
+    "publishedAt": "2026-12-19T07:25:07.363Z",
+    "collectedAt": "2026-12-19T07:25:07.363Z",
+    "meta": {
+      "id": "solana",
+      "symbol": "SOL",
+      "price": 60.15,
+      "change24h": 8.18336,
+      "marketCap": 35829461626,
+      "sparkline": [
+        55.68862261412426,
+        55.58137903672923,
+        55.34197237203575,
+        55.016061497660196,
+        55.36517689853065,
+        55.25379160828944,
+        55.149898095534276,
+        54.80938863950201,
+        55.53900632156645,
+        56.208047946174176,
+        56.84408233775763,
+        57.34030199021628,
+        57.85001025869082,
+        57.61153184574088,
+        57.25594700311804,
+        58.14540764545758,
+        57.73357398149778,
+        57.68823591579862,
+        59.03212210229841,
+        59.49472697061409,
+        59.259652885410155,
+        59.8116999084023,
+        59.67229960994062,
+        60.15863019198682
+      ]
+    },
+    "corroboratingSources": 1,
+    "fingerprint": "a79ceeef7d44a7bc77c0f78c",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-19T07:25:14.334Z",
+    "outcome": {
+      "event": {
+        "title": "SOL up 8.2% in 24h",
+        "fingerprint": "a79ceeef7d44a7bc77c0f78c"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2119,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+    "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg",
+    "publishedAt": "2026-12-18T12:00:07.000Z",
+    "collectedAt": "2026-12-19T07:25:07.351Z",
+    "corroboratingSources": 1,
+    "fingerprint": "ab180b96157d92efdbbce99c",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-19T07:25:15.668Z",
+    "outcome": {
+      "event": {
+        "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+        "fingerprint": "ab180b96157d92efdbbce99c"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2120,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Bitcoin Halving Could Push Mining Costs to $124,000: Is $186,000 BTC Next?",
+    "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-halving-mining-cost-186000/",
+    "summary": "A new estimate suggests Bitcoin mining costs could double after the 2028 halving. But the $186,000 price scenario depends on more than the block subsidy alone.",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-halving-mining-crisis-featured-f0e57b43dfeb-750x422.jpg",
+    "publishedAt": "2026-12-17T11:39:50.000Z",
+    "collectedAt": "2026-12-19T07:25:07.351Z",
+    "corroboratingSources": 1,
+    "fingerprint": "ebf00d1f1ef3799e300a0d4b",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-19T07:25:16.625Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin Halving Could Push Mining Costs to $124,000: Is $186,000 BTC Next?",
+        "fingerprint": "ebf00d1f1ef3799e300a0d4b"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2121,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
