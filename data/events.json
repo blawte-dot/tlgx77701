@@ -84812,5 +84812,243 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "SEC Adopts Repeal of US Stock Order Protection Rule",
+    "link": "https://thedefiant.io/converge/regulation/sec-adopts-repeal-of-us-stock-order-protection-rule",
+    "summary": "Brokers will have more leeway to route stock orders, but their best-execution duty remains. The changes take effect 180 days after Federal Register publication.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/ac2859e9162e9cbe84eecf1e40756b66f13b4122-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-18T23:46:53.000Z",
+    "collectedAt": "2026-12-19T01:52:46.244Z",
+    "corroboratingSources": 1,
+    "fingerprint": "fb1a4b0420fbb4d445ee31e1",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-19T01:52:48.872Z",
+    "outcome": {
+      "event": {
+        "title": "SEC Adopts Repeal of US Stock Order Protection Rule",
+        "fingerprint": "fb1a4b0420fbb4d445ee31e1"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2112,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "AMBCrypto",
+    "title": "Forward Industries reports $548M loss — Reality check for Solana DATs?",
+    "link": "https://ambcrypto.com/forward-industries-reports-548m-loss-reality-check-for-solana-dats/",
+    "summary": "Treasury losses, ETF outflows, and bearish market signals are piling up.",
+    "image": null,
+    "publishedAt": "2026-12-19T00:00:49.000Z",
+    "collectedAt": "2026-12-19T01:52:46.244Z",
+    "corroboratingSources": 1,
+    "fingerprint": "6517d900a7a7f0d2f6517111",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 5,
+    "processedAt": "2026-12-19T01:52:50.714Z",
+    "outcome": {
+      "event": {
+        "title": "Forward Industries reports $548M loss — Reality check for Solana DATs?",
+        "fingerprint": "6517d900a7a7f0d2f6517111"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2113,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "market_move",
+    "source": "CoinGecko",
+    "title": "ETH up 7.7% in 24h",
+    "link": null,
+    "summary": "ETH is trading at $1,562.91, up 7.7% over the last 24 hours.",
+    "image": null,
+    "publishedAt": "2026-12-19T01:52:46.254Z",
+    "collectedAt": "2026-12-19T01:52:46.254Z",
+    "meta": {
+      "id": "ethereum",
+      "symbol": "ETH",
+      "price": 1562.91,
+      "change24h": 7.69837,
+      "marketCap": 191166301399,
+      "sparkline": [
+        1450.6543152352026,
+        1448.0198886934159,
+        1420.6020153710795,
+        1426.4941452151877,
+        1425.4945320325824,
+        1430.9493788066545,
+        1427.7627765634281,
+        1429.7064535275078,
+        1432.0933468858989,
+        1426.6264948102025,
+        1439.189816929849,
+        1438.1770547447938,
+        1430.2675675834103,
+        1425.540616115177,
+        1462.2092967146261,
+        1494.213828441041,
+        1499.9680842335954,
+        1495.2961828979276,
+        1499.6524419421103,
+        1497.992622786896,
+        1496.2068683878674,
+        1526.7911471007155,
+        1518.90855023166,
+        1514.8102564603178
+      ]
+    },
+    "corroboratingSources": 1,
+    "fingerprint": "943b9842638f2471d9deafa7",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 5,
+    "processedAt": "2026-12-19T01:52:51.680Z",
+    "outcome": {
+      "event": {
+        "title": "ETH up 7.7% in 24h",
+        "fingerprint": "943b9842638f2471d9deafa7"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2114,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+    "link": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+    "summary": "Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2302659444-scaled.jpg",
+    "publishedAt": "2026-12-18T21:16:29.000Z",
+    "collectedAt": "2026-12-19T01:52:46.244Z",
+    "corroboratingSources": 1,
+    "fingerprint": "0692d212e2e3ad27908096ea",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-19T01:52:52.631Z",
+    "outcome": {
+      "event": {
+        "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+        "fingerprint": "0692d212e2e3ad27908096ea"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2115,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+    "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png",
+    "publishedAt": "2026-12-18T21:31:21.000Z",
+    "collectedAt": "2026-12-19T01:52:46.244Z",
+    "corroboratingSources": 1,
+    "fingerprint": "4fcde2da4ca2a1001b5c2f7b",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-19T01:52:53.643Z",
+    "outcome": {
+      "event": {
+        "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+        "fingerprint": "4fcde2da4ca2a1001b5c2f7b"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2116,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
