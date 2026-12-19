@@ -48,5 +48,10 @@
     "where": "publishToTelegram",
     "message": "Bad Request: failed to get HTTP URL content",
     "timestamp": "2026-12-18T00:12:08.704Z"
+  },
+  {
+    "where": "publishToTelegram",
+    "message": "request to https://api.telegram.org/bot8971140095:AAHUHsjDsXV0mO5jTtziIbRz1pDoZBb5uYc/sendPhoto failed, reason: ",
+    "timestamp": "2026-12-19T18:04:06.835Z"
   }
 ]

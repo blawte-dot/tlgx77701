@@ -85625,5 +85625,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "ETH Price Analysis: Ethereum Breaks Out, but a Heavy Supply Wall Is Waiting Overhead",
+    "link": "https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/",
+    "summary": "Ethereum has rallied toward $1.57K after breaking above a descending channel and moving past a recent daily high. The recovery has improved the short-term structure, with a major supply zone and a concentration of estimated liquidations now sitting overhead. Ethereum Price Analysis: The Daily Chart On the daily chart, ETH has rebounded sharply from the [&#8230;]",
+    "image": "https://cryptopotato.com/wp-content/uploads/2026/12/ETH-D-9.jpg",
+    "publishedAt": "2026-12-19T17:11:35.000Z",
+    "collectedAt": "2026-12-19T18:04:05.357Z",
+    "corroboratingSources": 1,
+    "fingerprint": "272cd69ad4b10270b18a0db4",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-19T18:04:06.836Z",
+    "outcome": {
+      "event": {
+        "title": "ETH Price Analysis: Ethereum Breaks Out, but a Heavy Supply Wall Is Waiting Overhead",
+        "fingerprint": "272cd69ad4b10270b18a0db4"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": false,
+          "reason": "api_error",
+          "error": "request to https://api.telegram.org/bot8971140095:AAHUHsjDsXV0mO5jTtziIbRz1pDoZBb5uYc/sendPhoto failed, reason: "
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate &#124; Leon Wankum",
+    "link": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
+    "summary": "&#9654;Bitcoin Magazine\n\nPlaying the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum\nReal estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to lower rates.\nThis post Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/0AGERAchdtE/hqdefault.jpg",
+    "publishedAt": "2026-12-19T16:00:11.000Z",
+    "collectedAt": "2026-12-19T18:04:05.357Z",
+    "corroboratingSources": 1,
+    "fingerprint": "ded78ab72a88c686257c73c0",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-19T18:04:08.344Z",
+    "outcome": {
+      "event": {
+        "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate &#124; Leon Wankum",
+        "fingerprint": "ded78ab72a88c686257c73c0"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2127,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Trump-linked USD1 holders had no claim on a potential $108 million in annual reserve income",
+    "link": "https://cryptoslate.com/trump-stablecoin-reserve-interest/",
+    "summary": "Nearly $2.8 billion backing Donald Trump&#039;s USD1 stablecoin was invested in a single Fidelity money market fund at the end of October. At the prevailing interest rate, that investment could have generated $107.6 million a year for the businesses behind the stablecoin, while the people holding USD1 had no claim to the money. BitGo, the…\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/usd1-holder-yield-access.webp",
+    "publishedAt": "2026-12-19T17:30:06.000Z",
+    "collectedAt": "2026-12-19T18:04:05.357Z",
+    "corroboratingSources": 1,
+    "fingerprint": "11051f0297d0179021d0742b",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-19T18:04:09.433Z",
+    "outcome": {
+      "event": {
+        "title": "Trump-linked USD1 holders had no claim on a potential $108 million in annual reserve income",
+        "fingerprint": "11051f0297d0179021d0742b"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2128,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Pluralis Runs DeepSeek V4 Pro Across Seven Countries",
+    "link": "https://thedefiant.io/frontier/ai/pluralis-runs-deepseek-v4-pro-across-seven-countries",
+    "summary": "Using 11 rented GPUs linked over the public internet, Pluralis reported a median decoding rate of 17.8 tokens per second after the first token arrived, serving one request at a time.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/e5774528553896e41b3b7f2a93fd73a854d259c0-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-18T21:01:26.000Z",
+    "collectedAt": "2026-12-19T18:04:05.357Z",
+    "corroboratingSources": 1,
+    "fingerprint": "655845d28b5a7706a565508a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-19T18:04:10.517Z",
+    "outcome": {
+      "event": {
+        "title": "Pluralis Runs DeepSeek V4 Pro Across Seven Countries",
+        "fingerprint": "655845d28b5a7706a565508a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2129,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Lightning Labs Urges LND Upgrade, Citing Security Fixes",
+    "link": "https://thedefiant.io/news/security/lightning-labs-urges-lnd-upgrade-citing-security-fixes",
+    "summary": "Lightning Labs says v0.22 is now the only LND release line it will support. The update also adds opt-in support for reusable payment offers.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/233d406f52706308aace1f40bac4539db05849c6-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-18T20:15:00.000Z",
+    "collectedAt": "2026-12-19T18:04:05.357Z",
+    "corroboratingSources": 1,
+    "fingerprint": "78a3cabd5053dd578c5970c2",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-19T18:04:12.574Z",
+    "outcome": {
+      "event": {
+        "title": "Lightning Labs Urges LND Upgrade, Citing Security Fixes",
+        "fingerprint": "78a3cabd5053dd578c5970c2"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2130,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
