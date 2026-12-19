@@ -85321,5 +85321,309 @@
         }
       }
     }
+  },
+  {
+    "kind": "market_move",
+    "source": "CoinGecko",
+    "title": "ETH up 9.3% in 24h",
+    "link": null,
+    "summary": "ETH is trading at $1,558.9, up 9.3% over the last 24 hours.",
+    "image": null,
+    "publishedAt": "2026-12-19T13:49:23.796Z",
+    "collectedAt": "2026-12-19T13:49:23.796Z",
+    "meta": {
+      "id": "ethereum",
+      "symbol": "ETH",
+      "price": 1558.9,
+      "change24h": 9.33693,
+      "marketCap": 190679089353,
+      "sparkline": [
+        1430.2675675834103,
+        1425.540616115177,
+        1462.2092967146261,
+        1494.213828441041,
+        1499.9680842335954,
+        1495.2961828979276,
+        1499.6524419421103,
+        1497.992622786896,
+        1496.2068683878674,
+        1526.7911471007155,
+        1518.90855023166,
+        1514.8102564603178,
+        1542.1267182456697,
+        1561.4170738191049,
+        1554.5909424620208,
+        1557.4670671415975,
+        1555.6411638799766,
+        1566.3167927476793,
+        1564.7833540948125,
+        1574.919921833834,
+        1567.4829401987624,
+        1566.8870671944453,
+        1567.942151260227,
+        1562.3018531607165
+      ]
+    },
+    "corroboratingSources": 1,
+    "fingerprint": "d3a164c3430d69814755622a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-19T13:49:26.279Z",
+    "outcome": {
+      "event": {
+        "title": "ETH up 9.3% in 24h",
+        "fingerprint": "d3a164c3430d69814755622a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2122,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "market_move",
+    "source": "CoinGecko",
+    "title": "SOL up 9.7% in 24h",
+    "link": null,
+    "summary": "SOL is trading at $60.15, up 9.7% over the last 24 hours.",
+    "image": null,
+    "publishedAt": "2026-12-19T13:49:23.796Z",
+    "collectedAt": "2026-12-19T13:49:23.796Z",
+    "meta": {
+      "id": "solana",
+      "symbol": "SOL",
+      "price": 60.15,
+      "change24h": 9.6703,
+      "marketCap": 35829064470,
+      "sparkline": [
+        55.149898095534276,
+        54.80938863950201,
+        55.53900632156645,
+        56.208047946174176,
+        56.84408233775763,
+        57.34030199021628,
+        57.85001025869082,
+        57.61153184574088,
+        57.25594700311804,
+        58.14540764545758,
+        57.73357398149778,
+        57.68823591579862,
+        59.03212210229841,
+        59.49472697061409,
+        59.259652885410155,
+        59.8116999084023,
+        59.67229960994062,
+        60.15863019198682,
+        60.08105589188061,
+        60.151221206047815,
+        60.322420391388015,
+        60.2014942625365,
+        59.968590514983,
+        60.44667090912057
+      ]
+    },
+    "corroboratingSources": 1,
+    "fingerprint": "ef67c01914ba09d38f227a7b",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-19T13:49:28.665Z",
+    "outcome": {
+      "event": {
+        "title": "SOL up 9.7% in 24h",
+        "fingerprint": "ef67c01914ba09d38f227a7b"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2123,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "market_move",
+    "source": "CoinGecko",
+    "title": "BTC up 7.3% in 24h",
+    "link": null,
+    "summary": "BTC is trading at $47,220, up 7.3% over the last 24 hours.",
+    "image": null,
+    "publishedAt": "2026-12-19T13:49:23.796Z",
+    "collectedAt": "2026-12-19T13:49:23.796Z",
+    "meta": {
+      "id": "bitcoin",
+      "symbol": "BTC",
+      "price": 47220,
+      "change24h": 7.30137,
+      "marketCap": 950245770171,
+      "sparkline": [
+        44276.09188833463,
+        44059.369100072654,
+        44756.76430527455,
+        45275.224582727686,
+        45453.45139911974,
+        45635.55694209832,
+        45745.55484432731,
+        45737.32569967901,
+        45616.11732300587,
+        45997.52253343122,
+        45692.95914470943,
+        45715.36258002627,
+        46217.16850597744,
+        46989.77565823714,
+        46735.253240913706,
+        46905.58865088446,
+        46878.389264870966,
+        47030.370091715144,
+        47029.54972923611,
+        47217.705291325205,
+        47002.70999012066,
+        47031.15201376057,
+        47123.2826903968,
+        47184.5367501807
+      ]
+    },
+    "corroboratingSources": 1,
+    "fingerprint": "8b75d988eb6b6b4dada0ccc4",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 5,
+    "processedAt": "2026-12-19T13:49:30.330Z",
+    "outcome": {
+      "event": {
+        "title": "BTC up 7.3% in 24h",
+        "fingerprint": "8b75d988eb6b6b4dada0ccc4"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2124,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "University of Toronto Tells Staff to Plan for Cyber Outages",
+    "link": "https://thedefiant.io/frontier/ai/university-of-toronto-tells-staff-to-plan-for-cyber-outages",
+    "summary": "Instructors were asked to be ready to teach and grade exams without digital tools until at least February, Bloomberg reported.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/92e73ba4752acf2c7934c4bf21fd15ddc064a382-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-18T23:19:39.000Z",
+    "collectedAt": "2026-12-19T13:49:23.781Z",
+    "corroboratingSources": 1,
+    "fingerprint": "9c802864225036cc338cac0a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-19T13:49:31.564Z",
+    "outcome": {
+      "event": {
+        "title": "University of Toronto Tells Staff to Plan for Cyber Outages",
+        "fingerprint": "9c802864225036cc338cac0a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2125,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "EDX Markets to Add SoFiUSD for Trading and Collateral",
+    "link": "https://thedefiant.io/converge/tradfi-and-fintech/edx-markets-to-add-sofiusd-for-trading-and-collateral",
+    "summary": "The deal would give EDX a round-the-clock bank settlement channel and make it a launch partner for SoFi’s interest-bearing deposits for institutions.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/a8afb53735035d636e8bf51800b44b7a07a28d1d-2048x1152.png?w=800&fit=max&fm=jpg&q=70&bg=ffffff",
+    "publishedAt": "2026-12-18T21:44:43.000Z",
+    "collectedAt": "2026-12-19T13:49:23.781Z",
+    "corroboratingSources": 1,
+    "fingerprint": "247c080ad6b9916fdd6c0a3d",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-19T13:49:32.670Z",
+    "outcome": {
+      "event": {
+        "title": "EDX Markets to Add SoFiUSD for Trading and Collateral",
+        "fingerprint": "247c080ad6b9916fdd6c0a3d"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2126,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

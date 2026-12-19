@@ -14044,5 +14044,40 @@
     "hasImage": true,
     "eventFingerprint": "ebf00d1f1ef3799e300a0d4b",
     "timestamp": "2026-12-19T07:25:16.602Z"
+  },
+  {
+    "messageId": 2122,
+    "text": "Ethereum is testing a critical recovery phase after surging 9.3% in the last 24 hours to reach $1,558.9.\n\nThe move marks a significant deviation from the recent flat-line price action, prompting a sudden shift in short-term market sentiment.\n\nWith ETH reclaiming this psychological level, do you view this move as a sustainable reversal or a liquidity grab before further volatility?",
+    "hasImage": true,
+    "eventFingerprint": "d3a164c3430d69814755622a",
+    "timestamp": "2026-12-19T13:49:26.253Z"
+  },
+  {
+    "messageId": 2123,
+    "text": "Solana is testing a critical psychological threshold as momentum builds.\n\nSOL has climbed 9.7% over the last 24 hours, currently trading at $60.15. \n\nData from CoinGecko shows the asset reclaiming levels not seen in recent sessions, reflecting a notable shift in buying pressure. Watch for sustained volume to confirm if this move holds or faces resistance at current valuations.",
+    "hasImage": true,
+    "eventFingerprint": "ef67c01914ba09d38f227a7b",
+    "timestamp": "2026-12-19T13:49:28.641Z"
+  },
+  {
+    "messageId": 2124,
+    "text": "Is this the start of a sustained move?\n\nBitcoin has climbed 7.3% over the last 24 hours, currently trading at $47,220. \n\nData from CoinGecko confirms the upward momentum, marking a notable shift in price action since yesterday. Trading volume remains elevated as the asset tests this latest resistance level.",
+    "hasImage": true,
+    "eventFingerprint": "8b75d988eb6b6b4dada0ccc4",
+    "timestamp": "2026-12-19T13:49:30.303Z"
+  },
+  {
+    "messageId": 2125,
+    "text": "The University of Toronto is reverting to the 1990s as a contingency plan.\n\nFaculty have been instructed to prepare for sustained cyber outages, meaning grades and lectures may soon rely on pen, paper, and physical presence through February. \n\nWhile the administration frames this as a resilience measure, the directive highlights how fragile institutional operations become when the digital layer fails. It is a stark reminder that even top-tier infrastructure remains one successful exploit away from total analog regression. \n\n#CyberSecurity",
+    "hasImage": true,
+    "eventFingerprint": "9c802864225036cc338cac0a",
+    "timestamp": "2026-12-19T13:49:31.539Z"
+  },
+  {
+    "messageId": 2126,
+    "text": "Institutional crypto infrastructure is consolidating around traditional banking rails.\n\nEDX Markets is integrating SoFiUSD, aiming to secure a round-the-clock settlement channel and provide interest-bearing deposits for institutional clients. This marks a clear pivot toward bridge-building between regulated fintech liquidity and digital asset markets.\n\nIf institutional-grade stablecoins integrated directly with bank settlement rails become the industry standard, do you see this accelerating the decline of offshore, non-bank-backed stablecoin dominance?",
+    "hasImage": true,
+    "eventFingerprint": "247c080ad6b9916fdd6c0a3d",
+    "timestamp": "2026-12-19T13:49:32.647Z"
   }
 ]
