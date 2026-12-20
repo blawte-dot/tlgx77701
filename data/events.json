@@ -86683,5 +86683,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Bitcoin ETFs Turn Red Again, but Ethereum Funds Finally Break 11-Week Slump",
+    "link": "https://cryptopotato.com/bitcoin-etfs-turn-red-again-but-ethereum-funds-finally-break-11-week-slump/",
+    "summary": "ETH bulls finally have something to celebrate on the ETF front.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2024/09/Bitcoin_Ethereum_ETF-1.jpg",
+    "publishedAt": "2026-12-20T15:58:26.000Z",
+    "collectedAt": "2026-12-20T16:46:47.079Z",
+    "corroboratingSources": 1,
+    "fingerprint": "dd7f70ef20bd63f05d41a933",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-20T16:47:26.030Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin ETFs Turn Red Again, but Ethereum Funds Finally Break 11-Week Slump",
+        "fingerprint": "dd7f70ef20bd63f05d41a933"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2151,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+    "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+    "summary": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211986639-scaled.jpg",
+    "publishedAt": "2026-12-20T14:53:50.000Z",
+    "collectedAt": "2026-12-20T16:46:47.079Z",
+    "corroboratingSources": 1,
+    "fingerprint": "477949b083e6b1633c64f481",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-20T16:47:26.825Z",
+    "outcome": {
+      "event": {
+        "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+        "fingerprint": "477949b083e6b1633c64f481"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2152,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "The best way to launch a token in 2027",
+    "link": "https://cryptoslate.com/token-launch-2027-fewer-exchanges/",
+    "summary": "My advice for launching a token in 2027 is to list on fewer exchanges and maintain each one properly. In my experience, two or three well-maintained venues often serve traders better than ten thinly traded ones. Many founders still want to launch as widely as possible. But every new listing is another order book to…\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/echotrade-token-launch-button.webp",
+    "publishedAt": "2026-12-20T16:18:13.000Z",
+    "collectedAt": "2026-12-20T16:46:47.079Z",
+    "corroboratingSources": 1,
+    "fingerprint": "83e25abb6df58ddcedc59c4f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-20T16:47:27.805Z",
+    "outcome": {
+      "event": {
+        "title": "The best way to launch a token in 2027",
+        "fingerprint": "83e25abb6df58ddcedc59c4f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2153,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Coinbase Dismisses Hack Rumors as Vendor Breach Leaves Funds Unaffected",
+    "link": "https://u.today/coinbase-dismisses-hack-rumors-as-vendor-breach-leaves-funds-unaffected",
+    "summary": "Major crypto exchange, Coinbase, addresses recent concerns following a security incident with a third-party identity verification provider.",
+    "image": null,
+    "publishedAt": "2026-12-19T09:00:58.000Z",
+    "collectedAt": "2026-12-20T16:46:47.079Z",
+    "corroboratingSources": 1,
+    "fingerprint": "6b93d86976f3820fdfabe1ad",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": true
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-20T16:47:29.492Z",
+    "outcome": {
+      "event": {
+        "title": "Coinbase Dismisses Hack Rumors as Vendor Breach Leaves Funds Unaffected",
+        "fingerprint": "6b93d86976f3820fdfabe1ad"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2154,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "IOTA EVM Back Online After Exploits, All Losses to Be Covered",
+    "link": "https://u.today/iota-evm-back-online-after-exploits-all-losses-to-be-covered",
+    "summary": "IOTA has restarted its EVM network following the December exploits, pledging to cover all losses ahead of its permanent shutdown.",
+    "image": null,
+    "publishedAt": "2026-12-18T18:53:36.000Z",
+    "collectedAt": "2026-12-20T16:46:47.079Z",
+    "corroboratingSources": 1,
+    "fingerprint": "8a2debc7ec5291bd4159fdd3",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-20T16:47:30.303Z",
+    "outcome": {
+      "event": {
+        "title": "IOTA EVM Back Online After Exploits, All Losses to Be Covered",
+        "fingerprint": "8a2debc7ec5291bd4159fdd3"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2155,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

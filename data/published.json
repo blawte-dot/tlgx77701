@@ -16283,5 +16283,45 @@
     "hasImage": true,
     "eventFingerprint": "134f8dcee8bad9ac47da295a",
     "timestamp": "2026-12-20T11:36:36.513Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2151,
+    "text": "Institutional capital is diverging as Bitcoin’s recent ETF momentum hits a wall.\n\nNet outflows have returned to the spot Bitcoin ETF complex, signaling a cooling period for appetite after a sustained run of inflows. The reversal suggests investors are currently taking chips off the table as price volatility persists.\n\nIn a notable shift, Ethereum ETFs have finally snapped an 11-week losing streak.\n\nFor the first time in nearly three months, the net flow for Ethereum funds has turned positive. While the inflows remain modest compared to historical Bitcoin figures, the break in selling pressure provides a long-awaited technical floor for ETH bulls.\n\nMarkets are now watching to see if this marks a sustained rotation or merely a temporary pause in broader institutional risk-off behavior. 📉",
+    "hasImage": true,
+    "eventFingerprint": "dd7f70ef20bd63f05d41a933",
+    "timestamp": "2026-12-20T16:47:26.006Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2152,
+    "text": "Washington just signaled a sharp shift in regulatory oversight.\n\nThe full Senate voted Sunday morning to confirm President Trump’s commissioner picks for both the SEC and the CFTC. \n\nThese appointments solidify the new leadership tasked with policing crypto markets and the burgeoning prediction market sector. Expect a swift transition as the agencies prepare to shift their enforcement and policy priorities under the new administration. \n\nThe Block reports the confirmations are now finalized.",
+    "hasImage": true,
+    "eventFingerprint": "477949b083e6b1633c64f481",
+    "timestamp": "2026-12-20T16:47:26.807Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2153,
+    "text": "Market saturation is the primary enemy of a successful token launch.\n\nMany founders chase quantity over quality, aiming for as many exchange listings as possible. Experience suggests this is a strategic error. A fragmented liquidity profile across ten thin order books often harms price discovery and creates poor trading environments.\n\nFocusing on two or three well-maintained venues yields better outcomes for both the project and the trader. It allows for concentrated liquidity, tighter spreads, and more reliable market making. \n\nThe goal of a launch should be depth, not breadth. Prioritize venues where you can actually sustain volume rather than expanding the footprint to the point of irrelevance.\n\nRead the full analysis on CryptoSlate.",
+    "hasImage": true,
+    "eventFingerprint": "83e25abb6df58ddcedc59c4f",
+    "timestamp": "2026-12-20T16:47:27.790Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2154,
+    "text": "Third-party vendor breaches are becoming the industry's quietest systemic risk.\n\nCoinbase has officially dismissed rumors of a platform hack, citing an incident involving an external identity verification provider. While the exchange maintains that internal systems and user funds remain unaffected, the situation remains based on unconfirmed reports regarding the full scope of the vendor's data exposure.\n\nDoes relying on third-party verification providers create a vulnerability that exchanges simply cannot mitigate, or is this the inevitable trade-off for modern regulatory compliance?\n\n#CryptoSecurity",
+    "hasImage": true,
+    "eventFingerprint": "6b93d86976f3820fdfabe1ad",
+    "timestamp": "2026-12-20T16:47:29.477Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2155,
+    "text": "IOTA’s EVM network is back online, but the path forward remains anything but clear.\n\nThe team has officially restarted the chain following the December exploits, confirming that a compensation plan is in place to cover all user losses. This move comes as the network prepares for a permanent shutdown of this specific EVM iteration.\n\nWith the network winding down, does a retroactive reimbursement move the needle on your confidence in the project's long-term leadership, or is it too little, too late?",
+    "hasImage": true,
+    "eventFingerprint": "8a2debc7ec5291bd4159fdd3",
+    "timestamp": "2026-12-20T16:47:30.288Z"
   }
 ]
