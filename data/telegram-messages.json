@@ -14177,5 +14177,40 @@
     "hasImage": true,
     "eventFingerprint": "13b09ad1db7d27ce53615fde",
     "timestamp": "2026-12-20T00:26:07.066Z"
+  },
+  {
+    "messageId": 2141,
+    "text": "The ghost of the bull market has officially been spotted behind bars.\n\nFootage of Do Kwon in a Montenegrin prison is circulating, serving as a bleak reminder of the 2022 collapse. While federal records currently point to a 2031 release date, the timeline remains subject to the shifting sands of international extradition law. \n\nA clerical error in court documents recently sent markets into a tailspin, briefly fueling rumors of an earlier exit. For now, the Terra founder remains exactly where he started: a cautionary footnote in the history of decentralized finance.",
+    "hasImage": true,
+    "eventFingerprint": "239d2474c77989238d75097e",
+    "timestamp": "2026-12-20T05:52:47.780Z"
+  },
+  {
+    "messageId": 2142,
+    "text": "Dormant coins from 2016 are back in motion, and the sudden activity is raising questions about potential liquidations.\n\nSix wallets tied to historical legal proceedings have been emptied in recent hours. On-chain data confirms these addresses were funded in the same 2016 blocks as other wallets that moved assets earlier today, suggesting a coordinated consolidation.\n\nWhile the exact nature of the transfers remains unconfirmed, the movement of long-term stagnant supply often precedes increased volatility. Market participants are monitoring these specific addresses for signs of exchange deposits.",
+    "hasImage": true,
+    "eventFingerprint": "9c02010c0711cfd74a0c9564",
+    "timestamp": "2026-12-20T05:52:51.550Z"
+  },
+  {
+    "messageId": 2143,
+    "text": "EVAA protocol has suspended all lending operations following a $1.21 million exploit.\n\nThe TON-based lending platform confirmed the freeze today, noting that current tsTON balance displays may be inaccurate as they assess the damage. \n\nUsers are advised to monitor official channels for updates on pool status and recovery plans. Operations remain offline while the team investigates the breach.",
+    "hasImage": true,
+    "eventFingerprint": "f34ac8f0dae4fa199e851b30",
+    "timestamp": "2026-12-20T05:52:52.534Z"
+  },
+  {
+    "messageId": 2144,
+    "text": "Traditional banking is quietly integrating stablecoins to bypass legacy settlement delays.\n\nRaiffeisen Bank has launched a live pilot using USDC for cross-border corporate payments. Partnering with communications platform Infobip, the bank successfully moved dollar-denominated funds from Austria to Canada and Poland, with final settlement occurring in local fiat currencies.\n\nWhile still in the testing phase, this signals a shift toward blockchain-based rails for institutional liquidity. Banks are no longer just watching the space; they are actively testing how to replace correspondent banking networks with real-time, 24/7 stablecoin settlement.\n\n#Stablecoins",
+    "hasImage": true,
+    "eventFingerprint": "e5ab47de9ced4cda6e30f282",
+    "timestamp": "2026-12-20T05:52:53.820Z"
+  },
+  {
+    "messageId": 2145,
+    "text": "DeFi options protocol Panoptic has been drained of over $400,000 in a targeted exploit.\n\nThe team has officially halted all V2 markets following the incident. Security firm SlowMist estimates the total loss at approximately $404,500.\n\nOn-chain data confirms that funds have already been moved, with 231.1 ETH deposited into the privacy mixer Tornado Cash. ⚠️",
+    "hasImage": true,
+    "eventFingerprint": "882c7b4016e2764f5fa3558d",
+    "timestamp": "2026-12-20T05:52:54.772Z"
   }
 ]

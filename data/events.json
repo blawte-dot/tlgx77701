@@ -86273,5 +86273,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Terra’s Do Kwon Resurfaces as Prison Clip Goes Viral and Sentencing Typo Sparks Buzz",
+    "link": "https://cryptopotato.com/terras-do-kwon-resurfaces-as-prison-clip-goes-viral-and-sentencing-typo-sparks-buzz/",
+    "summary": "Terra's founder is expected to be released in 2031, according to Federal records. But here's his life in prison now.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2023/03/Do_Kwon1.jpg",
+    "publishedAt": "2026-12-20T04:50:25.000Z",
+    "collectedAt": "2026-12-20T05:52:45.857Z",
+    "corroboratingSources": 1,
+    "fingerprint": "239d2474c77989238d75097e",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-20T05:52:47.802Z",
+    "outcome": {
+      "event": {
+        "title": "Terra’s Do Kwon Resurfaces as Prison Clip Goes Viral and Sentencing Typo Sparks Buzz",
+        "fingerprint": "239d2474c77989238d75097e"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2141,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Why Are Lawsuit-Tagged Bitcoin Wallets From 2016 Suddenly Moving? 6 Have Now Emptied",
+    "link": "https://cryptopotato.com/why-are-lawsuit-tagged-bitcoin-wallets-from-2016-suddenly-moving-6-have-now-emptied/",
+    "summary": "One of the new wallets was funded in the same 2016 blocks as addresses that moved hours earlier.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2026/09/BTC_CB-27.jpg",
+    "publishedAt": "2026-12-19T14:38:13.000Z",
+    "collectedAt": "2026-12-20T05:52:45.857Z",
+    "corroboratingSources": 1,
+    "fingerprint": "9c02010c0711cfd74a0c9564",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-20T05:52:51.569Z",
+    "outcome": {
+      "event": {
+        "title": "Why Are Lawsuit-Tagged Bitcoin Wallets From 2016 Suddenly Moving? 6 Have Now Emptied",
+        "fingerprint": "9c02010c0711cfd74a0c9564"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2142,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "EVAA Freezes All Lending Pools After Roughly $1.21 Million Exploit",
+    "link": "https://thedefiant.io/news/hacks/evaa-freezes-all-lending-pools-after-roughly-1-21-million-exploit",
+    "summary": "The TON lending protocol says all pool operations remain paused and warns that displayed tsTON balances may be inaccurate.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/341536dc9acdab48bd0859a38623370cabdd727d-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-20T00:42:43.000Z",
+    "collectedAt": "2026-12-20T05:52:45.857Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f34ac8f0dae4fa199e851b30",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-20T05:52:52.559Z",
+    "outcome": {
+      "event": {
+        "title": "EVAA Freezes All Lending Pools After Roughly $1.21 Million Exploit",
+        "fingerprint": "f34ac8f0dae4fa199e851b30"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2143,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Raiffeisen Tests USDC for Corporate Cross-Border Payments",
+    "link": "https://thedefiant.io/converge/tradfi-and-fintech/raiffeisen-tests-usdc-for-corporate-cross-border-payments",
+    "summary": "In a live pilot with Infobip, the bank sent US dollar-denominated payments from Austria to Canada and Poland, where recipients were paid in local currency.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/d1a3f519ceacf3710d48c4ab2d5a18b016542544-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-20T00:32:10.000Z",
+    "collectedAt": "2026-12-20T05:52:45.857Z",
+    "corroboratingSources": 1,
+    "fingerprint": "e5ab47de9ced4cda6e30f282",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-20T05:52:53.840Z",
+    "outcome": {
+      "event": {
+        "title": "Raiffeisen Tests USDC for Corporate Cross-Border Payments",
+        "fingerprint": "e5ab47de9ced4cda6e30f282"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2144,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Panoptic Halts V2 Options Markets After Funds Drained",
+    "link": "https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained",
+    "summary": "Security firm SlowMist estimated losses at about $404,500. Ethereum records show a wallet linked to the incident deposited 231.1 ETH into Tornado Cash.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/cdc4dce474e31ade6c637ea131bbf2f95b2cad0a-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-19T08:55:43.000Z",
+    "collectedAt": "2026-12-20T05:52:45.857Z",
+    "corroboratingSources": 1,
+    "fingerprint": "882c7b4016e2764f5fa3558d",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-20T05:52:54.791Z",
+    "outcome": {
+      "event": {
+        "title": "Panoptic Halts V2 Options Markets After Funds Drained",
+        "fingerprint": "882c7b4016e2764f5fa3558d"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2145,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
