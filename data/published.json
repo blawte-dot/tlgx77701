@@ -16163,5 +16163,45 @@
     "hasImage": true,
     "eventFingerprint": "3f3ff38f162d176e894daec3",
     "timestamp": "2026-12-19T21:52:03.850Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2136,
+    "text": "Ledger is once again confirming that your private data is about as secure as a screen door in a hurricane.\n\nJust seven days after their last warning, the hardware wallet provider is back with another notification: customer names, emails, and order details have been compromised. \n\nFor a company built on the premise of being the industry’s vault, the recurring cycle of data leaks is becoming their most consistent feature. If you have ordered hardware from them in the past, expect your inbox to become a target-rich environment for sophisticated phishing campaigns. \n\nVerify every email and ignore any link claiming to be an urgent security update.",
+    "hasImage": true,
+    "eventFingerprint": "b0bd754a1e564e858e64452d",
+    "timestamp": "2026-12-20T00:26:02.306Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2137,
+    "text": "A critical security vulnerability sat in plain sight for months before being exploited.\n\nHylo depositors lost $9.9 million after an attacker manipulated the hyloSOL token backing. The exploit utilized a known pricing flaw that had been downgraded by auditors five months prior to the incident.\n\nThe attacker triggered the loss by leveraging direct transfers to skew stored price data, subsequently using flash loans to drain the protocol. This underscores the persistent risk of relying on internal price feeds that deviate from broader market liquidity. ⚠️",
+    "hasImage": true,
+    "eventFingerprint": "f15fb033cc19d72fe48a493d",
+    "timestamp": "2026-12-20T00:26:03.505Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2138,
+    "text": "Yield is only as decentralized as the person holding the admin key.\n\nThe SEC is finally taking a hard look at crypto lending, and the timing couldn't be worse for the \"set it and forget it\" crowd. Aave’s rate adjustments and Morpho’s fee-switch mechanics are highlighting a quiet reality: your passive income is often subject to the whims of a handful of protocol administrators.\n\nThe code might be immutable, but the parameters governing your returns are very much up for negotiation. If you’re chasing yield, it pays to know who actually owns the steering wheel.",
+    "hasImage": true,
+    "eventFingerprint": "34e1093c4828426603445354",
+    "timestamp": "2026-12-20T00:26:04.703Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2139,
+    "text": "Tether’s latest asset burn highlights the growing intersection between stablecoin issuers and federal enforcement.\n\nThe company has destroyed $474 million in USDT linked to Iranian entities, following a recent U.S. court authorization for liquidation. \n\nWhile the burn is confirmed, the destination of the underlying value remains a point of speculation. On-chain data shows a nearly identical amount of funds moving to a wallet tagged as Bitfinex shortly after the burn. \n\nWhether these funds are currently being distributed to judgment creditors remains an unconfirmed report at this time. We are monitoring for further on-chain movement or statements from the involved parties.",
+    "hasImage": true,
+    "eventFingerprint": "f6914ecf69d36f8bc52494e3",
+    "timestamp": "2026-12-20T00:26:05.885Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2140,
+    "text": "$20,000 vanished in a flash, and suddenly the \"digital gold\" crowd is looking at the antique stuff again.\n\nBitcoin’s recent retreat—fueled by jitters over quantum security—has sent investors running back to the original safe haven. Chinese demand for physical gold is hitting multi-year highs as the volatility trade loses its luster.\n\nCiti, however, isn't convinced gold is the ultimate escape hatch, casting doubt on the metal's actual utility in a structural crisis. \n\nIt turns out the market is just choosing between two different flavors of uncertainty. ⚖️",
+    "hasImage": true,
+    "eventFingerprint": "13b09ad1db7d27ce53615fde",
+    "timestamp": "2026-12-20T00:26:07.082Z"
   }
 ]

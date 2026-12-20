@@ -86068,5 +86068,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Names, Emails, and Order Details: Ledger Warns Customers of Another Security Incident",
+    "link": "https://cryptopotato.com/names-emails-and-order-details-ledger-warns-customers-of-another-security-incident/",
+    "summary": "This company statement came just after another warning from a week ago.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2023/06/ledger_cover.jpg",
+    "publishedAt": "2026-12-19T22:48:12.000Z",
+    "collectedAt": "2026-12-20T00:25:59.865Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b0bd754a1e564e858e64452d",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-20T00:26:02.324Z",
+    "outcome": {
+      "event": {
+        "title": "Names, Emails, and Order Details: Ledger Warns Customers of Another Security Incident",
+        "fingerprint": "b0bd754a1e564e858e64452d"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2136,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+    "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+    "summary": "An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/44dbd9510a85f86b1a9b5b4125fa629384ef4076-1920x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-19T15:00:00.000Z",
+    "collectedAt": "2026-12-20T00:25:59.865Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f15fb033cc19d72fe48a493d",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-20T00:26:03.521Z",
+    "outcome": {
+      "event": {
+        "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+        "fingerprint": "f15fb033cc19d72fe48a493d"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2137,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "SEC staff’s new crypto lending position puts Aave and Morpho’s control over yields in focus",
+    "link": "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/",
+    "summary": "Aave’s proposed rate changes and Morpho Blue’s fee switch show how pool administrators can reshape returns after users deposit.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/morpho-yield-diverter.webp",
+    "publishedAt": "2026-12-19T03:30:01.000Z",
+    "collectedAt": "2026-12-20T00:25:59.865Z",
+    "corroboratingSources": 1,
+    "fingerprint": "34e1093c4828426603445354",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-20T00:26:04.719Z",
+    "outcome": {
+      "event": {
+        "title": "SEC staff’s new crypto lending position puts Aave and Morpho’s control over yields in focus",
+        "fingerprint": "34e1093c4828426603445354"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2138,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation",
+    "link": "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/",
+    "summary": "A nearly matching amount reached a wallet tagged Bitfinex minutes later, and payment to judgment creditors remains unconfirmed.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/tether-emptied-evidence-tray.webp",
+    "publishedAt": "2026-12-19T02:10:16.000Z",
+    "collectedAt": "2026-12-20T00:25:59.865Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f6914ecf69d36f8bc52494e3",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": true
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-20T00:26:05.902Z",
+    "outcome": {
+      "event": {
+        "title": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation",
+        "fingerprint": "f6914ecf69d36f8bc52494e3"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2139,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Bitcoin Loses Ground to Gold as Chinese Demand Hits a Multi-Year High",
+    "link": "https://cryptopotato.com/bitcoin-loses-ground-to-gold-as-chinese-demand-hits-a-multi-year-high/",
+    "summary": "BTC tanked by $20,000 in days amid quantum security concerns, while gold posted some gains. However, Citi questioned the precious metal's capabilities.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2020/11/BitcoinGold-min-1.jpg",
+    "publishedAt": "2026-12-19T15:06:49.000Z",
+    "collectedAt": "2026-12-20T00:25:59.865Z",
+    "corroboratingSources": 1,
+    "fingerprint": "13b09ad1db7d27ce53615fde",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-20T00:26:07.099Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin Loses Ground to Gold as Chinese Demand Hits a Multi-Year High",
+        "fingerprint": "13b09ad1db7d27ce53615fde"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2140,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
