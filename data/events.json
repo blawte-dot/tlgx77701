@@ -86478,5 +86478,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "BlackRock’s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows",
+    "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
+    "summary": "The group recorded a $12.6 million net inflow Friday, with BlackRock leading the four funds that posted net inflows.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-etf-drained-reservoir.webp",
+    "publishedAt": "2026-12-20T11:12:09.000Z",
+    "collectedAt": "2026-12-20T11:36:25.931Z",
+    "corroboratingSources": 1,
+    "fingerprint": "1da933cd20b53659265ddcf5",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 5,
+    "processedAt": "2026-12-20T11:36:28.088Z",
+    "outcome": {
+      "event": {
+        "title": "BlackRock’s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows",
+        "fingerprint": "1da933cd20b53659265ddcf5"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2146,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "GALA Exploit Alert: Uniswap, Aave and Curve Tokens Reportedly Stolen",
+    "link": "https://u.today/gala-exploit-alert-uniswap-aave-and-curve-tokens-reportedly-stolen",
+    "summary": "Gala Games has been hit by a suspected $5.4 million bridge exploit involving the minting of 3.5 billion GALA tokens and the withdrawal of 20 other cryptocurrencies, including UNI, AAVE and CRV.",
+    "image": null,
+    "publishedAt": "2026-12-18T21:34:01.000Z",
+    "collectedAt": "2026-12-20T11:36:25.931Z",
+    "corroboratingSources": 1,
+    "fingerprint": "08acd1bec211e61e7d25b40b",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": true
+    },
+    "verified": true,
+    "importance": 5,
+    "processedAt": "2026-12-20T11:36:30.912Z",
+    "outcome": {
+      "event": {
+        "title": "GALA Exploit Alert: Uniswap, Aave and Curve Tokens Reportedly Stolen",
+        "fingerprint": "08acd1bec211e61e7d25b40b"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2147,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Bitcoin Price Slips After Fresh AI Security Scare as Altcoins Struggle: Weekend Watch",
+    "link": "https://cryptopotato.com/bitcoin-price-slips-after-fresh-ai-security-scare-as-altcoins-struggle-weekend-watch/",
+    "summary": "BTC's price dipped again but there's no immediate danger.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2025/09/Bitcoin_mw.jpg",
+    "publishedAt": "2026-12-20T09:44:09.000Z",
+    "collectedAt": "2026-12-20T11:36:25.931Z",
+    "corroboratingSources": 1,
+    "fingerprint": "93d919be3bdfb51365f71692",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-20T11:36:32.030Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin Price Slips After Fresh AI Security Scare as Altcoins Struggle: Weekend Watch",
+        "fingerprint": "93d919be3bdfb51365f71692"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2148,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Shiba Inu (SHIB) About to Reach 85 Trillion Milestone",
+    "link": "https://u.today/shiba-inu-shib-about-to-reach-85-trillion-milestone",
+    "summary": "Shiba Inu's exchange reserves are approaching the 85 trillion SHIB threshold again, as positive netflows and persistent selling pressure continue to weigh on the token's recovery attempts.",
+    "image": null,
+    "publishedAt": "2026-12-20T10:35:00.000Z",
+    "collectedAt": "2026-12-20T11:36:25.931Z",
+    "corroboratingSources": 1,
+    "fingerprint": "cad5f9f3a3dd169624700611",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-20T11:36:34.744Z",
+    "outcome": {
+      "event": {
+        "title": "Shiba Inu (SHIB) About to Reach 85 Trillion Milestone",
+        "fingerprint": "cad5f9f3a3dd169624700611"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2149,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Bitcoin (BTC) Eyes Quantum Security Upgrade With Hashstone Proposal",
+    "link": "https://u.today/bitcoin-btc-eyes-quantum-security-upgrade-with-hashstone-proposal",
+    "summary": "Bitcoin developers are exploring Hashstone, a proposal that could help protect the network against future quantum threats while preserving its existing cryptographic system.",
+    "image": null,
+    "publishedAt": "2026-12-20T09:30:00.000Z",
+    "collectedAt": "2026-12-20T11:36:25.931Z",
+    "corroboratingSources": 1,
+    "fingerprint": "134f8dcee8bad9ac47da295a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-20T11:36:36.528Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin (BTC) Eyes Quantum Security Upgrade With Hashstone Proposal",
+        "fingerprint": "134f8dcee8bad9ac47da295a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2150,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

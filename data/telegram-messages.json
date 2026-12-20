@@ -14212,5 +14212,40 @@
     "hasImage": true,
     "eventFingerprint": "882c7b4016e2764f5fa3558d",
     "timestamp": "2026-12-20T05:52:54.772Z"
+  },
+  {
+    "messageId": 2146,
+    "text": "Wall Street is basically just Larry Fink playing a game of catch with himself.\n\nBlackRock’s IBIT pulled in $19 million on Friday, effectively acting as the only thing keeping the ledger in the green. Meanwhile, the other 11 spot Bitcoin ETFs bled $6 million in combined net outflows.\n\nThe broader market net flow finished at a modest $12.6 million. It seems the institutional appetite for Bitcoin is currently a one-man show.\n\n#Bitcoin",
+    "hasImage": true,
+    "eventFingerprint": "1da933cd20b53659265ddcf5",
+    "timestamp": "2026-12-20T11:36:28.055Z"
+  },
+  {
+    "messageId": 2147,
+    "text": "Gala Games just experienced a very expensive lesson in \"minting your own liquidity.\"\n\nUnconfirmed reports indicate an exploit involving the unauthorized creation of 3.5 billion GALA tokens, alongside the alleged siphoning of roughly $5.4 million in assets including UNI, AAVE, and CRV. \n\nIf the on-chain data holds up, this wasn’t just a hack; it was an open-bar event for the attacker. The project is currently scrambling to assess the damage, but for token holders, the damage to the price action is already being felt. \n\nAnother day, another bridge that proved to be more of a toll booth for bad actors. ⚠️",
+    "hasImage": true,
+    "eventFingerprint": "08acd1bec211e61e7d25b40b",
+    "timestamp": "2026-12-20T11:36:30.884Z"
+  },
+  {
+    "messageId": 2148,
+    "text": "Security fears are rattling the weekend markets.\n\nBitcoin has slipped following reports of a fresh AI-related security vulnerability, dragging the broader altcoin market down with it. While the price action remains within a established range, selling pressure is beginning to mount.\n\nIs this AI-linked news a genuine catalyst for a deeper correction, or is it merely noise being used to justify a standard weekend liquidity dip?",
+    "hasImage": true,
+    "eventFingerprint": "93d919be3bdfb51365f71692",
+    "timestamp": "2026-12-20T11:36:31.998Z"
+  },
+  {
+    "messageId": 2149,
+    "text": "Shiba Inu’s supply dynamics are shifting back toward exchange dominance.\n\nExchange reserves for SHIB are creeping toward the 85 trillion token threshold once again. This uptick in netflows indicates that holders are increasingly moving assets to trading platforms, a trend typically associated with heightened selling pressure.\n\nThe token’s recent attempts at a sustained recovery are currently being challenged by this persistent liquid supply. Monitoring these exchange inflows remains critical for gauging near-term price sensitivity.",
+    "hasImage": true,
+    "eventFingerprint": "cad5f9f3a3dd169624700611",
+    "timestamp": "2026-12-20T11:36:34.715Z"
+  },
+  {
+    "messageId": 2150,
+    "text": "Bitcoin developers are initiating the first formal steps toward quantum-resistant security.\n\nThe newly introduced Hashstone proposal aims to fortify the network against future quantum computing threats. Unlike more radical overhauls, the design is intended to layer security over the existing cryptographic framework without compromising the core integrity of the chain.\n\nWhile still in the exploration phase, the move marks a proactive shift in long-term protocol development as industry analysts continue to monitor the advancement of quantum hardware.",
+    "hasImage": true,
+    "eventFingerprint": "134f8dcee8bad9ac47da295a",
+    "timestamp": "2026-12-20T11:36:36.495Z"
   }
 ]
