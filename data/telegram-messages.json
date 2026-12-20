@@ -14282,5 +14282,40 @@
     "hasImage": true,
     "eventFingerprint": "8a2debc7ec5291bd4159fdd3",
     "timestamp": "2026-12-20T16:47:30.272Z"
+  },
+  {
+    "messageId": 2156,
+    "text": "A cross-chain bridge exploit has unleashed one septillion fake DOGE tokens into the ecosystem.\n\nThe hacker behind the breach successfully minted the staggering supply, causing immediate concern for market liquidity. While the vast majority of the tokens remain unbacked, the perpetrator has already managed to extract approximately $2.08 million by offloading a small fraction of the stash.\n\nSource: U.Today.",
+    "hasImage": true,
+    "eventFingerprint": "5f92466382ae132cc84e7d77",
+    "timestamp": "2026-12-20T20:26:09.711Z"
+  },
+  {
+    "messageId": 2157,
+    "text": "Swissquote is already preparing for the day your current encryption becomes a legacy relic.\n\nThe bank just processed Arc Mainnet transactions using a NIST-approved post-quantum algorithm. While they’re playing it safe by keeping keys in traditional Thales hardware modules—citing that MPC versions of SLH-DSA are still experimental—the pivot toward quantum resistance has officially started in TradFi.\n\nMost are worried about today's price action; Swissquote is worried about the computer that hasn't been built yet. 🛡️\n\n#Crypto",
+    "hasImage": true,
+    "eventFingerprint": "67f3329a32a6306ecf7e6f95",
+    "timestamp": "2026-12-20T20:26:10.911Z"
+  },
+  {
+    "messageId": 2158,
+    "text": "Cryptography is undergoing a silent, preemptive upgrade.\n\nHyperliquid has begun testing post-quantum signatures within its HyperCore framework. The update allows users to associate a second, quantum-resistant key with an existing address.\n\nUnder this configuration, both keys are required to authorize orders and transfers. Crucially, mainnet signing mechanisms remain unchanged for the time being.\n\nThis implementation marks an early industry move toward securing decentralized infrastructure against future advancements in quantum computing. 🛡️",
+    "hasImage": true,
+    "eventFingerprint": "5fa54293e90107e3b2f421fe",
+    "timestamp": "2026-12-20T20:26:12.492Z"
+  },
+  {
+    "messageId": 2159,
+    "text": "Can a centralized exchange truly guarantee user assets after a breach?\n\nBinance has confirmed that it utilized company funds to cover user balances following the October 29 security incident. The firm stated that internal capital was deployed to offset losses caused by the exploit.\n\nWithdrawal services were not restored immediately. Binance reopened them in phases, with the final freeze lifted 14 days after the initial breach.\n\nThe timeline raises questions regarding the liquidity logistics required to restore user confidence and full platform functionality during a crisis. While the platform claims all affected users have been made whole, the two-week delay highlights the operational hurdles exchanges face when moving from emergency containment to full recovery.",
+    "hasImage": true,
+    "eventFingerprint": "8964520cb25d28e8bbed9465",
+    "timestamp": "2026-12-20T20:26:13.900Z"
+  },
+  {
+    "messageId": 2160,
+    "text": "Tax season just got a lot more complicated for US-based crypto traders.\n\nStarting January 1, 2027, new federal regulations will require brokers like Coinbase to withhold 24% of proceeds on certain asset sales. This rule applies even if the trade is executed at a loss, potentially locking up capital until tax filings are processed.\n\nThe intent is to ensure tax compliance, but the operational burden—and the potential for restricted account access—could shift how Americans manage their portfolios on centralized platforms.\n\nIf this policy forces you to choose between higher administrative friction on CEXs or the self-custody route, does the convenience of a broker like Coinbase still outweigh the cost of these new federal mandates?",
+    "hasImage": true,
+    "eventFingerprint": "d7eda608aee34ca4238a7aa5",
+    "timestamp": "2026-12-20T20:26:15.065Z"
   }
 ]

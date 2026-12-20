@@ -86888,5 +86888,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Fake DOGE Floods Market",
+    "link": "https://u.today/fake-doge-floods-market",
+    "summary": "A hacker has minted a staggering one septillion unbacked DOGE tokens in a cross-chain bridge exploit, pocketing $2.08 million by selling just a tiny fraction of them.",
+    "image": null,
+    "publishedAt": "2026-12-20T19:23:12.000Z",
+    "collectedAt": "2026-12-20T20:26:06.384Z",
+    "corroboratingSources": 1,
+    "fingerprint": "5f92466382ae132cc84e7d77",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-20T20:26:09.745Z",
+    "outcome": {
+      "event": {
+        "title": "Fake DOGE Floods Market",
+        "fingerprint": "5f92466382ae132cc84e7d77"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2156,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Swiss Bank Swissquote Signs Arc Mainnet Transactions With NIST Post-Quantum Algorithm",
+    "link": "https://cryptopotato.com/swiss-bank-swissquote-signs-arc-mainnet-transactions-with-nist-post-quantum-algorithm/",
+    "summary": "Taurus kept the keys in Thales hardware modules, saying MPC versions of SLH-DSA are still at an early research stage.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2026/11/quantum_cover.jpg",
+    "publishedAt": "2026-12-20T19:26:45.000Z",
+    "collectedAt": "2026-12-20T20:26:06.384Z",
+    "corroboratingSources": 1,
+    "fingerprint": "67f3329a32a6306ecf7e6f95",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-20T20:26:10.942Z",
+    "outcome": {
+      "event": {
+        "title": "Swiss Bank Swissquote Signs Arc Mainnet Transactions With NIST Post-Quantum Algorithm",
+        "fingerprint": "67f3329a32a6306ecf7e6f95"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2157,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Hyperliquid Tests Post-Quantum Signatures on HyperCore",
+    "link": "https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore",
+    "summary": "Testers can add a second key to an existing address and use both keys to sign orders and transfers. Mainnet signing stays unchanged.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/a8b66c87cc32827eb5584ecd39558d207fb581a3-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-20T16:58:36.000Z",
+    "collectedAt": "2026-12-20T20:26:06.384Z",
+    "corroboratingSources": 1,
+    "fingerprint": "5fa54293e90107e3b2f421fe",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-20T20:26:12.527Z",
+    "outcome": {
+      "event": {
+        "title": "Hyperliquid Tests Post-Quantum Signatures on HyperCore",
+        "fingerprint": "5fa54293e90107e3b2f421fe"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2158,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Binance said it covered balances after the hack. Its last withdrawal freeze ended 14 days later",
+    "link": "https://cryptoslate.com/binance-said-it-covered-balances-after-the-hack-its-last-withdrawal-freeze-ended-14-days-later/",
+    "summary": "Binance says it committed company funds to back affected balances after the Oct. 29 breach, and it reopened withdrawals in phases.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/binance-withdrawal-access.webp",
+    "publishedAt": "2026-12-20T12:12:31.000Z",
+    "collectedAt": "2026-12-20T20:26:06.384Z",
+    "corroboratingSources": 1,
+    "fingerprint": "8964520cb25d28e8bbed9465",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-20T20:26:13.932Z",
+    "outcome": {
+      "event": {
+        "title": "Binance said it covered balances after the hack. Its last withdrawal freeze ended 14 days later",
+        "fingerprint": "8964520cb25d28e8bbed9465"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2159,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Coinbase could withhold 24% of your Bitcoin sale even if you sell at a loss",
+    "link": "https://cryptoslate.com/coinbase-could-block-your-first-bitcoin-sale-of-2027/",
+    "summary": "Selling Bitcoin on Coinbase could become much more complicated for some Americans next year, even those who&#039;ve used the exchange for years. Starting Jan. 1, 2027, new federal tax rules will require crypto brokers to collect money from certain customers when they sell their digital assets, giving exchanges a reason to restrict trading on accounts…\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-bitcoin-sale-turnstile.webp",
+    "publishedAt": "2026-12-20T08:30:31.000Z",
+    "collectedAt": "2026-12-20T20:26:06.384Z",
+    "corroboratingSources": 1,
+    "fingerprint": "d7eda608aee34ca4238a7aa5",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-20T20:26:15.106Z",
+    "outcome": {
+      "event": {
+        "title": "Coinbase could withhold 24% of your Bitcoin sale even if you sell at a loss",
+        "fingerprint": "d7eda608aee34ca4238a7aa5"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2160,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
