@@ -14387,5 +14387,33 @@
     "hasImage": true,
     "eventFingerprint": "f2dae22549327a644b8d486a",
     "timestamp": "2026-12-21T06:52:30.692Z"
+  },
+  {
+    "messageId": 2171,
+    "text": "Zero tolerance for weak infrastructure. \n\nHong Kong regulators are putting local crypto brokers on notice after a wave of targeted cyberattacks drained user funds. \n\nFirms that fail to implement robust withdrawal safeguards and multi-layered verification protocols face immediate suspensions. \n\nCompliance costs are rising fast across Asia's key digital asset hubs. \n\n#HongKong",
+    "hasImage": true,
+    "eventFingerprint": "a687ef03df8ac8f378303613",
+    "timestamp": "2026-12-21T16:35:51.137Z"
+  },
+  {
+    "messageId": 2172,
+    "text": "Traditional banking infrastructure is entering a period of unprecedented vulnerability.\n\nAriel Deschapell, CEO of Hydra Host, warns that the rise of AI-driven cyber warfare will inevitably breach the perimeter of every major financial institution. As automated tools grow more sophisticated, existing security layers are becoming porous.\n\nThe core of the issue lies in the centralization of trust. Banks act as single points of failure; once a system is compromised by an AI-powered exploit, the assets within are at high risk of rapid, irreversible theft.\n\nIn contrast, Bitcoin’s architecture remains distinct. By removing the need for intermediary trust and relying on decentralized, immutable proof-of-work, the network is designed to withstand adversarial conditions that target centralized databases.\n\nWhile banks race to patch vulnerabilities that AI is already outpacing, the Bitcoin network continues to operate on a protocol level that is indifferent to the identity or intent of the attacker. Security here isn't a perimeter to be breached, but a mathematical certainty.",
+    "hasImage": true,
+    "eventFingerprint": "517de5d141f029999ed2bdfc",
+    "timestamp": "2026-12-21T16:36:00.368Z"
+  },
+  {
+    "messageId": 2173,
+    "text": "Federal litigation surrounding World Liberty Financial just hit a procedural crossroads. \n\nJustin Sun and WLFI project leads have filed a joint motion asking a federal judge to dismiss the ongoing lawsuit. \n\nWhile the request seeks an end to the current court battle, the filing notably leaves unresolved questions regarding how governance voting rights will be restored and who holds the authority to lift active transfer restrictions on the token. \n\nCourt filings show the legal teams are looking to close this chapter, but the underlying mechanisms for token holders remain ambiguous. \n\nWe are tracking developments as the judge reviews the dismissal request.",
+    "hasImage": true,
+    "eventFingerprint": "ff94089972fa3c728abf5db7",
+    "timestamp": "2026-12-21T16:36:03.122Z"
+  },
+  {
+    "messageId": 2174,
+    "text": "Why did Washington just rush through four key financial regulator appointments at once?\n\nThe US Senate has confirmed a slate of new commissioners for both the SEC and the CFTC. \n\nFor the CFTC, the move breaks a prolonged deadlock where Chairman Michael Selig had been operating as the agency's sole sitting commissioner. \n\nRegulatory bottlenecks at both agencies are about to clear. Expect a shift in pace for pending crypto policy decisions, enforcement actions, and joint agency guidance as quorum returns.",
+    "hasImage": true,
+    "eventFingerprint": "fe3784be2083480e90c3b446",
+    "timestamp": "2026-12-21T16:36:11.555Z"
   }
 ]
