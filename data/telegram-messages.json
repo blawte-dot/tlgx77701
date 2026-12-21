@@ -14352,5 +14352,40 @@
     "hasImage": true,
     "eventFingerprint": "d4e26aa8512981b6380773c6",
     "timestamp": "2026-12-21T00:10:04.904Z"
+  },
+  {
+    "messageId": 2166,
+    "text": "Your iPhone is currently being targeted by exploits that extend far beyond the crypto space.\n\nSlowMist security chief 23pds has issued a warning regarding the broader deployment of two specific iOS vulnerabilities. While users often associate exploits with high-value wallet targets, the firm confirms these vulnerabilities are now actively appearing in banking portals and common food-delivery applications.\n\nThe nature of these exploits suggests a shift toward harvesting credentials and sensitive data from mainstream consumer apps.\n\nApple has already released security patches to address these flaws. If you have not updated your iOS recently, the window for exposure remains open. \n\nCheck your settings immediately to ensure you are running the latest version of iOS. Security is rarely a one-time setup; it is a recurring maintenance requirement.",
+    "hasImage": true,
+    "eventFingerprint": "8333fb8fb93f6544a2dacf8a",
+    "timestamp": "2026-12-21T06:51:18.885Z"
+  },
+  {
+    "messageId": 2167,
+    "text": "XRP ETFs are seeing their worst month on record while Solana products manage to hold marginal gains.\n\nThe divergence is stark. Investors appear to be rotating away from the XRP narrative despite ongoing legal clarity, while SOL remains the preferred bet for alternative layer-one exposure.\n\nIs this a temporary cooling period for Ripple, or does the data signal a fundamental shift in institutional appetite away from XRP and toward the Solana ecosystem?",
+    "hasImage": true,
+    "eventFingerprint": "238f33d71beb1f62a3b63da0",
+    "timestamp": "2026-12-21T06:51:19.843Z"
+  },
+  {
+    "messageId": 2168,
+    "text": "US regulatory leadership is set for a shakeup following Senate confirmation of four new commissioners.\n\nThe appointments will bring the SEC to a total of four seated members and the CFTC to three. Both agencies will retain vacancies, leaving the long-term balance of power at the regulators in flux as these new terms begin.",
+    "hasImage": true,
+    "eventFingerprint": "b04de166838661c432d459a7",
+    "timestamp": "2026-12-21T06:51:20.690Z"
+  },
+  {
+    "messageId": 2169,
+    "text": "AI scaling is becoming a recurring tax on corporate balance sheets.\n\nMicrosoft CEO Satya Nadella warned today that every leap in model power forces a corresponding spike in cybersecurity spending. As AI labs race to improve, the burden of defense grows increasingly expensive for firms trying to stay secure.\n\nIf the cost of protection scales linearly with the power of the models, do you believe widespread AI adoption will remain economically viable for mid-sized enterprises, or will this effectively gatekeep the technology for only the largest players?",
+    "hasImage": true,
+    "eventFingerprint": "e04e931d0a0c6f103e501816",
+    "timestamp": "2026-12-21T06:51:22.318Z"
+  },
+  {
+    "messageId": 2170,
+    "text": "Institutional adoption of stablecoins just hit a new technical milestone.\n\nA US bank has successfully converted USDC to USD to facilitate a live institutional fund subscription with Victory Park Capital. This is the first known instance of a regulated bank integrating USDC directly into a traditional fund purchasing pipeline.\n\nWhile the process remains manual and limited to a single investor, it signals a pivot toward using stablecoins as settlement rails for traditional financial products.\n\nThe shift removes the need for legacy wire delays, but introduces new counterparty and technical risks as bank-intermediated crypto rails begin to scale. We are watching for further regulatory clarity on how these hybrid settlement models will be audited.",
+    "hasImage": true,
+    "eventFingerprint": "f2dae22549327a644b8d486a",
+    "timestamp": "2026-12-21T06:52:30.692Z"
   }
 ]

@@ -87298,5 +87298,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "SlowMist Warns of Wider Use of Two iPhone Exploits",
+    "link": "https://thedefiant.io/news/security/slowmist-warns-of-wider-use-of-two-iphone-exploits",
+    "summary": "The firm’s security chief cited banking sites and food-delivery apps. Apple has issued fixes for the known exploits.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/a12b5ccca55a55a5409965e5d04ad11e9e0feb75-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-21T05:54:34.000Z",
+    "collectedAt": "2026-12-21T06:50:11.316Z",
+    "corroboratingSources": 1,
+    "fingerprint": "8333fb8fb93f6544a2dacf8a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-21T06:51:18.921Z",
+    "outcome": {
+      "event": {
+        "title": "SlowMist Warns of Wider Use of Two iPhone Exploits",
+        "fingerprint": "8333fb8fb93f6544a2dacf8a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2166,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Ripple (XRP) ETFs on Track for Worst Month Ever as Solana (SOL) Funds See Minor Gains",
+    "link": "https://cryptopotato.com/ripple-xrp-etfs-on-track-for-worst-month-ever-as-solana-sol-funds-see-minor-gains/",
+    "summary": "Demand for XRP ETFs continues to dwindle, but there's minor positivity for the SOL ETFs.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2026/01/Ripple_ETF.jpg",
+    "publishedAt": "2026-12-21T04:58:39.000Z",
+    "collectedAt": "2026-12-21T06:50:11.316Z",
+    "corroboratingSources": 1,
+    "fingerprint": "238f33d71beb1f62a3b63da0",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-21T06:51:19.871Z",
+    "outcome": {
+      "event": {
+        "title": "Ripple (XRP) ETFs on Track for Worst Month Ever as Solana (SOL) Funds See Minor Gains",
+        "fingerprint": "238f33d71beb1f62a3b63da0"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2167,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Senate Confirms Four Commissioners for SEC and CFTC",
+    "link": "https://thedefiant.io/news/regulation/senate-confirms-four-commissioners-for-sec-and-cftc",
+    "summary": "Once the new commissioners take office, the SEC will have four members and the CFTC three, leaving vacancies at both agencies.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/627a477ffff7d580cd26495508992805b3c86f80-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-21T04:51:12.000Z",
+    "collectedAt": "2026-12-21T06:50:11.316Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b04de166838661c432d459a7",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-21T06:51:20.717Z",
+    "outcome": {
+      "event": {
+        "title": "Senate Confirms Four Commissioners for SEC and CFTC",
+        "fingerprint": "b04de166838661c432d459a7"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2168,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+    "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAB3JJCYZ9A2VKXVJCJEGCNQ/hi-what-is-ai-governance-microsoft.jpg",
+    "publishedAt": "2026-12-21T01:32:03.000Z",
+    "collectedAt": "2026-12-21T06:50:11.316Z",
+    "corroboratingSources": 1,
+    "fingerprint": "e04e931d0a0c6f103e501816",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-21T06:51:22.342Z",
+    "outcome": {
+      "event": {
+        "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+        "fingerprint": "e04e931d0a0c6f103e501816"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2169,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "US Bank Converts USDC to Dollars in Its First Live Stablecoin Fund Subscription",
+    "link": "https://thedefiant.io/converge/tradfi-and-fintech/us-bank-converts-usdc-to-dollars-in-its-first-live-stablecoin-fund-subscription",
+    "summary": "The bank converted one institutional investor’s USDC into dollars and processed the purchase through Victory Park Capital’s existing fund subscription process.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/c91b797d442cf141db42fa93114202164c574959-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-21T03:37:50.000Z",
+    "collectedAt": "2026-12-21T06:50:11.316Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f2dae22549327a644b8d486a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-21T06:52:30.729Z",
+    "outcome": {
+      "event": {
+        "title": "US Bank Converts USDC to Dollars in Its First Live Stablecoin Fund Subscription",
+        "fingerprint": "f2dae22549327a644b8d486a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2170,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
