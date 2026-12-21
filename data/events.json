@@ -87093,5 +87093,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+    "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+    "summary": "The two new commissioners for each agency — including one Democrat each — will soon be weighing in on policies for crypto, prediction markets and other sectors.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/39aef47b93f60ebf7e668e371d51320693bb79e3-3364x1894.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-20T22:21:27.000Z",
+    "collectedAt": "2026-12-21T00:09:57.525Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a1603e6fed6be8b39a6c7ccd",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-21T00:09:59.321Z",
+    "outcome": {
+      "event": {
+        "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+        "fingerprint": "a1603e6fed6be8b39a6c7ccd"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2161,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "AMBCrypto",
+    "title": "USDT&#8217;s (brief) flip of Ethereum in the rankings — A sign of dollar strength or crypto weakness?",
+    "link": "https://ambcrypto.com/usdts-brief-flip-of-ethereum-in-the-rankings-a-sign-of-dollar-strength-or-crypto-weakness/",
+    "summary": "From Fed policy to dollar debasement - Here are rhe macro forces behind USDT’s rise!",
+    "image": null,
+    "publishedAt": "2026-12-20T23:00:45.000Z",
+    "collectedAt": "2026-12-21T00:09:57.526Z",
+    "corroboratingSources": 1,
+    "fingerprint": "289220fd43ee534c9cc4d94a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-21T00:10:01.455Z",
+    "outcome": {
+      "event": {
+        "title": "USDT&#8217;s (brief) flip of Ethereum in the rankings — A sign of dollar strength or crypto weakness?",
+        "fingerprint": "289220fd43ee534c9cc4d94a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2162,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+    "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+    "summary": "The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real crypto.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kanchanara-rfUl0Lfyays-unsplash-scaled.jpg",
+    "publishedAt": "2026-12-20T21:13:10.000Z",
+    "collectedAt": "2026-12-21T00:09:57.525Z",
+    "corroboratingSources": 1,
+    "fingerprint": "9c0d19e6d823a86000e2807e",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-21T00:10:02.586Z",
+    "outcome": {
+      "event": {
+        "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+        "fingerprint": "9c0d19e6d823a86000e2807e"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2163,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Tyler Winklevoss Celebrates Major Zcash Milestone Amid Bitcoin Quantum Fears",
+    "link": "https://u.today/tyler-winklevoss-celebrates-major-zcash-milestone-amid-bitcoin-quantum-fears",
+    "summary": "Gemini co-founder Tyler Winklevoss has celebrated a major post-quantum milestone for Zcash as concerns over Bitcoin's long-term security continue to mount.",
+    "image": null,
+    "publishedAt": "2026-12-20T09:11:10.000Z",
+    "collectedAt": "2026-12-21T00:09:57.525Z",
+    "corroboratingSources": 1,
+    "fingerprint": "74b31e1bad0cf72e6896ab95",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-21T00:10:03.839Z",
+    "outcome": {
+      "event": {
+        "title": "Tyler Winklevoss Celebrates Major Zcash Milestone Amid Bitcoin Quantum Fears",
+        "fingerprint": "74b31e1bad0cf72e6896ab95"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2164,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "138 Billion SHIB in 24 Hours: Shiba Inu Netflow Diverts From Market Trend",
+    "link": "https://u.today/138-billion-shib-in-24-hours-shiba-inu-netflow-diverts-from-market-trend",
+    "summary": "Shiba Inu exchange activity shows major divergence from its price action as over 138 billion SHIB flows into exchanges over the last day.",
+    "image": null,
+    "publishedAt": "2026-12-20T05:37:00.000Z",
+    "collectedAt": "2026-12-21T00:09:57.525Z",
+    "corroboratingSources": 1,
+    "fingerprint": "d4e26aa8512981b6380773c6",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-21T00:10:04.928Z",
+    "outcome": {
+      "event": {
+        "title": "138 Billion SHIB in 24 Hours: Shiba Inu Netflow Diverts From Market Trend",
+        "fingerprint": "d4e26aa8512981b6380773c6"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2165,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
