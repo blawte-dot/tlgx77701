@@ -87698,5 +87698,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Stripe’s Bridge Wins Final OCC Approval for Trust Bank",
+    "link": "https://thedefiant.io/converge/regulation/stripe-s-bridge-wins-final-occ-approval-for-trust-bank",
+    "summary": "The federal charter covers stablecoin custody and currency conversions, but the bank needs separate approval to issue payment stablecoins under the GENIUS Act.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/8855663a0a46079ed9832c7bdfc69e35401499cc-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-21T17:52:38.000Z",
+    "collectedAt": "2026-12-21T23:26:03.004Z",
+    "corroboratingSources": 1,
+    "fingerprint": "7149e417446e74607709a58d",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-21T23:26:05.916Z",
+    "outcome": {
+      "event": {
+        "title": "Stripe’s Bridge Wins Final OCC Approval for Trust Bank",
+        "fingerprint": "7149e417446e74607709a58d"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2175,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+    "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png",
+    "publishedAt": "2026-12-21T23:08:15.000Z",
+    "collectedAt": "2026-12-21T23:26:03.003Z",
+    "corroboratingSources": 1,
+    "fingerprint": "01bdbaac8c4fbac6b9bfb7d5",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-21T23:26:08.116Z",
+    "outcome": {
+      "event": {
+        "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+        "fingerprint": "01bdbaac8c4fbac6b9bfb7d5"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2176,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "BitMine has $9.3 billion in Ethereum but just $211 million in cash and marketable securities",
+    "link": "https://cryptoslate.com/bitmine-has-9-3-billion-in-ethereum-but-just-211-million-in-cash-and-marketable-securities/",
+    "summary": "BitMine Immersion Technologies has achieved its goal of owning 5% of Ethereum&#039;s supply while disclosing its first preferred stock repurchase. In a Dec. 21 statement, the company said it acquired 6,548 ETH last week, bringing its holdings to 6,115,953 tokens, worth approximately $9.3 billion. Its combined cryptocurrency holdings, cash, marketable securities and other investments totaled…\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get T",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitmine-ethereum-buyback-casting.webp",
+    "publishedAt": "2026-12-21T21:30:18.000Z",
+    "collectedAt": "2026-12-21T23:26:03.004Z",
+    "corroboratingSources": 1,
+    "fingerprint": "04689a4ec62c3ba19406952c",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-21T23:26:12.068Z",
+    "outcome": {
+      "event": {
+        "title": "BitMine has $9.3 billion in Ethereum but just $211 million in cash and marketable securities",
+        "fingerprint": "04689a4ec62c3ba19406952c"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2177,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "What&#8217;s Wrong With XRP? 9 Years of Progress, Key Partnerships, SEC Victory&#8230; and Zero Gains",
+    "link": "https://cryptopotato.com/whats-wrong-with-xrp-9-years-of-progress-key-partnerships-sec-victory-and-zero-gains/",
+    "summary": "If you had invested $1,000 in XRP nine years ago, you would have roughly the same amount today.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2026/12/XRP_CB-13.jpg",
+    "publishedAt": "2026-12-21T13:46:03.000Z",
+    "collectedAt": "2026-12-21T23:26:03.004Z",
+    "corroboratingSources": 1,
+    "fingerprint": "18c64a4f339ca272f61a8793",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-21T23:26:16.236Z",
+    "outcome": {
+      "event": {
+        "title": "What&#8217;s Wrong With XRP? 9 Years of Progress, Key Partnerships, SEC Victory&#8230; and Zero Gains",
+        "fingerprint": "18c64a4f339ca272f61a8793"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2178,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Bitcoin and XRP Longs Bleed as Hyperliquid Whales Hold $2.38 Billion Short: Morning Crypto Report",
+    "link": "https://u.today/bitcoin-and-xrp-longs-bleed-as-hyperliquid-whales-hold-238-billion-short-morning-crypto-report",
+    "summary": "Key crypto updates for December 21: Hyperliquid whales hold $2.38 billion in shorts as longs lose $251 million, and Satoshi's coins spark debate.",
+    "image": null,
+    "publishedAt": "2026-12-21T13:13:05.000Z",
+    "collectedAt": "2026-12-21T23:26:03.004Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b5a5aca5474c05d8f2b563a8",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-21T23:26:20.101Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin and XRP Longs Bleed as Hyperliquid Whales Hold $2.38 Billion Short: Morning Crypto Report",
+        "fingerprint": "b5a5aca5474c05d8f2b563a8"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2179,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
