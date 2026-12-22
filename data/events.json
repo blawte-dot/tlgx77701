@@ -88108,5 +88108,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "AMBCrypto",
+    "title": "BitMine secures 5% of ETH supply  &#8211; Why its Ethereum bet isn&#8217;t over",
+    "link": "https://ambcrypto.com/bitmine-secures-5-of-eth-supply-why-its-ethereum-bet-isnt-over/",
+    "summary": "ETH/BTC Strength Returns as ETF Inflows and Whale Rotation Support BitMine's Strategy",
+    "image": null,
+    "publishedAt": "2026-12-22T11:00:11.000Z",
+    "collectedAt": "2026-12-22T13:27:00.479Z",
+    "corroboratingSources": 1,
+    "fingerprint": "13ba94a9a770c8fee150fc2e",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-22T13:27:08.700Z",
+    "outcome": {
+      "event": {
+        "title": "BitMine secures 5% of ETH supply  &#8211; Why its Ethereum bet isn&#8217;t over",
+        "fingerprint": "13ba94a9a770c8fee150fc2e"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2185,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+    "link": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
+    "summary": "The payout follows Galaxy's decision to pull out of a $1.2 million acquisition in 2022 as crypto markets crumbled.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/05b546743c9c24f4091cece89ebaf7fad410651a-5616x3159.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-22T11:55:12.000Z",
+    "collectedAt": "2026-12-22T13:27:00.479Z",
+    "corroboratingSources": 1,
+    "fingerprint": "335fb7cc6affdf809e0f59d7",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-22T13:27:10.099Z",
+    "outcome": {
+      "event": {
+        "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+        "fingerprint": "335fb7cc6affdf809e0f59d7"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2186,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+    "link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4A5ARWYH7C24N91EZN6F03/hi-traditional-banks-are-headed-towards-failure.jpg",
+    "publishedAt": "2026-12-22T12:01:57.000Z",
+    "collectedAt": "2026-12-22T13:27:00.479Z",
+    "corroboratingSources": 1,
+    "fingerprint": "8a97e8cf86de8f86f9033049",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-22T13:27:11.268Z",
+    "outcome": {
+      "event": {
+        "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+        "fingerprint": "8a97e8cf86de8f86f9033049"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2187,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+    "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEE08YZZ56H31EAGKZC363B/eth-etf-waiting-21.jpg",
+    "publishedAt": "2026-12-22T09:27:56.000Z",
+    "collectedAt": "2026-12-22T13:27:00.479Z",
+    "corroboratingSources": 1,
+    "fingerprint": "1074f934efb6d43d6f794479",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-22T13:27:13.186Z",
+    "outcome": {
+      "event": {
+        "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+        "fingerprint": "1074f934efb6d43d6f794479"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2188,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce",
+    "link": "https://cryptoslate.com/bitcoin-etfs-are-losing-billions-in-a-reversal-even-the-dot-com-crash-failed-to-produce/",
+    "summary": "Bitcoin ETFs have given back 13% of their first two years’ inflows. Gold, silver and the Nasdaq-100 kept attracting money at the same stage, even through some extraordinary losses.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-etf-outflow-archive.webp",
+    "publishedAt": "2026-12-22T09:50:59.000Z",
+    "collectedAt": "2026-12-22T13:27:00.479Z",
+    "corroboratingSources": 1,
+    "fingerprint": "0b7f8565818df3a6221b9acd",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-22T13:27:14.399Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce",
+        "fingerprint": "0b7f8565818df3a6221b9acd"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2189,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
