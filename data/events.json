@@ -88313,5 +88313,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Schiff Urges Saylor to Admit Bitcoin Failure to Avoid Bankruptcy",
+    "link": "https://u.today/schiff-urges-saylor-to-admit-bitcoin-failure-to-avoid-bankruptcy",
+    "summary": "Peter Schiff believes Michael Saylor could still save Strategy from bankruptcy by admitting that its Bitcoin experiment has failed.",
+    "image": null,
+    "publishedAt": "2026-12-22T16:28:21.000Z",
+    "collectedAt": "2026-12-22T20:11:10.264Z",
+    "corroboratingSources": 1,
+    "fingerprint": "232d2826dfc6741d9159e0f7",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-22T20:31:13.608Z",
+    "outcome": {
+      "event": {
+        "title": "Schiff Urges Saylor to Admit Bitcoin Failure to Avoid Bankruptcy",
+        "fingerprint": "232d2826dfc6741d9159e0f7"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2190,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+    "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEVHSH85QZ6JJB9QPYXS6WC/hi-markets-pro-delivers-up-quant-style-analysis-for-investors.jpg",
+    "publishedAt": "2026-12-22T13:32:19.000Z",
+    "collectedAt": "2026-12-22T20:11:10.264Z",
+    "corroboratingSources": 2,
+    "fingerprint": "1e3ac97e48e7ee0498e8bd1d",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7.5,
+    "processedAt": "2026-12-22T20:31:16.180Z",
+    "outcome": {
+      "event": {
+        "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+        "fingerprint": "1e3ac97e48e7ee0498e8bd1d"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2191,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Bitcoin&#8217;s lending market faces a $319 million liquidation cliff",
+    "link": "https://cryptoslate.com/bitcoins-lending-market-faces-a-319-million-liquidation-cliff/",
+    "summary": "The Bitcoin Credit Stack’s Dec. 21 snapshot found $12.64 million within a 10% decline, with both bands measured against each venue’s own mark.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-collateral-rain-shield.webp",
+    "publishedAt": "2026-12-22T13:30:34.000Z",
+    "collectedAt": "2026-12-22T20:11:10.264Z",
+    "corroboratingSources": 1,
+    "fingerprint": "305010fe2774c7a3047bf038",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-22T20:31:20.060Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin&#8217;s lending market faces a $319 million liquidation cliff",
+        "fingerprint": "305010fe2774c7a3047bf038"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2192,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Largest Crypto Market Maker Cautious on Bitcoin Below $48,000 as Ethereum Takes the Lead",
+    "link": "https://u.today/largest-crypto-market-maker-cautious-on-bitcoin-below-48000-as-ethereum-takes-the-lead",
+    "summary": "Wintermute warns of sharp holiday price moves and $902 million in Bitcoin ETF outflows as Ethereum gains on fresh SEC regulatory relief.",
+    "image": null,
+    "publishedAt": "2026-12-22T13:38:20.000Z",
+    "collectedAt": "2026-12-22T20:11:10.264Z",
+    "corroboratingSources": 1,
+    "fingerprint": "7c4be109c929510ffcf1e8de",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-22T20:31:26.654Z",
+    "outcome": {
+      "event": {
+        "title": "Largest Crypto Market Maker Cautious on Bitcoin Below $48,000 as Ethereum Takes the Lead",
+        "fingerprint": "7c4be109c929510ffcf1e8de"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2193,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Initia Falls 35% Ahead of Binance Margin Delisting",
+    "link": "https://thedefiant.io/news/markets/initia-falls-35-ahead-of-binance-margin-delisting",
+    "summary": "The selloff began before Binance’s notice and gave back most of INIT’s rally during a blockchain halt. The exchange’s move does not remove spot trading.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/027adcefda74a0098e768ce2c00725091c3105c7-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-22T08:45:05.000Z",
+    "collectedAt": "2026-12-22T20:11:10.264Z",
+    "corroboratingSources": 1,
+    "fingerprint": "10497c6dbde925dee4bbb741",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-22T20:31:28.255Z",
+    "outcome": {
+      "event": {
+        "title": "Initia Falls 35% Ahead of Binance Margin Delisting",
+        "fingerprint": "10497c6dbde925dee4bbb741"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2194,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

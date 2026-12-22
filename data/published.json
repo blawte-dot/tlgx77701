@@ -16595,5 +16595,45 @@
     "hasImage": true,
     "eventFingerprint": "0b7f8565818df3a6221b9acd",
     "timestamp": "2026-12-22T13:27:14.389Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2190,
+    "text": "What happens when two long-standing Bitcoin skeptics and advocates lock horns on the open market?\n\nPeter Schiff has renewed his public critique of MicroStrategy, arguing that Michael Saylor should pivot before corporate balance sheet pressure forces a distressed exit. \n\nThe premise rests on a familiar bear case: if macro conditions shift and digital asset valuations compress significantly, holding billions in unhedged treasury reserves could create severe structural liabilities. \n\nMicroStrategy’s leveraged accumulation strategy remains entirely unique in corporate finance. Whether that model proves to be generational foresight or a historic miscalculation is a question only future market cycles will answer.",
+    "hasImage": true,
+    "eventFingerprint": "232d2826dfc6741d9159e0f7",
+    "timestamp": "2026-12-22T20:31:13.581Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2191,
+    "text": "2027 is the new deadline for quantum resistance in crypto.\n\nStacks Labs just pulled forward its post-quantum upgrade target to Q1 2027, setting a February mainnet window for a specialized vault design. \n\nThe architecture introduces a mandatory second signature specifically engineered to withstand attacks from future quantum computers. \n\nWhile the timeline gives developers breathing room, it underscores a growing industry realization: long-term asset security requires protocol-level defenses well before quantum hardware achieves commercial viability.\n\n#Stacks",
+    "hasImage": true,
+    "eventFingerprint": "1e3ac97e48e7ee0498e8bd1d",
+    "timestamp": "2026-12-22T20:31:16.161Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2192,
+    "text": "Nothing clears the leverage out of a room quite like a $319 million cliff. \n\nThe Bitcoin Credit Stack snapshot dropped yesterday, mapping out $12.64 million sitting just 10% away from liquidation across lending venues. \n\nDec. 21 is circled on more calendars than people care to admit. \n\n#Bitcoin",
+    "hasImage": true,
+    "eventFingerprint": "305010fe2774c7a3047bf038",
+    "timestamp": "2026-12-22T20:31:20.044Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2193,
+    "text": "Liquidity is thinning out just as the traps are being set.\n\nWintermute is flagging a high risk of sharp holiday volatility, pointing to $902 million in recent Bitcoin ETF outflows as institutional appetite cools below $48,000. \n\nAt the same time, capital is rotating. \n\nEthereum is gaining relative strength following fresh regulatory clarity from the SEC, capturing the market's attention while Bitcoin consolidates. \n\nWith holiday volumes dropping across major desks, spreads are widening and the door is open for outsized moves in either direction.",
+    "hasImage": true,
+    "eventFingerprint": "7c4be109c929510ffcf1e8de",
+    "timestamp": "2026-12-22T20:31:26.635Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2194,
+    "text": "Can a single exchange notice wipe out a recent rally?\n\nINIT dropped 35% following news of an upcoming Binance margin delisting. \n\nThe selloff actually started before the official notice, hitting holders hard just as the blockchain recovered from a recent halt. \n\nData shows the token has now surrendered the bulk of its gains from that recovery phase. \n\nTraders should note that Binance is only removing margin pairs—spot trading remains active on the platform.",
+    "hasImage": true,
+    "eventFingerprint": "10497c6dbde925dee4bbb741",
+    "timestamp": "2026-12-22T20:31:28.235Z"
   }
 ]
