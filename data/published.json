@@ -16515,5 +16515,45 @@
     "hasImage": true,
     "eventFingerprint": "b5a5aca5474c05d8f2b563a8",
     "timestamp": "2026-12-21T23:26:20.089Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2180,
+    "text": "Binance has gone nearly silent for large XRP deposits.\n\nWhale inflows to the exchange dropped from a peak of over one billion tokens over a thirty-day window down to roughly 159 million in the latest tracking period. Daily metrics have even registered flat zero inflows on multiple occasions.\n\nLower exchange deposits traditionally signal a reduction in immediate selling pressure from major holders. \n\nAt the same time, retreating volume can also point to a wait-and-see posture rather than an accumulation phase. Order books and broader derivatives data will dictate whether this quiet period precedes a breakout or simply reflects ongoing consolidation.",
+    "hasImage": true,
+    "eventFingerprint": "e896ed4a0c21c2d9225484b9",
+    "timestamp": "2026-12-22T05:27:44.856Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2181,
+    "text": "There is nothing quite like locking the digital front door *after* everyone is already panicking about ghosts.\n\nBangladesh's banking sector spent the last 24 hours pulling the plug on online services over cyberattack fears, only for the central bank to admit no actual breaches or losses took place. \n\nNothing builds customer confidence quite like turning off your own infrastructure at the first whisper of trouble. \n\n#Bangladesh",
+    "hasImage": true,
+    "eventFingerprint": "e3bb560597a38c84052f077b",
+    "timestamp": "2026-12-22T05:27:46.127Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2182,
+    "text": "Traditional market structures are facing a structural shift that traditional finance gatekeepers cannot easily block.\n\nThe SEC just dismantled a two-decade-old trading rule, effectively clearing a legal path for blockchain-based platforms to compete directly with legacy Wall Street exchanges. \n\nWhile the regulatory pivot opens the door for tokenized assets and onchain order books to gain mainstream traction, the integration period brings considerable compliance and operational uncertainty. \n\nLegacy infrastructure is not going away overnight. The clash between decentralized efficiency and entrenched market machinery is just beginning.\n\nSource: CoinDesk",
+    "hasImage": true,
+    "eventFingerprint": "c798a8b7668a03f71279d01e",
+    "timestamp": "2026-12-22T05:27:50.257Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2183,
+    "text": "Third time really isn't the charm for TAC. \n\nAn estimated $4.97 million vanished from the cross-chain bridge earlier today, marking the project’s third exploit of 2026 alone. \n\nMarkets reacted instantly. The native token cratered 88% within hours of the exploit coming to light. \n\nAll of this arrives just months after developers publicly vowed to overhaul their security architecture following prior failures.",
+    "hasImage": true,
+    "eventFingerprint": "baf0df871675b9f822c8aa6c",
+    "timestamp": "2026-12-22T05:27:54.950Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2184,
+    "text": "Is institutional appetite cooling or are traders simply clearing the deck ahead of the holidays?\n\nBitcoin dipped under $46,000 this week alongside $900 million in net ETF outflows, marking a sharp reversal in institutional momentum. \n\nAt the same time, Ether products bucked the broader trend by snapping an 11-week outflow streak. \n\nMarkets now turn to upcoming U.S. inflation data and a massive $9.5 billion Bitcoin options expiry on Christmas Day.",
+    "hasImage": true,
+    "eventFingerprint": "d654568be5757afc81cfe096",
+    "timestamp": "2026-12-22T05:28:04.112Z"
   }
 ]
