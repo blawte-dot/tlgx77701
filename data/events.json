@@ -89133,5 +89133,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+    "link": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+    "summary": "Federal agencies overseeing digital assets and prediction markets could soon find themselves on the defensive in 2027.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2291184992-594x594-1.jpg",
+    "publishedAt": "2026-12-23T19:31:02.000Z",
+    "collectedAt": "2026-12-23T21:02:33.077Z",
+    "corroboratingSources": 1,
+    "fingerprint": "253238ccc5707050eac50ed4",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-23T21:02:35.413Z",
+    "outcome": {
+      "event": {
+        "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+        "fingerprint": "253238ccc5707050eac50ed4"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2209,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Simply Reading News Can Get Your Crypto Wallet Drained on iPhone",
+    "link": "https://u.today/simply-reading-news-can-get-your-crypto-wallet-drained-on-iphone",
+    "summary": "Hackers have turned nine legitimate news websites across six countries into potential traps for cryptocurrency holders using vulnerable iPhones, according to cybersecurity firm iVerify.",
+    "image": null,
+    "publishedAt": "2026-12-23T17:14:29.000Z",
+    "collectedAt": "2026-12-23T21:02:33.077Z",
+    "corroboratingSources": 1,
+    "fingerprint": "3a7eaa046c5c558c3b5610ef",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-23T21:02:39.806Z",
+    "outcome": {
+      "event": {
+        "title": "Simply Reading News Can Get Your Crypto Wallet Drained on iPhone",
+        "fingerprint": "3a7eaa046c5c558c3b5610ef"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2210,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+    "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJ1EAV9XZDRVHSKFM1785MA/frustrated-expression.png",
+    "publishedAt": "2026-12-23T19:00:13.000Z",
+    "collectedAt": "2026-12-23T21:02:33.077Z",
+    "corroboratingSources": 1,
+    "fingerprint": "94373d119846e8d719206c22",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-23T21:02:41.293Z",
+    "outcome": {
+      "event": {
+        "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+        "fingerprint": "94373d119846e8d719206c22"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2211,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "AMBCrypto",
+    "title": "Solana targets Asia with key deals – Can SOL turn RWA growth into gains?",
+    "link": "https://ambcrypto.com/solana-targets-asia-with-key-deals-can-sol-turn-rwa-growth-into-gains/",
+    "summary": "Solana's growing RWA market and institutional partnerships could accelerate TradFi-DeFi integration across Asia.",
+    "image": null,
+    "publishedAt": "2026-12-23T05:00:41.000Z",
+    "collectedAt": "2026-12-23T21:02:33.077Z",
+    "corroboratingSources": 1,
+    "fingerprint": "0fbdfcfa6045ac9d512c4859",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-23T21:02:42.564Z",
+    "outcome": {
+      "event": {
+        "title": "Solana targets Asia with key deals – Can SOL turn RWA growth into gains?",
+        "fingerprint": "0fbdfcfa6045ac9d512c4859"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2212,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "House Leaders Press Finance on Post-Quantum Security",
+    "link": "https://thedefiant.io/converge/regulation/house-leaders-press-finance-on-post-quantum-security",
+    "summary": "A bipartisan letter urges financial institutions to start switching to quantum-resistant cryptography now but sets no completion deadline and asks for no progress report.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/0f18123e1320712ad31496d3ede0bc2c99b38fbc-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-22T23:43:03.000Z",
+    "collectedAt": "2026-12-23T21:02:33.077Z",
+    "corroboratingSources": 1,
+    "fingerprint": "ef13fc92c6b1a2ce203b01bf",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-23T21:02:46.283Z",
+    "outcome": {
+      "event": {
+        "title": "House Leaders Press Finance on Post-Quantum Security",
+        "fingerprint": "ef13fc92c6b1a2ce203b01bf"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2213,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
