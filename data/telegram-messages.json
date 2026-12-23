@@ -14583,5 +14583,40 @@
     "hasImage": true,
     "eventFingerprint": "46d9ba0ce5e8bd41576443b2",
     "timestamp": "2026-12-23T00:59:58.053Z"
+  },
+  {
+    "messageId": 2199,
+    "text": "Holidays are prime time for disruption, and governments are pulling the plug before the damage starts.\n\nAuthorities across Australia, Switzerland, and Japan have begun taking critical online services offline ahead of Christmas. The move comes amid growing warnings that automated AI threat actors could exploit skeleton crews while markets and agencies wind down for the year. \n\nDefenders are effectively choosing planned downtime over the risk of unmanaged breaches. \n\nAs automated attack tools lower the technical barrier for malicious actors, traditional perimeter defenses are proving inadequate against persistent, machine-driven probing. \n\nExpect heightened friction across digital infrastructure as more jurisdictions adopt preemptive shutdowns to protect core systems.",
+    "hasImage": true,
+    "eventFingerprint": "91979a85bf69ec814f3bc4d5",
+    "timestamp": "2026-12-23T07:02:48.348Z"
+  },
+  {
+    "messageId": 2200,
+    "text": "Capital is shifting beneath the surface of institutional crypto funds, and the divergence between the two largest assets is widening.\n\nUS spot Ethereum ETFs just secured their longest inflow streak since September. BlackRock investors alone poured $101 million into ETH products over the recent stretch, pushing total three-day subscriptions to roughly $119 million according to data from Farside Investors. \n\nAt the same time, momentum cooled significantly on the other side of the ledger. Spot Bitcoin ETFs shed $119 million in outflows over a comparable window, reversing the directional bias of recent weeks. \n\nWhile a three-day window does not constitute a permanent structural rotation, the divergence signals that institutional allocators are actively rebalancing exposure rather than treating the market as a monolith. \n\n#Ethereum",
+    "hasImage": true,
+    "eventFingerprint": "2cba3e6fae1be8b0c9ce8d82",
+    "timestamp": "2026-12-23T07:02:49.844Z"
+  },
+  {
+    "messageId": 2201,
+    "text": "Are institutional heavyweights doubling down on derivatives infrastructure right in the middle of a shifting regulatory landscape?\n\nCircle just backed Variational with a total commitment of $300 million, which includes a $100 million direct investment in the platform's Series B round. \n\nAlongside the funding news, Omni is transitioning its operations to Arc. \n\nThe Block reports the capital injection aims to scale structural liquidity across decentralized derivatives markets. We are tracking how this integration impacts collateral flows across competing layer-one networks.",
+    "hasImage": true,
+    "eventFingerprint": "13d05251ba49d42b055dd332",
+    "timestamp": "2026-12-23T07:02:56.709Z"
+  },
+  {
+    "messageId": 2202,
+    "text": "Circle is dropping $300 million into Variational to build out an institutional derivatives platform, featuring a $100 million Series B equity stake. \n\nStablecoin issuers are moving aggressively upstream into traditional financial infrastructure. \n\nAre institutional-grade derivatives platforms on public rails the missing piece for broader enterprise adoption, or is this capital better spent on core liquidity?\n\n#Circle",
+    "hasImage": true,
+    "eventFingerprint": "2e6515f6049d3896cb2ebc5e",
+    "timestamp": "2026-12-23T07:03:01.405Z"
+  },
+  {
+    "messageId": 2203,
+    "text": "Quantum computing is moving from theoretical physics to a balance sheet risk.\n\nUS lawmakers have called on forty-eight financial institutions and crypto organizations to begin upgrading their encryption standards before quantum advances break current security models. \n\nThe bipartisan push targets major banking groups alongside four digital asset associations. \n\nAt issue is cryptanalytic acceleration driven by breakthroughs in AI and quantum processing. \n\nWhile a commercially viable quantum computer capable of breaking standard RSA and ECC encryption remains unbuilt, regulators are treating the migration to post-quantum cryptography as a non-negotiable infrastructure update.",
+    "hasImage": true,
+    "eventFingerprint": "641db674999156ba7bf2d094",
+    "timestamp": "2026-12-23T07:03:07.455Z"
   }
 ]

@@ -88723,5 +88723,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Governments take services offline as AI hackers threaten Christmas",
+    "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1H2YME5WK16MEE643RQSSVQ/layoffs-fired-human-resource-hr-leaving-quit-closing-breaking-news-3.jpg",
+    "publishedAt": "2026-12-23T04:07:23.000Z",
+    "collectedAt": "2026-12-23T07:02:41.900Z",
+    "corroboratingSources": 1,
+    "fingerprint": "91979a85bf69ec814f3bc4d5",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-23T07:02:48.384Z",
+    "outcome": {
+      "event": {
+        "title": "Governments take services offline as AI hackers threaten Christmas",
+        "fingerprint": "91979a85bf69ec814f3bc4d5"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2199,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million",
+    "link": "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/",
+    "summary": "US spot Ethereum exchange-traded funds (ETFs) recorded their longest inflow streak since September as investors resumed withdrawing capital from Bitcoin funds. According to Farside Investors, Ethereum ETFs attracted $26.6 million on Dec. 21, marking a third consecutive session of net inflows and bringing total subscriptions over the period to approximately $119 million. In contrast, Bitcoin…\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get T",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-ethereum-etf-freight.webp",
+    "publishedAt": "2026-12-23T01:10:05.000Z",
+    "collectedAt": "2026-12-23T07:02:41.900Z",
+    "corroboratingSources": 1,
+    "fingerprint": "2cba3e6fae1be8b0c9ce8d82",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-23T07:02:49.878Z",
+    "outcome": {
+      "event": {
+        "title": "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million",
+        "fingerprint": "2cba3e6fae1be8b0c9ce8d82"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2200,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Circle backs Variational with $300 million as Omni moves to Arc",
+    "link": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+    "summary": "Circle has committed $300 million to a strategic partnership with derivatives platform Variational, including a $100 million investment in its Series B round.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211650203-scaled.jpg",
+    "publishedAt": "2026-12-22T15:07:29.000Z",
+    "collectedAt": "2026-12-23T07:02:41.900Z",
+    "corroboratingSources": 1,
+    "fingerprint": "13d05251ba49d42b055dd332",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 5,
+    "processedAt": "2026-12-23T07:02:56.748Z",
+    "outcome": {
+      "event": {
+        "title": "Circle backs Variational with $300 million as Omni moves to Arc",
+        "fingerprint": "13d05251ba49d42b055dd332"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2201,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+    "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF06ENG74A87RQCVV1VVSTE/12313123123123123121.png",
+    "publishedAt": "2026-12-22T14:04:58.000Z",
+    "collectedAt": "2026-12-23T07:02:41.900Z",
+    "corroboratingSources": 1,
+    "fingerprint": "2e6515f6049d3896cb2ebc5e",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 5,
+    "processedAt": "2026-12-23T07:03:01.440Z",
+    "outcome": {
+      "event": {
+        "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+        "fingerprint": "2e6515f6049d3896cb2ebc5e"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2202,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+    "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAG685ETZ89BY9NRK3X4JZG0/hi-banks-and-blockchain-1.jpg",
+    "publishedAt": "2026-12-23T00:55:18.000Z",
+    "collectedAt": "2026-12-23T07:02:41.900Z",
+    "corroboratingSources": 1,
+    "fingerprint": "641db674999156ba7bf2d094",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-23T07:03:07.496Z",
+    "outcome": {
+      "event": {
+        "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+        "fingerprint": "641db674999156ba7bf2d094"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2203,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
