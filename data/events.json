@@ -88518,5 +88518,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins",
+    "link": "https://bitcoinmagazine.com/news/stripes-bridge-wins-final-occ-approval-for-national-trust-bank-to-issue-stablecoins",
+    "summary": "Bitcoin Magazine\n\nStripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins\nBridge National Trust Bank won final approval from the OCC to issue dollar-backed stablecoins and offer custodial wallets, with Bridge planning to move its issuance to the bank.\nThis post Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Supreme-Court-Ends-Custodia-Banks-Fight-for-a-Fed-Master-Account-Leaving-the-Fed-Free-to-Deny-Crypto-Banks-Access.jpg",
+    "publishedAt": "2026-12-22T20:24:03.000Z",
+    "collectedAt": "2026-12-23T00:59:45.620Z",
+    "corroboratingSources": 2,
+    "fingerprint": "9607f79831e389366b9c13d3",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7.5,
+    "processedAt": "2026-12-23T00:59:51.349Z",
+    "outcome": {
+      "event": {
+        "title": "Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins",
+        "fingerprint": "9607f79831e389366b9c13d3"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2195,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
+    "link": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
+    "summary": "Bitcoin Magazine\n\nNomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin\nGurevich pleaded guilty to three counts of money laundering tied to 103 WBTC and 300 WETH stolen from the Nomad Bridge, and faces sentencing on March 22, 2027.\nThis post Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Nomad-Exploiter-Pleads-Guilty-to-Laundering-2.89-Million-Including-Wrapped-Bitcoin.jpg",
+    "publishedAt": "2026-12-22T22:30:00.000Z",
+    "collectedAt": "2026-12-23T00:59:45.620Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f7a8639a3e20356549679325",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-23T00:59:54.724Z",
+    "outcome": {
+      "event": {
+        "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
+        "fingerprint": "f7a8639a3e20356549679325"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2196,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand",
+    "link": "https://bitcoinmagazine.com/videos/dhaval-joshi-ais-hidden-depreciation-risk-could-force-the-feds-hand",
+    "summary": "&#9654;Bitcoin Magazine\n\nDhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand\nDVJ Macro global macro strategist Dhaval Joshi explains how the hidden cost of AI spending could force the Fed's hand in 2027.\nThis post Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/G5u496kREMo/hqdefault.jpg",
+    "publishedAt": "2026-12-22T21:45:28.000Z",
+    "collectedAt": "2026-12-23T00:59:45.620Z",
+    "corroboratingSources": 1,
+    "fingerprint": "209fe7993e4b3e17ee47488a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-23T00:59:56.876Z",
+    "outcome": {
+      "event": {
+        "title": "Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand",
+        "fingerprint": "209fe7993e4b3e17ee47488a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2197,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "BoursoBank Gets MiCA Clearance to Route Crypto Orders",
+    "link": "https://thedefiant.io/converge/tradfi-and-fintech/boursobank-gets-mica-clearance-to-route-crypto-orders",
+    "summary": "The French online bank can take customers’ buy and sell orders and send them to a third party. The clearance does not cover custody or trade execution by the bank.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/ffb3f7710222416ccd8c48a293637e252ba99b19-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-22T20:46:27.000Z",
+    "collectedAt": "2026-12-23T00:59:45.620Z",
+    "corroboratingSources": 1,
+    "fingerprint": "46d9ba0ce5e8bd41576443b2",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-23T00:59:58.085Z",
+    "outcome": {
+      "event": {
+        "title": "BoursoBank Gets MiCA Clearance to Route Crypto Orders",
+        "fingerprint": "46d9ba0ce5e8bd41576443b2"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2198,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Kansas Declares Disaster After Unemployment System Hack",
+    "link": "https://thedefiant.io/frontier/ai/kansas-declares-disaster-after-unemployment-system-hack",
+    "summary": "Gov. Laura Kelly called the attack ‘AI-driven.’ A separate executive order lets the state backdate unemployment claims that residents could not file during the outage.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/b8fe8a93c4503bc917ced2714e9f4cda7c3469c8-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-22T01:08:31.000Z",
+    "collectedAt": "2026-12-23T00:59:45.620Z",
+    "corroboratingSources": 1,
+    "fingerprint": "5d21526f2bb96839e1cdba24",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-23T00:59:59.878Z",
+    "outcome": {
+      "event": {
+        "title": "Kansas Declares Disaster After Unemployment System Hack",
+        "fingerprint": "5d21526f2bb96839e1cdba24"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": false,
+          "reasons": [
+            "ai_meta_response_leak"
+          ]
+        },
+        "result": {
+          "published": false,
+          "reason": "failed_quality_gate"
+        }
+      }
+    }
   }
 ]

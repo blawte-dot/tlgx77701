@@ -14555,5 +14555,33 @@
     "hasImage": true,
     "eventFingerprint": "10497c6dbde925dee4bbb741",
     "timestamp": "2026-12-22T20:31:28.219Z"
+  },
+  {
+    "messageId": 2195,
+    "text": "How quickly does traditional finance integrate crypto infrastructure when the regulatory path finally clears?\n\nStripe-acquired Bridge has secured final approval from the Office of the Comptroller of the Currency to establish a National Trust Bank dedicated to issuing dollar-backed stablecoins and providing custodial services. \n\nBridge plans to transition its stablecoin issuance directly into the new federally chartered institution. \n\nThe move marks a significant structural bridge between fintech operations and federal banking oversight, bringing commercial stablecoin issuance under direct national charter regulation.",
+    "hasImage": true,
+    "eventFingerprint": "9607f79831e389366b9c13d3",
+    "timestamp": "2026-12-23T00:59:51.314Z"
+  },
+  {
+    "messageId": 2196,
+    "text": "Years after the infamous $190 million Nomad Bridge incident, accountability is finally catching up to the perpetrators.\n\nOne of the hackers involved has officially pleaded guilty to three counts of money laundering. \n\nCourt filings show the defendant admitted to laundering $2.89 million worth of stolen assets, specifically 103 Wrapped Bitcoin and 300 Wrapped Ether. \n\nSentencing is currently scheduled for March 22, 2027.",
+    "hasImage": true,
+    "eventFingerprint": "f7a8639a3e20356549679325",
+    "timestamp": "2026-12-23T00:59:54.692Z"
+  },
+  {
+    "messageId": 2197,
+    "text": "Silicon Valley is building the future on gear that ages like milk. 🥛\n\nAccording to DVJ Macro strategist Dhaval Joshi, the brutal depreciation cycle of AI hardware might just be the macroeconomic trap that forces the Federal Reserve into a corner by 2027. \n\nWhen multi-billion-dollar clusters turn into electronic waste faster than the accounting can handle, central banks usually end up footing the bill with liquidity. \n\nHardware rots. Hard assets don't.",
+    "hasImage": true,
+    "eventFingerprint": "209fe7993e4b3e17ee47488a",
+    "timestamp": "2026-12-23T00:59:56.841Z"
+  },
+  {
+    "messageId": 2198,
+    "text": "Traditional banking is inching closer to your crypto flows, but the fine print matters.\n\nFrench online bank BoursoBank just secured MiCA clearance to route buy and sell orders to third parties, stopping short of handling custody or direct execution itself. \n\nDo incremental gateway approvals like this meaningfully pull traditional retail capital into digital assets, or does the fragmented execution model keep everyday users stuck in legacy ecosystems?",
+    "hasImage": true,
+    "eventFingerprint": "46d9ba0ce5e8bd41576443b2",
+    "timestamp": "2026-12-23T00:59:58.053Z"
   }
 ]
