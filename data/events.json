@@ -88928,5 +88928,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack",
+    "link": "https://u.today/dogecoin-issues-security-warning-following-dogegay-bridge-hack",
+    "summary": "Dogecoin users have received strict security warnings from Dogecoin's official X handle, which reported the sudden hack of a DOGE-based bridge after about two weeks of silence.",
+    "image": null,
+    "publishedAt": "2026-12-23T10:30:28.000Z",
+    "collectedAt": "2026-12-23T15:28:36.619Z",
+    "corroboratingSources": 1,
+    "fingerprint": "4a75bdd85014a976aecd512a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-23T15:28:41.672Z",
+    "outcome": {
+      "event": {
+        "title": "Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack",
+        "fingerprint": "4a75bdd85014a976aecd512a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2204,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "AMBCrypto",
+    "title": "Whales moved 1.06T PEPE in a month, but the price barely budged — Why?",
+    "link": "https://ambcrypto.com/whales-moved-1-06t-pepe-in-a-month-but-the-price-barely-budged-why/",
+    "summary": "Whale outflows from exchanges ordinarily signal conviction.",
+    "image": null,
+    "publishedAt": "2026-12-23T15:00:54.000Z",
+    "collectedAt": "2026-12-23T15:28:36.619Z",
+    "corroboratingSources": 1,
+    "fingerprint": "153906533efc68e4939313ae",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-23T15:28:44.082Z",
+    "outcome": {
+      "event": {
+        "title": "Whales moved 1.06T PEPE in a month, but the price barely budged — Why?",
+        "fingerprint": "153906533efc68e4939313ae"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2205,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+    "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAH8YFKQQPS3K33E9T54K2P2/hand-coin-laptop-hack-crypto.jpg",
+    "publishedAt": "2026-12-23T11:46:08.000Z",
+    "collectedAt": "2026-12-23T15:28:36.619Z",
+    "corroboratingSources": 2,
+    "fingerprint": "9d2f773d77ea7f75ae11fdbd",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7.5,
+    "processedAt": "2026-12-23T15:28:51.360Z",
+    "outcome": {
+      "event": {
+        "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+        "fingerprint": "9d2f773d77ea7f75ae11fdbd"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2206,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Crash and Comeback: This Altcoin Goes Wild Following Binance Announcement",
+    "link": "https://cryptopotato.com/crash-and-comeback-this-altcoin-goes-wild-following-binance-announcement/",
+    "summary": "The delisting process is scheduled to last around three hours.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2025/09/Binance_CB-19.jpg",
+    "publishedAt": "2026-12-23T13:22:46.000Z",
+    "collectedAt": "2026-12-23T15:28:36.619Z",
+    "corroboratingSources": 1,
+    "fingerprint": "1e3157bedd3a59718462edd6",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-23T15:28:57.845Z",
+    "outcome": {
+      "event": {
+        "title": "Crash and Comeback: This Altcoin Goes Wild Following Binance Announcement",
+        "fingerprint": "1e3157bedd3a59718462edd6"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2207,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "False Alarm for XRP? Binance Wallet Dominance Hits 48% as Whale Deposits Sink to Six-Year Low",
+    "link": "https://u.today/false-alarm-for-xrp-binance-wallet-dominance-hits-48-as-whale-deposits-sink-to-six-year-low",
+    "summary": "Despite a 106% jump in net XRP depositing wallets on Binance near $0.77, whale deposits are at their lowest point in six years.",
+    "image": null,
+    "publishedAt": "2026-12-23T13:20:30.000Z",
+    "collectedAt": "2026-12-23T15:28:36.619Z",
+    "corroboratingSources": 1,
+    "fingerprint": "13b2a48b238c28cb321f7926",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-23T15:28:59.709Z",
+    "outcome": {
+      "event": {
+        "title": "False Alarm for XRP? Binance Wallet Dominance Hits 48% as Whale Deposits Sink to Six-Year Low",
+        "fingerprint": "13b2a48b238c28cb321f7926"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2208,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
