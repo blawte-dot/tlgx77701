@@ -89953,5 +89953,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+    "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg",
+    "publishedAt": "2026-12-24T18:00:00.000Z",
+    "collectedAt": "2026-12-24T21:55:09.900Z",
+    "corroboratingSources": 1,
+    "fingerprint": "4649183fd9f8e40c3c743060",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-24T21:55:12.226Z",
+    "outcome": {
+      "event": {
+        "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+        "fingerprint": "4649183fd9f8e40c3c743060"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2229,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Bloomberg Flags Zombie Crypto ETF Risk as Two-Thirds Earn Under $300K in Fees",
+    "link": "https://cryptopotato.com/bloomberg-flags-zombie-crypto-etf-risk-as-two-thirds-earn-under-300k-in-fees/",
+    "summary": "Fee revenue sits at the top: BlackRock's IBIT and Grayscale's GBTC take about half of the estimated $347 million, while 69 crypto ETFs earn under $50,000 each.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2026/12/Bitcoin_Cash_etf.jpg",
+    "publishedAt": "2026-12-24T20:24:48.000Z",
+    "collectedAt": "2026-12-24T21:55:09.900Z",
+    "corroboratingSources": 1,
+    "fingerprint": "2f99f756ee2007e1b41b3288",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-24T21:55:13.445Z",
+    "outcome": {
+      "event": {
+        "title": "Bloomberg Flags Zombie Crypto ETF Risk as Two-Thirds Earn Under $300K in Fees",
+        "fingerprint": "2f99f756ee2007e1b41b3288"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2230,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+    "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+    "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2171382762-scaled.jpg",
+    "publishedAt": "2026-12-24T17:01:02.000Z",
+    "collectedAt": "2026-12-24T21:55:09.900Z",
+    "corroboratingSources": 1,
+    "fingerprint": "bf674afab16a64271c4e45c7",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-24T21:55:14.361Z",
+    "outcome": {
+      "event": {
+        "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+        "fingerprint": "bf674afab16a64271c4e45c7"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2231,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "One Token Is a Third of Tokenized Commodities",
+    "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+    "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and traditional shares inside a single ETF. The shares have […]",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Energy-token-cover-lightning-bolt-over-oil-drums.jpg",
+    "publishedAt": "2026-12-24T17:00:00.000Z",
+    "collectedAt": "2026-12-24T21:55:09.900Z",
+    "corroboratingSources": 1,
+    "fingerprint": "97062ae54af32b658706b11f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-24T21:55:15.651Z",
+    "outcome": {
+      "event": {
+        "title": "One Token Is a Third of Tokenized Commodities",
+        "fingerprint": "97062ae54af32b658706b11f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2232,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+    "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RTGB6W8ZNJPV69XHVA5WD7/hi-crypto-mixers-and-crosschain-bridges-how-hackers-hide-stolen-assets.jpg",
+    "publishedAt": "2026-12-24T17:31:54.000Z",
+    "collectedAt": "2026-12-24T21:55:09.900Z",
+    "corroboratingSources": 1,
+    "fingerprint": "219347d90e6f7a5d4f915daf",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-24T21:55:16.666Z",
+    "outcome": {
+      "event": {
+        "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+        "fingerprint": "219347d90e6f7a5d4f915daf"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2233,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

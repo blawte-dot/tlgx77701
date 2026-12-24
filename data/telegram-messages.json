@@ -14793,5 +14793,40 @@
     "hasImage": true,
     "eventFingerprint": "f7f75ee627ee67fbe2a4ba12",
     "timestamp": "2026-12-24T16:59:46.909Z"
+  },
+  {
+    "messageId": 2229,
+    "text": "Quantum computing threats to banking infrastructure are arriving sooner than anticipated.\n\nEtherealize co-founder Danny Ryan reports that rapid advancements in artificial intelligence are accelerating the timeline for financial institutions to upgrade their security protocols. \n\nBanks previously viewed quantum-resistant transitions as a long-term goal. The current projection now places the critical implementation window at 2027.\n\nThe concern stems from the \"harvest now, decrypt later\" risk, where malicious actors capture encrypted data today with the intent to break it once quantum processing power matures. AI is effectively shortening the time window available to secure sensitive financial ledgers.\n\nFor the broader crypto and fintech landscape, this shift underscores a growing industry-wide move toward post-quantum cryptography. Legacy security architectures are increasingly viewed as liabilities rather than assets.",
+    "hasImage": true,
+    "eventFingerprint": "4649183fd9f8e40c3c743060",
+    "timestamp": "2026-12-24T21:55:12.197Z"
+  },
+  {
+    "messageId": 2230,
+    "text": "The crypto ETF gold rush has left a graveyard of products behind.\n\nNew data from Bloomberg highlights a sharp divide in the spot Bitcoin market. While BlackRock’s IBIT and Grayscale’s GBTC dominate the landscape, capturing roughly half of the $347 million in total fee revenue, the bottom tier of the market is struggling to stay afloat.\n\nNearly 70 crypto ETFs are currently failing to gain meaningful traction, each generating less than $50,000 in fee revenue. With two-thirds of all listed funds earning under $300,000, many products are now categorized as \"zombie\" ETFs—barely covering the operational costs required to keep them trading.\n\n#Crypto",
+    "hasImage": true,
+    "eventFingerprint": "2f99f756ee2007e1b41b3288",
+    "timestamp": "2026-12-24T21:55:13.419Z"
+  },
+  {
+    "messageId": 2231,
+    "text": "Institutional capital is pivoting away from legacy majors.\n\nXRP and Solana are currently leading the 2026 altcoin ETF race, capturing the lion's share of inflows as demand for diversified crypto exposure intensifies.\n\nData from The Block indicates a widening market, with ZEC and HYPE rapidly gaining traction as the next wave of contenders. While these instruments lack the multi-year history of their peers, volume metrics suggest institutional interest is moving beyond the primary blue chips.",
+    "hasImage": true,
+    "eventFingerprint": "bf674afab16a64271c4e45c7",
+    "timestamp": "2026-12-24T21:55:14.332Z"
+  },
+  {
+    "messageId": 2232,
+    "text": "Regulators just cleared the path for a single financial instrument to exist simultaneously as a traditional share and a blockchain token.\n\nThe SEC issued a letter on Dec. 15 allowing WisdomTree to offer both tokenized and traditional shares within the same ETF structure. Investors will be able to convert their holdings between the two formats at will.\n\nThis shift marks a significant bridge between legacy markets and distributed ledger technology. By housing both formats under one ticker, issuers can maintain a unified capital pool while offering the settlement speed of blockchain assets.\n\nIt remains to be seen how quickly other asset managers will adopt this dual-format approach, but the regulatory framework for tokenized commodities and securities is now firmly in motion.",
+    "hasImage": true,
+    "eventFingerprint": "97062ae54af32b658706b11f",
+    "timestamp": "2026-12-24T21:55:15.625Z"
+  },
+  {
+    "messageId": 2233,
+    "text": "Check your wallet permissions immediately.\n\nButter Network has confirmed a smart contract exploit that has resulted in approximately $3.2 million in losses to date. \n\nThe team is actively urging all users to revoke token approvals to prevent further unauthorized access to their assets. \n\nIf you have interacted with the protocol recently, prioritize checking your connected addresses and revoking permissions through a standard allowance tool.\n\n#ButterNetwork",
+    "hasImage": true,
+    "eventFingerprint": "219347d90e6f7a5d4f915daf",
+    "timestamp": "2026-12-24T21:55:16.641Z"
   }
 ]
