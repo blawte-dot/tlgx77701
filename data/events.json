@@ -89748,5 +89748,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Binance Adds Eight Crypto Assets to Delisting Watch in Fresh Move",
+    "link": "https://u.today/binance-adds-eight-crypto-assets-to-delisting-watch-in-fresh-move",
+    "summary": "Binance adds eight crypto assets to delisting watch on Christmas Eve.",
+    "image": null,
+    "publishedAt": "2026-12-24T10:35:39.000Z",
+    "collectedAt": "2026-12-24T16:59:40.176Z",
+    "corroboratingSources": 1,
+    "fingerprint": "cde550b59469551484574890",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-24T16:59:43.151Z",
+    "outcome": {
+      "event": {
+        "title": "Binance Adds Eight Crypto Assets to Delisting Watch in Fresh Move",
+        "fingerprint": "cde550b59469551484574890"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2224,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+    "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4AKW3XPT7HT038RPJCR9B5F/digital-bank-russia.jpg",
+    "publishedAt": "2026-12-24T12:24:16.000Z",
+    "collectedAt": "2026-12-24T16:59:40.176Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b2d10dde78b764bf8f7fd9f6",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-24T16:59:43.943Z",
+    "outcome": {
+      "event": {
+        "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+        "fingerprint": "b2d10dde78b764bf8f7fd9f6"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2225,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Butter Network Exploit Reaches Tron, Blockaid Says",
+    "link": "https://thedefiant.io/news/hacks/blockaid-reports-2-8-million-butter-network-exploit",
+    "summary": "The security firm reported about $372,000 in losses on Tron, where users should revoke approvals for Butter’s separate router deployment.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/c6dcc81c15237cd94309c7d500dd67ee6b01395f-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-24T10:49:23.000Z",
+    "collectedAt": "2026-12-24T16:59:40.176Z",
+    "corroboratingSources": 1,
+    "fingerprint": "199ea4b54211a52f841bbb2a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-24T16:59:44.855Z",
+    "outcome": {
+      "event": {
+        "title": "Butter Network Exploit Reaches Tron, Blockaid Says",
+        "fingerprint": "199ea4b54211a52f841bbb2a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2226,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Bitcoin ETFs Lost $6.5 Billion in a Month. Who Buys in 2027?",
+    "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-2027-outlook/",
+    "summary": "BlackRock took in $58.7 million in a day. The rest of the US Bitcoin ETF market lost $38.9 million. A change in futures prices could bring a different buyer back.",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-etf-outlook-dd25af365587-750x422.jpg",
+    "publishedAt": "2026-12-24T14:29:45.000Z",
+    "collectedAt": "2026-12-24T16:59:40.176Z",
+    "corroboratingSources": 1,
+    "fingerprint": "77b4a6c2625dcb28284e4201",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-24T16:59:46.059Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin ETFs Lost $6.5 Billion in a Month. Who Buys in 2027?",
+        "fingerprint": "77b4a6c2625dcb28284e4201"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2227,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Whales Accumulate 80K BTC in Days as Bitcoin&#8217;s Largest Holders Change Course",
+    "link": "https://cryptopotato.com/whales-accumulate-80k-btc-in-days-as-bitcoins-largest-holders-change-course/",
+    "summary": "Whale accumulation is picking up again, but Bitcoin still needs to reclaim $50,000 to improve its year-end recovery prospects.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2024/01/Bitcoin_Whales.jpg",
+    "publishedAt": "2026-12-24T11:31:07.000Z",
+    "collectedAt": "2026-12-24T16:59:40.176Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f7f75ee627ee67fbe2a4ba12",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-24T16:59:46.934Z",
+    "outcome": {
+      "event": {
+        "title": "Whales Accumulate 80K BTC in Days as Bitcoin&#8217;s Largest Holders Change Course",
+        "fingerprint": "f7f75ee627ee67fbe2a4ba12"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2228,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

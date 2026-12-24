@@ -16867,5 +16867,45 @@
     "hasImage": true,
     "eventFingerprint": "c16c8d165c719ccee48dd487",
     "timestamp": "2026-12-24T09:48:51.517Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2224,
+    "text": "Binance just delivered a Christmas Eve surprise for holders of eight specific altcoins.\n\nThe exchange has placed the following assets on its \"Monitoring Tag\" list:\n\n*   BarnBridge (BOND)\n*   Drep (DREP)\n*   MobileCoin (MOB)\n*   Pundi X (PUNDIX)\n*   Reef (REEF)\n*   Ren (REN)\n*   SelfKey (KEY)\n*   Toko Token (TKO)\n\nTokens under this tag are subject to periodic reviews and risk delisting if they no longer meet Binance’s rigorous listing standards. Criteria for these reviews include liquidity, trading volume, development activity, and overall network stability.\n\nWhile this action does not guarantee an immediate removal from the exchange, it serves as a formal signal that these projects are under scrutiny. Historical data shows that assets failing to improve their metrics while on this list are eventually moved to the delisting block. \n\nInvestors should monitor their positions accordingly.",
+    "hasImage": true,
+    "eventFingerprint": "cde550b59469551484574890",
+    "timestamp": "2026-12-24T16:59:43.137Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2225,
+    "text": "Mainstream institutional adoption takes another step forward in the Russian banking sector.\n\nSberbank, the country's largest financial institution, has officially launched Bitcoin and Ether trading directly through its mobile application. The move follows significant retail demand, with the bank recording over 40,000 crypto wallet applications since early December. \n\nThis integration marks a notable shift in accessibility for Russian users, as the nation's banking infrastructure begins to bridge the gap between traditional finance and digital assets.",
+    "hasImage": true,
+    "eventFingerprint": "b2d10dde78b764bf8f7fd9f6",
+    "timestamp": "2026-12-24T16:59:43.929Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2226,
+    "text": "Are cross-chain vulnerabilities becoming an inevitable tax on the DeFi ecosystem?\n\nSecurity firm Blockaid has identified a $372,000 exploit targeting the Butter Network on the Tron blockchain. Users are being urged to revoke all approvals for the platform's router deployment immediately to prevent further drainage.\n\nThis follows an ongoing pattern of smart contract exploits hitting multi-chain deployments. Given the speed at which these attacks move, do you believe the current \"revoke\" manual response model is sufficient protection, or is the industry failing to address the fundamental security risks of routing protocols?\n\n#DeFi",
+    "hasImage": true,
+    "eventFingerprint": "199ea4b54211a52f841bbb2a",
+    "timestamp": "2026-12-24T16:59:44.842Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2227,
+    "text": "Institutional demand for Bitcoin is currently a tale of two markets.\n\nWhile BlackRock’s IBIT continues to see inflows—recording $58.7 million in a single day—the broader US spot ETF landscape is struggling. The rest of the sector saw a combined outflow of $38.9 million, bringing total monthly losses for the broader market to $6.5 billion.\n\nMarket analysts are now looking toward 2027 as a potential pivot point. A shift in futures pricing dynamics could attract a new wave of institutional buyers who are currently sidelined by the prevailing cost-of-carry structure. \n\nUntil that pricing environment shifts, the divergence between BlackRock and its competitors remains the defining trend for ETF liquidity.",
+    "hasImage": true,
+    "eventFingerprint": "77b4a6c2625dcb28284e4201",
+    "timestamp": "2026-12-24T16:59:46.046Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2228,
+    "text": "The smart money is stop-loss hunting while the retail crowd is doom-scrolling.\n\nWhales have quietly scooped up 80,000 BTC in just a few days, signaling a firm pivot in accumulation patterns. \n\nThe math remains simple: reclaim $50,000 or the year-end recovery narrative stays on ice. Positions are being reloaded, but the trend line isn't confirmed yet.\n\n#Bitcoin",
+    "hasImage": true,
+    "eventFingerprint": "f7f75ee627ee67fbe2a4ba12",
+    "timestamp": "2026-12-24T16:59:46.922Z"
   }
 ]
