@@ -89543,5 +89543,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+    "link": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+    "summary": "In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/jezael-melgoza-alY6_OpdwRQ-unsplash-scaled-e1798100143244.jpg",
+    "publishedAt": "2026-12-24T08:25:11.000Z",
+    "collectedAt": "2026-12-24T09:48:41.914Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a077d209f47d1948b12b77a8",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-24T09:48:44.102Z",
+    "outcome": {
+      "event": {
+        "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+        "fingerprint": "a077d209f47d1948b12b77a8"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2219,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+    "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ES4410V5T0TB2Z1ESB86ZY/hi-south-korea-lifts-9-year-corporate-crypto-ban-what-the-policy-change-means-2.jpg",
+    "publishedAt": "2026-12-24T04:27:05.000Z",
+    "collectedAt": "2026-12-24T09:48:41.914Z",
+    "corroboratingSources": 1,
+    "fingerprint": "c08f317c895dd4e68263f6f0",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-24T09:48:45.202Z",
+    "outcome": {
+      "event": {
+        "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+        "fingerprint": "c08f317c895dd4e68263f6f0"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2220,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Is Your Altcoin on the List? Binance Tags 8 Tokens, Coinbase Lines Up 5 for a January Exit",
+    "link": "https://cryptopotato.com/is-your-altcoin-on-the-list-binance-tags-8-tokens-coinbase-lines-up-5-for-a-january-exit/",
+    "summary": "Athough Binance's Monitoring Tag isn't necessarily a delisting move, history shows that a removal is what usually follows.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2026/09/Binance_CB-15.jpg",
+    "publishedAt": "2026-12-24T08:11:52.000Z",
+    "collectedAt": "2026-12-24T09:48:41.914Z",
+    "corroboratingSources": 1,
+    "fingerprint": "45fa02d2140039f9870afc6e",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-24T09:48:46.745Z",
+    "outcome": {
+      "event": {
+        "title": "Is Your Altcoin on the List? Binance Tags 8 Tokens, Coinbase Lines Up 5 for a January Exit",
+        "fingerprint": "45fa02d2140039f9870afc6e"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2221,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Pepe Price Loses $0.000004. Could a Short Squeeze Win It Back?",
+    "link": "https://www.newsbtc.com/altcoin-news/pepe-price-whale-transfer-short-sellers/",
+    "summary": "The Pepe price lost $0.000004 after a 416 billion PEPE transfer. Short sellers are paying to stay in the trade, but longs took 75% of liquidations.",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/pepe-cover-b938ea90107f-750x422.jpg",
+    "publishedAt": "2026-12-24T09:18:50.000Z",
+    "collectedAt": "2026-12-24T09:48:41.914Z",
+    "corroboratingSources": 1,
+    "fingerprint": "077d1f55b0841d3e659a7355",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 5,
+    "processedAt": "2026-12-24T09:48:50.344Z",
+    "outcome": {
+      "event": {
+        "title": "Pepe Price Loses $0.000004. Could a Short Squeeze Win It Back?",
+        "fingerprint": "077d1f55b0841d3e659a7355"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2222,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+    "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJTDWS015EBRKM2T5WZGG3N/not-like-before-digital-currencies-debut-amid-covid-19.jpg",
+    "publishedAt": "2026-12-24T01:28:26.000Z",
+    "collectedAt": "2026-12-24T09:48:41.914Z",
+    "corroboratingSources": 1,
+    "fingerprint": "c16c8d165c719ccee48dd487",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-24T09:48:51.528Z",
+    "outcome": {
+      "event": {
+        "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+        "fingerprint": "c16c8d165c719ccee48dd487"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2223,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
