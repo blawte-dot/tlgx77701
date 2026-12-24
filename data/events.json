@@ -89338,5 +89338,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Drift hack lawsuit tests whether Circle had a legal duty to freeze stolen funds",
+    "link": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
+    "summary": "A federal judge kept Drift users’ suit alive and asked Massachusetts’ highest court when crypto firms may owe a duty to third parties.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/usdc-freeze-duty.webp",
+    "publishedAt": "2026-12-24T01:00:50.000Z",
+    "collectedAt": "2026-12-24T02:12:42.923Z",
+    "corroboratingSources": 1,
+    "fingerprint": "356c15577f27f2d9cc6a38c1",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-24T02:12:45.183Z",
+    "outcome": {
+      "event": {
+        "title": "Drift hack lawsuit tests whether Circle had a legal duty to freeze stolen funds",
+        "fingerprint": "356c15577f27f2d9cc6a38c1"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2214,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "US Senate Confirms Four SEC and CFTC Commissioners, Including Peirce&#8217;s Successor",
+    "link": "https://cryptopotato.com/us-senate-confirms-four-sec-and-cftc-commissioners-including-peirces-successor/",
+    "summary": "Johnson returns to federal markets regulation after leaving the CFTC in September 2025, when she said reforms she had proposed would matter if the agency gained oversight of digital asset markets.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2026/03/sec_cftc_cover.png",
+    "publishedAt": "2026-12-23T21:08:59.000Z",
+    "collectedAt": "2026-12-24T02:12:42.923Z",
+    "corroboratingSources": 1,
+    "fingerprint": "13f5766907a8b23bc64ce70e",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-24T02:12:46.595Z",
+    "outcome": {
+      "event": {
+        "title": "US Senate Confirms Four SEC and CFTC Commissioners, Including Peirce&#8217;s Successor",
+        "fingerprint": "13f5766907a8b23bc64ce70e"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2215,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "T. Rowe Price’s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
+    "link": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
+    "summary": "&#9654;Bitcoin Magazine\n\nT. Rowe Price’s Blue Macellari: Fed Pivot &amp; Quantum Upgrade Prime Bitcoin for a 2027 Rebound\nT.\nThis post T. Rowe Price’s Blue Macellari: Fed Pivot &amp; Quantum Upgrade Prime Bitcoin for a 2027 Rebound first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/4z4I7-gnggg/hqdefault.jpg",
+    "publishedAt": "2026-12-23T21:25:11.000Z",
+    "collectedAt": "2026-12-24T02:12:42.923Z",
+    "corroboratingSources": 1,
+    "fingerprint": "3aec5f2e3bc08ea139d8caae",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-24T02:12:47.851Z",
+    "outcome": {
+      "event": {
+        "title": "T. Rowe Price’s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
+        "fingerprint": "3aec5f2e3bc08ea139d8caae"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2216,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Drift Hack Suit Tests Circle’s Duty to Freeze USDC",
+    "link": "https://thedefiant.io/news/regulation/drift-hack-suit-tests-circle-s-duty-to-freeze-usdc",
+    "summary": "A federal judge kept both claims alive and asked Massachusetts’ highest court when a crypto firm may owe a duty of care to people who aren’t its customers.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/34350568493acf2a9c56e2661fdcb33c115866fc-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-24T01:14:35.000Z",
+    "collectedAt": "2026-12-24T02:12:42.924Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b9b8aa3d2e438181b8b5f1ee",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-24T02:12:49.192Z",
+    "outcome": {
+      "event": {
+        "title": "Drift Hack Suit Tests Circle’s Duty to Freeze USDC",
+        "fingerprint": "b9b8aa3d2e438181b8b5f1ee"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2217,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+    "link": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+    "summary": "From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews from the past year.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211501550-scaled.jpg",
+    "publishedAt": "2026-12-23T23:31:02.000Z",
+    "collectedAt": "2026-12-24T02:12:42.923Z",
+    "corroboratingSources": 1,
+    "fingerprint": "ad55e916362f376ed1e02a91",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-24T02:12:50.366Z",
+    "outcome": {
+      "event": {
+        "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+        "fingerprint": "ad55e916362f376ed1e02a91"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2218,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
