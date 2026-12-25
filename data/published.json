@@ -17027,5 +17027,45 @@
     "hasImage": true,
     "eventFingerprint": "a16805686092358720d08de3",
     "timestamp": "2026-12-25T09:51:55.301Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2244,
+    "text": "AI has moved from the defender’s bench to the attacker’s front line.\n\nSecurity researchers are flagging a critical shift in 2026: autonomous AI agents are now successfully identifying and exploiting vulnerabilities in real-world systems without human intervention.\n\nThe era of AI-assisted coding is being eclipsed by AI-driven offensive operations. Industry standard protocols are struggling to keep pace, as traditional firewalls and heuristic detections prove insufficient against machine-speed exploitation.\n\nFor infrastructure providers and crypto developers, this marks a fundamental change in threat modeling. The barrier to entry for sophisticated cyberattacks is dropping, turning automated vulnerability discovery into a new baseline reality for digital security.",
+    "hasImage": true,
+    "eventFingerprint": "c2b00e21273af5f66fc187d4",
+    "timestamp": "2026-12-25T17:01:30.569Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2245,
+    "text": "Digital gold is getting a software update.\n\nThe classic definition of a store of value—beating inflation—is no longer the finish line. In an era of AI-driven exploits and deep-fake volatility, protecting your wealth now requires staying ahead of the exploiters as much as the central banks.\n\nIf your assets can be wiped by a line of code or a sophisticated phishing attack, it’s not really a store of value. It’s a target. 🛡️",
+    "hasImage": true,
+    "eventFingerprint": "dd265b9549c60e3686bfea37",
+    "timestamp": "2026-12-25T17:01:31.433Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2246,
+    "text": "Is the ultimate hedge against sanctions actually a digital asset built to be borderless?\n\nSberbank is now offering Bitcoin and Ether trading to all clients via its app and web portal. \n\nThe catch: users are currently stuck in a walled garden. Transfers to external wallets aren't slated to arrive until early 2027. It’s a bank-grade crypto experience—meaning you get the volatility, but the institution keeps the keys.",
+    "hasImage": true,
+    "eventFingerprint": "681ae567f699e6195f69cb6b",
+    "timestamp": "2026-12-25T17:01:41.476Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2247,
+    "text": "The Federal Reserve turned 113 today, but the celebration is missing a guest of honor: the middle class.\n\nBitcoin Magazine’s Sean Hagan is marking the anniversary with a blunt assessment: the Fed has effectively dismantled the holiday economy. \n\nThe argument centers on the systematic erosion of purchasing power, framing the central bank's legacy as a long-term transfer of wealth rather than a tool for stability. \n\nAs inflation concerns persist, the critique highlights why a growing segment of the market continues to view decentralized assets as the only hedge against institutional monetary policy.",
+    "hasImage": true,
+    "eventFingerprint": "ed6e4f7225d65f397a53054e",
+    "timestamp": "2026-12-25T17:01:42.843Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2248,
+    "text": "Bitcoin’s security budget faces a math problem.\n\nAfter the next halving, Bitcoin needs a 98.5% price increase just to maintain the current dollar value of block rewards, assuming transaction fees remain stagnant in BTC terms. \n\nMichael Saylor and others often point to 2140 as the long-term test for fee-based security, but this data suggests the pressure on network revenue begins much sooner.\n\nIf transaction fees do not scale significantly to offset the halving, do you believe network security is better served by higher base-layer adoption or a reliance on Layer 2 solutions to drive volume?",
+    "hasImage": true,
+    "eventFingerprint": "97a1be7b60f273dcb4fa99ae",
+    "timestamp": "2026-12-25T17:01:43.949Z"
   }
 ]

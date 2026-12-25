@@ -90568,5 +90568,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Decrypt",
+    "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+    "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+    "summary": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/08/crime_hacker-gID_7.png",
+    "publishedAt": "2026-12-25T16:01:04.000Z",
+    "collectedAt": "2026-12-25T17:01:26.351Z",
+    "corroboratingSources": 1,
+    "fingerprint": "c2b00e21273af5f66fc187d4",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-25T17:01:30.588Z",
+    "outcome": {
+      "event": {
+        "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+        "fingerprint": "c2b00e21273af5f66fc187d4"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2244,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+    "link": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+    "summary": "Value no longer means just protecting private and public wealth and well-being from inflation, but also preserving privacy and ensuring security from cyber risks.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/bc65ca1d208b82fa90937e6e870123016585781c-4672x3096.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-25T15:00:00.000Z",
+    "collectedAt": "2026-12-25T17:01:26.350Z",
+    "corroboratingSources": 1,
+    "fingerprint": "dd265b9549c60e3686bfea37",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-25T17:01:31.465Z",
+    "outcome": {
+      "event": {
+        "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+        "fingerprint": "dd265b9549c60e3686bfea37"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2245,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+    "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+    "summary": "Customers can buy bitcoin and ether with rubles through Sberbank’s Android app and website, with transfers to outside wallets planned for early 2027.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/1eef11e7f11451bd533a2ba2fd9dbee825d513cf-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-25T12:30:00.000Z",
+    "collectedAt": "2026-12-25T17:01:26.350Z",
+    "corroboratingSources": 1,
+    "fingerprint": "681ae567f699e6195f69cb6b",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-25T17:01:41.504Z",
+    "outcome": {
+      "event": {
+        "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+        "fingerprint": "681ae567f699e6195f69cb6b"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2246,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Bitcoin: The Fed Stole Christmas",
+    "link": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+    "summary": "&#9654;Bitcoin Magazine\n\nBitcoin: The Fed Stole Christmas\nBMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas.\nThis post Bitcoin: The Fed Stole Christmas first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/HZxDYo7v8Co/hqdefault.jpg",
+    "publishedAt": "2026-12-25T14:00:05.000Z",
+    "collectedAt": "2026-12-25T17:01:26.351Z",
+    "corroboratingSources": 1,
+    "fingerprint": "ed6e4f7225d65f397a53054e",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-25T17:01:42.862Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin: The Fed Stole Christmas",
+        "fingerprint": "ed6e4f7225d65f397a53054e"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2247,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
+    "link": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/",
+    "summary": "At Dec. 24 fee levels, bitcoin would have to rise 98.5% to keep gross dollars per block steady after the next halving if fees stay flat in BTC.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-miner-subsidy-gap.webp",
+    "publishedAt": "2026-12-25T13:30:13.000Z",
+    "collectedAt": "2026-12-25T17:01:26.351Z",
+    "corroboratingSources": 1,
+    "fingerprint": "97a1be7b60f273dcb4fa99ae",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-25T17:01:43.966Z",
+    "outcome": {
+      "event": {
+        "title": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
+        "fingerprint": "97a1be7b60f273dcb4fa99ae"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2248,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
