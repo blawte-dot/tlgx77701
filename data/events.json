@@ -90158,5 +90158,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "6 of the biggest crypto security questions this year",
+    "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W0QDTN1QHQPDM9HFNBKK8T/hi-quadrigacx-ceo-died-what-next.jpg",
+    "publishedAt": "2026-12-25T01:49:00.000Z",
+    "collectedAt": "2026-12-25T02:08:15.803Z",
+    "corroboratingSources": 1,
+    "fingerprint": "905a3b843f9aefbce573ded4",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-25T02:08:21.973Z",
+    "outcome": {
+      "event": {
+        "title": "6 of the biggest crypto security questions this year",
+        "fingerprint": "905a3b843f9aefbce573ded4"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2234,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
+    "link": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
+    "summary": "&#9654;Bitcoin Magazine\n\nShawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027\nSALT Lending co-founder and CEO Shawn Owen shares his 2027 outlook for Bitcoin investors after a volatile year.\nThis post Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027 first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/pBN2IZFYA_w/hqdefault.jpg",
+    "publishedAt": "2026-12-24T17:30:07.000Z",
+    "collectedAt": "2026-12-25T02:08:15.803Z",
+    "corroboratingSources": 1,
+    "fingerprint": "28d803f182c8a142a3147744",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-25T02:08:23.587Z",
+    "outcome": {
+      "event": {
+        "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
+        "fingerprint": "28d803f182c8a142a3147744"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2235,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "XRP Community Reacts to Evernode Hack Shutdown, Ripple’s Schwartz Calls It ‘a Punch in the Gut’",
+    "link": "https://u.today/xrp-community-reacts-to-evernode-hack-shutdown-ripples-schwartz-calls-it-a-punch-in-the-gut",
+    "summary": "After hackers drained 2.68 million EVR tokens, Ripple CTO Emeritus David Schwartz offered support as XRP-linked Evernode plans a full network reset.",
+    "image": null,
+    "publishedAt": "2026-12-24T11:19:10.000Z",
+    "collectedAt": "2026-12-25T02:08:15.803Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a9fa9e78a21d6dc2d83d037f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-25T02:08:26.223Z",
+    "outcome": {
+      "event": {
+        "title": "XRP Community Reacts to Evernode Hack Shutdown, Ripple’s Schwartz Calls It ‘a Punch in the Gut’",
+        "fingerprint": "a9fa9e78a21d6dc2d83d037f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2236,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "AMBCrypto",
+    "title": "Why Crypto Payment Rails Are Now a Compliance Question for High-Risk Industries",
+    "link": "https://ambcrypto.com/why-crypto-payment-rails-are-now-a-compliance-question-for-high-risk-industries/",
+    "summary": "For years, the pitch for crypto payments in high-risk sectors was simple: faster settlement, lower fees, fewer banks saying no. In 2026, that pitch has a second half that nobody can skip. Global anti-money-laundering standards now reach deep into virtual-asset transfers, and any business that accepts crypto must show regulators exactly who sent the money,Continue reading \"Why Crypto Payment Rails Are Now a Compliance Question for High-Risk Industries\"",
+    "image": null,
+    "publishedAt": "2026-12-24T13:25:46.000Z",
+    "collectedAt": "2026-12-25T02:08:15.803Z",
+    "corroboratingSources": 1,
+    "fingerprint": "50d6a8a2da4709d4f65e19a4",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-25T02:08:27.228Z",
+    "outcome": {
+      "event": {
+        "title": "Why Crypto Payment Rails Are Now a Compliance Question for High-Risk Industries",
+        "fingerprint": "50d6a8a2da4709d4f65e19a4"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2237,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Dutch Court Bans Sales of Certain Meta AI Glasses",
+    "link": "https://thedefiant.io/frontier/ai/dutch-court-bans-sales-of-certain-meta-ai-glasses",
+    "summary": "The interim order covers some models made with Ray-Ban and Oakley. The judge found that the glasses could record bystanders without adequately warning them.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/821fed3f4c2c7db98982eca36e5bf9450e3fbff8-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-24T12:10:34.000Z",
+    "collectedAt": "2026-12-25T02:08:15.803Z",
+    "corroboratingSources": 1,
+    "fingerprint": "d64b368caa739414e6f0fd81",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-25T02:08:29.457Z",
+    "outcome": {
+      "event": {
+        "title": "Dutch Court Bans Sales of Certain Meta AI Glasses",
+        "fingerprint": "d64b368caa739414e6f0fd81"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2238,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
