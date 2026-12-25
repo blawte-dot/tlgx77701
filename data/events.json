@@ -90363,5 +90363,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+    "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAP3Z9W7FS7T4A4FZFNJ764M/analysis-analytic-xmas-tree-present-happy-new-year.jpg",
+    "publishedAt": "2026-12-25T08:44:07.000Z",
+    "collectedAt": "2026-12-25T09:51:29.551Z",
+    "corroboratingSources": 1,
+    "fingerprint": "04c178ae50cfadfaf57a7a9e",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-25T09:51:31.728Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+        "fingerprint": "04c178ae50cfadfaf57a7a9e"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2239,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Gemini Completes Major Security Migration Amid Growing Quantum Fears",
+    "link": "https://u.today/gemini-completes-major-security-migration-amid-growing-quantum-fears",
+    "summary": "Cryptocurrency exchange Gemini has completed a major security migration ahead of schedule, shielding 99.87% of its UTXO-based assets from public key exposure amid growing quantum computing fears.",
+    "image": null,
+    "publishedAt": "2026-12-25T08:07:39.000Z",
+    "collectedAt": "2026-12-25T09:51:29.551Z",
+    "corroboratingSources": 1,
+    "fingerprint": "9bca5347f5570a2fe7c2ab37",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-25T09:51:51.431Z",
+    "outcome": {
+      "event": {
+        "title": "Gemini Completes Major Security Migration Amid Growing Quantum Fears",
+        "fingerprint": "9bca5347f5570a2fe7c2ab37"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2240,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Bitcoin ETFs Pull In $281.7 Million. Ethereum ETFs Win the Week",
+    "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-christmas-eve-inflows/",
+    "summary": "Bitcoin funds needed $274.1 million just to break even for the week. A single Grayscale fund gave Ethereum ETFs a $9.2 million lead.",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-ethereum-christmas-etfs-61784d019d0c-750x422.jpg",
+    "publishedAt": "2026-12-25T06:11:02.000Z",
+    "collectedAt": "2026-12-25T09:51:29.551Z",
+    "corroboratingSources": 1,
+    "fingerprint": "8a7513b97e78a612d35cdab6",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-25T09:51:52.695Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin ETFs Pull In $281.7 Million. Ethereum ETFs Win the Week",
+        "fingerprint": "8a7513b97e78a612d35cdab6"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2241,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "21Shares and ProShares to Close Eight US Crypto ETFs",
+    "link": "https://thedefiant.io/converge/tradfi-and-fintech/21shares-and-proshares-to-close-eight-us-crypto-etfs",
+    "summary": "Trading in the affected crypto funds is expected to end Jan. 4 or Jan. 5, depending on the issuer. Investors who hold through liquidation will receive cash.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/222931a8d040ef8905cc4d85b1e11a159c25d8ae-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-24T11:47:04.000Z",
+    "collectedAt": "2026-12-25T09:51:29.551Z",
+    "corroboratingSources": 1,
+    "fingerprint": "9dd7df77d4a36617a31545ca",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-25T09:51:54.095Z",
+    "outcome": {
+      "event": {
+        "title": "21Shares and ProShares to Close Eight US Crypto ETFs",
+        "fingerprint": "9dd7df77d4a36617a31545ca"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2242,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Bank of Japan Weighs Two Paths to Blockchain Settlement",
+    "link": "https://thedefiant.io/converge/infrastructure/bank-of-japan-weighs-two-paths-to-blockchain-settlement",
+    "summary": "The central bank used simulated money to test payments tied to cross-border stock transfers and domestic asset transfers.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/5a8783f0c78f746901dcb1a83acbeef104fbea57-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-24T11:34:53.000Z",
+    "collectedAt": "2026-12-25T09:51:29.551Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a16805686092358720d08de3",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-25T09:51:55.505Z",
+    "outcome": {
+      "event": {
+        "title": "Bank of Japan Weighs Two Paths to Blockchain Settlement",
+        "fingerprint": "a16805686092358720d08de3"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2243,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

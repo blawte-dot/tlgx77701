@@ -16987,5 +16987,45 @@
     "hasImage": true,
     "eventFingerprint": "d64b368caa739414e6f0fd81",
     "timestamp": "2026-12-25T02:08:29.445Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2239,
+    "text": "Bitcoin ETF flows are showing signs of exhaustion.\n\nUS spot Bitcoin ETFs recorded a net inflow of $282 million on Christmas Eve, a late-week recovery that narrowly offset a combined $294 million in outflows seen earlier in the session.\n\nWhile the net weekly balance finished positive at $7.6 million, the underlying data highlights significant volatility in institutional appetite. Market participants should note that Monday and Tuesday liquidations nearly erased the week’s gains before the holiday turnaround.\n\nInstitutional demand remains reactive to short-term price action, signaling that current inflows lack a consistent, long-term trend.",
+    "hasImage": true,
+    "eventFingerprint": "04c178ae50cfadfaf57a7a9e",
+    "timestamp": "2026-12-25T09:51:31.711Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2240,
+    "text": "Is your crypto stash ready for the quantum era?\n\nGemini has officially wrapped up a major security migration, securing 99.87% of its UTXO-based assets against potential public key exposure. \n\nThe exchange finished the upgrade ahead of schedule, preemptively addressing growing industry concerns regarding the future threat of quantum computing. \n\nThis move specifically targets the vulnerability of legacy addresses, hardening the platform's infrastructure against advanced decryption risks. 🛡️",
+    "hasImage": true,
+    "eventFingerprint": "9bca5347f5570a2fe7c2ab37",
+    "timestamp": "2026-12-25T09:51:51.409Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2241,
+    "text": "Institutional capital flows for spot crypto ETFs hit a narrow margin of error this week.\n\nBitcoin ETFs saw $281.7 million in total inflows, barely outpacing the $274.1 million required to offset outflows and break even. The net surplus remains thin despite heavy marketing efforts.\n\nEthereum ETFs outperformed on a relative basis, securing a $9.2 million lead over Bitcoin funds. This discrepancy was largely driven by activity within a single Grayscale vehicle rather than broad-based institutional accumulation.\n\nThe data suggests institutional appetite is currently cooling, leaving price action increasingly dependent on retail sentiment and broader macroeconomic liquidity.",
+    "hasImage": true,
+    "eventFingerprint": "8a7513b97e78a612d35cdab6",
+    "timestamp": "2026-12-25T09:51:52.676Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2242,
+    "text": "Eight crypto ETFs are heading for the exit.\n\n21Shares and ProShares have announced plans to shutter a combined eight crypto-linked funds. Trading for these products is slated to conclude on January 4 or January 5, depending on the specific issuer.\n\nInvestors who continue to hold shares through the liquidation date will receive a cash distribution representing the net asset value of their holdings. \n\nIf you hold exposure to these specific tickers, monitor your brokerage account for final settlement notices and liquidation timelines.",
+    "hasImage": true,
+    "eventFingerprint": "9dd7df77d4a36617a31545ca",
+    "timestamp": "2026-12-25T09:51:54.080Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2243,
+    "text": "Central banks are finally formalizing their interest in blockchain settlement.\n\nThe Bank of Japan just wrapped a series of simulations testing the feasibility of using distributed ledgers for both domestic asset transfers and cross-border stock settlements. By moving simulated money through these rails, the BoJ is signaling that efficiency in institutional plumbing is now a core technical priority.\n\nThis shift suggests that tokenized assets aren't just a retail trend, but an infrastructure upgrade for global finance.\n\nDo you believe major central banks will opt for private, permissioned ledgers to maintain total control, or will we see them eventually integrate with public chains to benefit from network effects?",
+    "hasImage": true,
+    "eventFingerprint": "a16805686092358720d08de3",
+    "timestamp": "2026-12-25T09:51:55.301Z"
   }
 ]
