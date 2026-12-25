@@ -17067,5 +17067,45 @@
     "hasImage": true,
     "eventFingerprint": "97a1be7b60f273dcb4fa99ae",
     "timestamp": "2026-12-25T17:01:43.949Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2249,
+    "text": "Lido validator infrastructure is facing a significant security disruption.\n\nOperator Launchnodes is exiting the Ethereum staking ecosystem following a breach of their systems. Onchain data suggests the impact is substantial, with validators holding approximately $289 million in Ether ceasing operations two days prior to Lido’s public disclosure.\n\nThe protocol has confirmed the incident and is working through the validator exit process. No further details on the nature of the breach have been provided at this time.",
+    "hasImage": true,
+    "eventFingerprint": "d08ddaf0df5cfa132949aef7",
+    "timestamp": "2026-12-25T22:27:32.104Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2250,
+    "text": "2026 was a year of institutional reckoning and unprecedented security failure.\n\nWith a $6.3 billion Binance hack defining the security landscape and persistent BTC sell pressure from the Strategy liquidation, the industry has shifted significantly from the optimism of previous cycles. \n\nWe are looking back at the 12 events that reshaped the market this year. \n\nWhich of these stories do you believe left the most lasting scar on crypto’s path toward mainstream adoption?",
+    "hasImage": true,
+    "eventFingerprint": "4834038f7cd54ebf8425e99c",
+    "timestamp": "2026-12-25T22:27:33.139Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2251,
+    "text": "Stablecoin business models face a looming regulatory bottleneck.\n\nThe Office of the Comptroller of the Currency (OCC) is re-evaluating capital requirements that threaten the viability of B2B stablecoin issuance.\n\nCurrent rules, slated for a January rollout, force supervised issuers to hold enough cash to cover a full year of operating expenses. For companies that issue tokens on behalf of third-party businesses, these liquidity demands could render the underlying business model structurally unprofitable.\n\nThe shift signals a tightening grip on the infrastructure layer of the stablecoin market. Firms unable to absorb these overhead costs may be forced to exit the space or pivot their operations ahead of the Q1 deadline.",
+    "hasImage": true,
+    "eventFingerprint": "9ec2423060469c41ea03317c",
+    "timestamp": "2026-12-25T22:28:27.518Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2252,
+    "text": "The \"crypto ETF revolution\" is hitting a harsh reality check.\n\n21Shares and ProShares are shuttering 17 crypto ETFs, effectively cleaning house as investor apathy sets in. The math is simple: nearly two-thirds of these funds pull in less than $300,000 in annual fees.\n\nTurns out, launching a niche product for every possible crypto narrative isn't the gold mine Wall Street promised. When the volume doesn't follow the ticker, the exit door is the only logical move.\n\n#Crypto",
+    "hasImage": true,
+    "eventFingerprint": "0d44f695ef07811980f1f32a",
+    "timestamp": "2026-12-25T22:28:29.183Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2253,
+    "text": "Is the distinction between protocol-level breaches and user-end security enough to keep your assets safe?\n\nWalletConnect has confirmed a security incident involving their infrastructure, though they maintain that private keys and recovery phrases remain untouched as they are never stored on their servers. \n\nWhile the protocol insists the risk is contained, this incident highlights the growing attack surface for Web3 connectivity tools. Does this breach change your approach to how often you revoke wallet permissions, or do you view this as a manageable risk of the current infrastructure?\n\n#WalletConnect",
+    "hasImage": true,
+    "eventFingerprint": "fa19fd2ebb1eca55819526e7",
+    "timestamp": "2026-12-25T22:28:30.175Z"
   }
 ]

@@ -90773,5 +90773,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+    "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg",
+    "publishedAt": "2026-12-25T21:50:46.000Z",
+    "collectedAt": "2026-12-25T22:27:29.802Z",
+    "corroboratingSources": 1,
+    "fingerprint": "d08ddaf0df5cfa132949aef7",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-25T22:27:32.119Z",
+    "outcome": {
+      "event": {
+        "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+        "fingerprint": "d08ddaf0df5cfa132949aef7"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2249,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+    "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+    "summary": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2306838520-scaled-e1795776928117.jpg",
+    "publishedAt": "2026-12-25T19:01:02.000Z",
+    "collectedAt": "2026-12-25T22:27:29.802Z",
+    "corroboratingSources": 1,
+    "fingerprint": "4834038f7cd54ebf8425e99c",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-25T22:27:33.152Z",
+    "outcome": {
+      "event": {
+        "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+        "fingerprint": "4834038f7cd54ebf8425e99c"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2250,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "US regulator rethinks stablecoin rule that could make some business models financially unviable",
+    "link": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/",
+    "summary": "The Office of the Comptroller of the Currency (OCC) is reconsidering a rule that could make it considerably more expensive for companies to issue stablecoins on behalf of other businesses. Under regulations scheduled to take effect in January, issuers supervised by the US banking regulator must set aside enough money to cover a year&#039;s expenses.…\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/stablecoin-hidden-buffer-iceberg.webp",
+    "publishedAt": "2026-12-25T12:30:46.000Z",
+    "collectedAt": "2026-12-25T22:27:29.802Z",
+    "corroboratingSources": 1,
+    "fingerprint": "9ec2423060469c41ea03317c",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-25T22:28:27.537Z",
+    "outcome": {
+      "event": {
+        "title": "US regulator rethinks stablecoin rule that could make some business models financially unviable",
+        "fingerprint": "9ec2423060469c41ea03317c"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2251,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "AMBCrypto",
+    "title": "21Shares and ProShares are closing 17 crypto ETFs &#8211; Because most don&#8217;t make money",
+    "link": "https://ambcrypto.com/21shares-and-proshares-are-closing-17-crypto-etfs-because-most-dont-make-money/",
+    "summary": "Nearly two-thirds of U.S. crypto ETFs generate less than $300K in annual fees.",
+    "image": null,
+    "publishedAt": "2026-12-25T15:00:25.000Z",
+    "collectedAt": "2026-12-25T22:27:29.802Z",
+    "corroboratingSources": 1,
+    "fingerprint": "0d44f695ef07811980f1f32a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-25T22:28:29.197Z",
+    "outcome": {
+      "event": {
+        "title": "21Shares and ProShares are closing 17 crypto ETFs &#8211; Because most don&#8217;t make money",
+        "fingerprint": "0d44f695ef07811980f1f32a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2252,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "WalletConnect Suffers Security Breach: What Happened and Should Users Be Worried?",
+    "link": "https://cryptopotato.com/walletconnect-suffers-security-breach-what-happened-and-should-users-be-worried/",
+    "summary": "Despite the breach, WalletConnect asserted that users' private keys and recovery phrases remain outside its systems and have not been compromised.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2023/09/Exploit_hack.jpg",
+    "publishedAt": "2026-12-25T21:40:51.000Z",
+    "collectedAt": "2026-12-25T22:27:29.802Z",
+    "corroboratingSources": 1,
+    "fingerprint": "fa19fd2ebb1eca55819526e7",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 5,
+    "processedAt": "2026-12-25T22:28:30.187Z",
+    "outcome": {
+      "event": {
+        "title": "WalletConnect Suffers Security Breach: What Happened and Should Users Be Worried?",
+        "fingerprint": "fa19fd2ebb1eca55819526e7"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2253,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
