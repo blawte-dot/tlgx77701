@@ -15038,5 +15038,40 @@
     "hasImage": true,
     "eventFingerprint": "fd0f4df1f15c10ceb4e6c6d8",
     "timestamp": "2026-12-26T09:24:28.284Z"
+  },
+  {
+    "messageId": 2264,
+    "text": "Institutional interest in XRP is showing signs of life once again.\n\nAfter two consecutive weeks of net outflows, XRP-based investment products have flipped back into positive territory. The rebound follows a late-year surge that caught many market observers off guard.\n\nData from the past week indicates renewed capital participation as investors re-evaluate positions following the recent volatility. While the broader market remains sensitive to macroeconomic shifts, the turnaround in fund flows suggests a stabilization of sentiment toward the asset.\n\nWhether this marks the beginning of a sustained trend or a localized recovery remains to be seen. For now, the data confirms that the \"Santa rally\" momentum has successfully pulled institutional liquidity back into the ecosystem.",
+    "hasImage": true,
+    "eventFingerprint": "40fbac054e4ae2604dc392b0",
+    "timestamp": "2026-12-26T16:00:09.401Z"
+  },
+  {
+    "messageId": 2265,
+    "text": "121,892 ETH moved into staking by a single entity as the BTC-to-ETH rotation intensifies.\n\nOn-chain data confirms a mystery whale has aggressively reallocated capital from Bitcoin into Ethereum over the past several weeks. The scale of this move suggests a high-conviction bet on the network's yield and long-term liquidity.\n\nWhile the identity behind the wallet remains unconfirmed, the sheer volume of this shift is significant for current market sentiment. Monitor exchange outflows closely as this rotation continues to impact short-term liquidity profiles.",
+    "hasImage": true,
+    "eventFingerprint": "1d45d011c97f44f7115f5c91",
+    "timestamp": "2026-12-26T16:00:13.512Z"
+  },
+  {
+    "messageId": 2266,
+    "text": "Institutional giants are effectively cornering the Bitcoin ETF market. \n\nBlackRock now commands nearly 90% of all capital flowing into these products overnight. While this signals massive institutional adoption, it also concentrates significant influence within a single traditional finance gatekeeper.\n\nDoes this level of dominance strengthen Bitcoin’s legitimacy as a global asset, or does it risk centralizing the very thing designed to be decentralized?",
+    "hasImage": true,
+    "eventFingerprint": "d190e1c2bce1ac88d4bc2a59",
+    "timestamp": "2026-12-26T16:00:21.025Z"
+  },
+  {
+    "messageId": 2267,
+    "text": "Bitcoin’s inability to reclaim the $50,000 level is a test of market conviction rather than a technical failure.\n\nBuyers successfully absorbed significant sell pressure on Binance over the weekend, yet the asset fell just $93 short of that psychological threshold. With mid-sized whales currently holding positions down only 2%, the lack of a major capitulation suggests the market is waiting for a clearer macro signal before the next leg.\n\nIs this $93 miss a sign of exhaustion in the current rally, or simply a necessary consolidation before a renewed attempt at $50k?",
+    "hasImage": true,
+    "eventFingerprint": "cc6de748ee76e7774d129f2f",
+    "timestamp": "2026-12-26T16:00:22.056Z"
+  },
+  {
+    "messageId": 2268,
+    "text": "Institutional demand for Bitcoin ETFs is narrowing, but the structure of that buying suggests a looming volatility trap.\n\nBlackRock and Fidelity captured nearly all of Thursday’s net inflows, while the other nine funds in the cohort recorded zero movement. This concentration of capital at the top stands in direct opposition to record-high short interest currently hanging over IBIT.\n\nWe are seeing a clear divergence: massive institutional appetite for spot accumulation against a highly hedged derivatives market.\n\nAre these inflows a sign of institutional conviction, or are we looking at a sophisticated trap designed to squeeze short positions before a deeper correction?\n\n#Bitcoin",
+    "hasImage": true,
+    "eventFingerprint": "d530262de9f1709ac90298c0",
+    "timestamp": "2026-12-26T16:00:23.051Z"
   }
 ]

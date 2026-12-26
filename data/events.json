@@ -91388,5 +91388,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "XRP ETFs Rebound in Weekly Flows Following Explosive Santa Rally",
+    "link": "https://u.today/xrp-etfs-rebound-in-weekly-flows-following-explosive-santa-rally",
+    "summary": "XRP ETFs are seeing renewed participation from investors after closing last week on a positive note, following two consecutive weeks of steady outflows.",
+    "image": null,
+    "publishedAt": "2026-12-26T11:08:39.000Z",
+    "collectedAt": "2026-12-26T16:00:03.989Z",
+    "corroboratingSources": 1,
+    "fingerprint": "40fbac054e4ae2604dc392b0",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-26T16:00:09.429Z",
+    "outcome": {
+      "event": {
+        "title": "XRP ETFs Rebound in Weekly Flows Following Explosive Santa Rally",
+        "fingerprint": "40fbac054e4ae2604dc392b0"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2264,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Massive BTC-to-ETH Rotation Continues as Mystery Whale Stakes 121,892 ETH",
+    "link": "https://cryptopotato.com/massive-btc-to-eth-rotation-continues-as-mystery-whale-stakes-121892-eth/",
+    "summary": "The so-called \"BTC to ETH Whale\" has become extremely active in recent weeks. Here's how much they swapped and staked.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2026/06/BTCorETH_CB.jpg",
+    "publishedAt": "2026-12-26T14:33:05.000Z",
+    "collectedAt": "2026-12-26T16:00:03.989Z",
+    "corroboratingSources": 1,
+    "fingerprint": "1d45d011c97f44f7115f5c91",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-26T16:00:13.536Z",
+    "outcome": {
+      "event": {
+        "title": "Massive BTC-to-ETH Rotation Continues as Mystery Whale Stakes 121,892 ETH",
+        "fingerprint": "1d45d011c97f44f7115f5c91"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2265,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
+    "link": "https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/",
+    "summary": "Although Bitcoin trades 24 hours a day on crypto exchanges, US stock-market funds that hold Bitcoin used to close at the end of the day. Spot Bitcoin exchange-traded funds, or ETFs, hold actual Bitcoin in custody so investors can buy and sell price exposure through ordinary stock accounts. Earlier in December, major US stock exchanges…\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/night-market-spotlights.webp",
+    "publishedAt": "2026-12-26T10:45:38.000Z",
+    "collectedAt": "2026-12-26T16:00:03.989Z",
+    "corroboratingSources": 1,
+    "fingerprint": "d190e1c2bce1ac88d4bc2a59",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-26T16:00:21.054Z",
+    "outcome": {
+      "event": {
+        "title": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
+        "fingerprint": "d190e1c2bce1ac88d4bc2a59"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2266,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Mid Sized Bitcoin Whales Are Down Just 2%. BTC Misses a $50K Close by $93",
+    "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-whales-paper-losses-50000/",
+    "summary": "Bitcoin missed a $50,000 close by $93. On Saturday, buyers absorbed a wave of selling on Binance.",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-whales-break-even-44db856786c1-750x422.jpg",
+    "publishedAt": "2026-12-26T15:36:52.000Z",
+    "collectedAt": "2026-12-26T16:00:03.989Z",
+    "corroboratingSources": 1,
+    "fingerprint": "cc6de748ee76e7774d129f2f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 5,
+    "processedAt": "2026-12-26T16:00:22.081Z",
+    "outcome": {
+      "event": {
+        "title": "Mid Sized Bitcoin Whales Are Down Just 2%. BTC Misses a $50K Close by $93",
+        "fingerprint": "cc6de748ee76e7774d129f2f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2267,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT",
+    "link": "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/",
+    "summary": "BlackRock and Fidelity took in almost all of Thursday’s inflows as nine other funds reported zero net flows.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-etf-christmas-inflows.webp",
+    "publishedAt": "2026-12-26T12:00:31.000Z",
+    "collectedAt": "2026-12-26T16:00:03.989Z",
+    "corroboratingSources": 1,
+    "fingerprint": "d530262de9f1709ac90298c0",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-26T16:00:23.077Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT",
+        "fingerprint": "d530262de9f1709ac90298c0"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2268,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
