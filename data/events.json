@@ -91183,5 +91183,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+    "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png",
+    "publishedAt": "2026-12-25T13:31:41.000Z",
+    "collectedAt": "2026-12-26T09:24:09.466Z",
+    "corroboratingSources": 1,
+    "fingerprint": "eba74a5dee01c7da99805c94",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-26T09:24:11.126Z",
+    "outcome": {
+      "event": {
+        "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+        "fingerprint": "eba74a5dee01c7da99805c94"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2259,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
+    "link": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+    "summary": "The exchange said customer funds were unaffected and it was working to recover the money.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-christmas-ornament.webp",
+    "publishedAt": "2026-12-25T19:00:16.000Z",
+    "collectedAt": "2026-12-26T09:24:09.466Z",
+    "corroboratingSources": 1,
+    "fingerprint": "d7e122b0fa0a13efd94f1bc5",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-26T09:24:17.374Z",
+    "outcome": {
+      "event": {
+        "title": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
+        "fingerprint": "d7e122b0fa0a13efd94f1bc5"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2260,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Crypto won the White House but its biggest political battle is moving to Congress",
+    "link": "https://cryptoslate.com/crypto-political-battles-white-house-congress/",
+    "summary": "One of the strangest things about American politics is that the future of a multitrillion-dollar crypto industry could depend on a committee that, believe it or not, spends a lot of its time discussing soybeans. The Senate Agriculture Committee, which handles everything from crop insurance to school lunches, oversees the federal agency the crypto industry…\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/crypto-congress-committee-microphone.webp",
+    "publishedAt": "2026-12-25T16:30:37.000Z",
+    "collectedAt": "2026-12-26T09:24:09.466Z",
+    "corroboratingSources": 1,
+    "fingerprint": "d61ea7b64f5a71bfd7728491",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-26T09:24:19.091Z",
+    "outcome": {
+      "event": {
+        "title": "Crypto won the White House but its biggest political battle is moving to Congress",
+        "fingerprint": "d61ea7b64f5a71bfd7728491"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2261,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Pi Network Launches 20 Million PI Rewards Initiative: Here&#8217;s How Pioneers Can Earn Free Tokens",
+    "link": "https://cryptopotato.com/pi-network-launches-20-million-pi-rewards-initiative-heres-how-pioneers-can-earn-free-tokens/",
+    "summary": "The new rewards feature will pay eligible Pioneers for inviting friends to use ecosystem applications, with both parties receiving free token.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2026/04/PI_CB-11.jpg",
+    "publishedAt": "2026-12-26T09:13:02.000Z",
+    "collectedAt": "2026-12-26T09:24:09.466Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f7af946032f5ee7f0fbd214b",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-26T09:24:27.155Z",
+    "outcome": {
+      "event": {
+        "title": "Pi Network Launches 20 Million PI Rewards Initiative: Here&#8217;s How Pioneers Can Earn Free Tokens",
+        "fingerprint": "f7af946032f5ee7f0fbd214b"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2262,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap",
+    "link": "https://cryptopotato.com/bitcoins-christmas-comeback-coinbase-security-breach-xrps-quantum-push-weekly-recap/",
+    "summary": "The Bitcoin quantum threat also eased over the past week after Anthropic published cryptography notes for its network.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2024/12/market_update_cover_new.jpg",
+    "publishedAt": "2026-12-25T16:23:00.000Z",
+    "collectedAt": "2026-12-26T09:24:09.466Z",
+    "corroboratingSources": 1,
+    "fingerprint": "fd0f4df1f15c10ceb4e6c6d8",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-26T09:24:28.308Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap",
+        "fingerprint": "fd0f4df1f15c10ceb4e6c6d8"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2263,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

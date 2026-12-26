@@ -17147,5 +17147,45 @@
     "hasImage": true,
     "eventFingerprint": "e1da5b242f1700ac3a1cce30",
     "timestamp": "2026-12-26T02:44:20.799Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2259,
+    "text": "The Grinch finally tried his hand at corporate treasury management.\n\nCoinbase confirmed an exploit occurred on Christmas, resulting in the theft of corporate funds due to a deposit processing bug.\n\nThe exchange maintains that no customer accounts or internal systems were compromised. It appears the loss was limited to the company’s own balance sheet—a very expensive lesson in bug bounties.",
+    "hasImage": true,
+    "eventFingerprint": "eba74a5dee01c7da99805c94",
+    "timestamp": "2026-12-26T09:24:11.112Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2260,
+    "text": "Is your Christmas bonus still in the vault?\n\nCoinbase confirmed an $85 million exploit hit the exchange on December 25. While the company maintains that retail customer funds remain untouched, the optics of a nine-figure breach during the holiday window are stinging.\n\nTotal crypto thefts for 2026 are now tracking toward the $9 billion mark. Even the most institutionalized players are finding that security remains the industry's most expensive overhead.",
+    "hasImage": true,
+    "eventFingerprint": "d7e122b0fa0a13efd94f1bc5",
+    "timestamp": "2026-12-26T09:24:17.362Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2261,
+    "text": "The future of crypto regulation is moving from the White House to the produce aisle.\n\nWhile the executive branch’s stance on digital assets has shifted, the industry’s most consequential battleground remains the Senate Agriculture Committee. \n\nThis committee, primarily tasked with overseeing crop insurance and commodities like soybeans, holds jurisdiction over the Commodity Futures Trading Commission (CFTC). Because the CFTC is a primary regulator for crypto markets, the committee’s influence over federal policy is profound.\n\nAs legislative debates intensify, the sector’s regulatory framework is now deeply tied to the agenda of a body traditionally focused on American farming. Investors and stakeholders are shifting their attention to this committee, as it will likely determine the legislative path forward for digital asset oversight in the new term.",
+    "hasImage": true,
+    "eventFingerprint": "d61ea7b64f5a71bfd7728491",
+    "timestamp": "2026-12-26T09:24:19.079Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2262,
+    "text": "Pi Network is turning its referral program into an active ecosystem incentive.\n\nThe project just launched a rewards initiative offering PI tokens to users who invite friends to engage with specific ecosystem applications. Both the referrer and the new user receive rewards upon participation.\n\nThis shift marks a clear move toward prioritizing active on-chain usage over passive mining.\n\nDoes this focus on ecosystem integration signal a genuine maturation of the network, or is it simply a temporary method to boost stagnant activity metrics?",
+    "hasImage": true,
+    "eventFingerprint": "f7af946032f5ee7f0fbd214b",
+    "timestamp": "2026-12-26T09:24:27.137Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2263,
+    "text": "Bitcoin’s late-year momentum is reclaiming the spotlight as market volatility begins to settle.\n\nBTC has staged a notable recovery over the holiday period, stabilizing after recent turbulence. \n\nSecurity concerns surfaced this week following a Coinbase breach, serving as a reminder of the industry’s ongoing battle with data integrity. \n\nElsewhere, XRP is leaning into quantum-resistant narratives, while Bitcoin’s own exposure to quantum threats appears to have eased. Anthropic’s recent publication of cryptography notes suggests a strengthened roadmap for network security against emerging computational risks.",
+    "hasImage": true,
+    "eventFingerprint": "fd0f4df1f15c10ceb4e6c6d8",
+    "timestamp": "2026-12-26T09:24:28.295Z"
   }
 ]
