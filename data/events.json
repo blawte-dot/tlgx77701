@@ -90978,5 +90978,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+    "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+    "summary": "Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyotomi Onsen, a hot-spring resort in northern Hokkaido.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/45bd70524d61b09f3e29c0a4638fa8c78bc20f99-2400x1600.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-26T02:00:00.000Z",
+    "collectedAt": "2026-12-26T02:44:14.592Z",
+    "corroboratingSources": 1,
+    "fingerprint": "2edbf53892fff3b2d45678ab",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 5,
+    "processedAt": "2026-12-26T02:44:16.839Z",
+    "outcome": {
+      "event": {
+        "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+        "fingerprint": "2edbf53892fff3b2d45678ab"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2254,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+    "link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+    "summary": "Ripple expects quantum-resistant signatures to be ready for a validator vote by March 2027, with a full transition targeted for later that year.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/5163083009ada58cbe961b561eb5fc8b73427097-3014x1454.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-25T11:30:00.000Z",
+    "collectedAt": "2026-12-26T02:44:14.592Z",
+    "corroboratingSources": 1,
+    "fingerprint": "4b31de7b4559def41e942eb6",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-26T02:44:17.776Z",
+    "outcome": {
+      "event": {
+        "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+        "fingerprint": "4b31de7b4559def41e942eb6"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2255,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Coinbase Says &#8216;a Small Amount&#8217; of Corporate Cash Was Stolen, but Data Points to $85.6M",
+    "link": "https://cryptopotato.com/coinbase-says-a-small-amount-of-corporate-cash-was-stolen-but-data-points-to-85-6m/",
+    "summary": "Initial reports suggested it was a whale purchase, but there's a lot more to the story.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2026/11/coinbase_hacker_cover.jpg",
+    "publishedAt": "2026-12-25T14:02:23.000Z",
+    "collectedAt": "2026-12-26T02:44:14.592Z",
+    "corroboratingSources": 1,
+    "fingerprint": "2fa780968930922c7d4f8cd6",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-26T02:44:18.935Z",
+    "outcome": {
+      "event": {
+        "title": "Coinbase Says &#8216;a Small Amount&#8217; of Corporate Cash Was Stolen, but Data Points to $85.6M",
+        "fingerprint": "2fa780968930922c7d4f8cd6"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2256,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+    "link": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+    "summary": "An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/95065965bd9d8b2fdbe8c67714967407854d20e5-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-25T14:24:30.000Z",
+    "collectedAt": "2026-12-26T02:44:14.592Z",
+    "corroboratingSources": 1,
+    "fingerprint": "ed1b2807dea14921235ac2a2",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-26T02:44:19.781Z",
+    "outcome": {
+      "event": {
+        "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+        "fingerprint": "ed1b2807dea14921235ac2a2"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2257,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+    "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+    "summary": "Three regulatory developments this month could make it easier for investors to trade, hold and move assets between traditional and blockchain-based markets.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/333db2ac6429c13170ebdacdfd4cae413b017a08-4922x2769.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-25T13:00:00.000Z",
+    "collectedAt": "2026-12-26T02:44:14.592Z",
+    "corroboratingSources": 1,
+    "fingerprint": "e1da5b242f1700ac3a1cce30",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-26T02:44:20.814Z",
+    "outcome": {
+      "event": {
+        "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+        "fingerprint": "e1da5b242f1700ac3a1cce30"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2258,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

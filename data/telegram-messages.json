@@ -14968,5 +14968,40 @@
     "hasImage": true,
     "eventFingerprint": "fa19fd2ebb1eca55819526e7",
     "timestamp": "2026-12-25T22:28:30.163Z"
+  },
+  {
+    "messageId": 2254,
+    "text": "Corporate divestment rarely looks this unusual.\n\nTokyo Electric Power (TEPCO) has offloaded its Bitcoin mining subsidiary, Agile Energy X, in a management buyout led by the unit’s own president. \n\nThe firm’s new strategy involves a pivot toward niche infrastructure: powering mining rigs using natural gas harvested from Toyotomi Onsen, a remote hot-spring resort in Hokkaido. \n\nWhile the operation aims to monetize stranded energy, the transition from a major utility grid to localized, volcanic-gas-powered mining marks a significant shift in Japanese institutional crypto strategy. \n\n#Bitcoin",
+    "hasImage": true,
+    "eventFingerprint": "2edbf53892fff3b2d45678ab",
+    "timestamp": "2026-12-26T02:44:16.804Z"
+  },
+  {
+    "messageId": 2255,
+    "text": "Quantum computers aren’t here yet, but Ripple is already clearing the calendar.\n\nThe team has set a March 2027 target for a validator vote on quantum-resistant signatures, aiming for a full network transition by the end of that year.\n\nIt is a long-term play for cryptographic longevity. While the current hardware can’t touch today’s encryption, the industry is increasingly moving toward a post-quantum standard.\n\nRipple is betting that by 2027, \"secure\" will mean something very different than it does today.",
+    "hasImage": true,
+    "eventFingerprint": "4b31de7b4559def41e942eb6",
+    "timestamp": "2026-12-26T02:44:17.742Z"
+  },
+  {
+    "messageId": 2256,
+    "text": "Coinbase security is under scrutiny following a massive discrepancy in reported losses.\n\nWhile the exchange officially characterized a recent incident as the theft of a \"small amount\" of corporate cash, on-chain data and related reports point to a total closer to $85.6 million.\n\nInitial market speculation misidentified the movement of these funds as a whale accumulation or institutional purchase. \n\nThe discrepancy between official statements and blockchain activity highlights a widening gap in transparency regarding the incident. We are monitoring the situation as further details emerge.",
+    "hasImage": true,
+    "eventFingerprint": "2fa780968930922c7d4f8cd6",
+    "timestamp": "2026-12-26T02:44:18.906Z"
+  },
+  {
+    "messageId": 2257,
+    "text": "Coinbase’s security perimeter has been breached.\n\nAn attacker identified a critical vulnerability in the exchange’s deposit-processing infrastructure, siphoning more than $80 million in USDC and cbBTC.\n\nThe company has confirmed the exploit but stated that customer funds remained untouched throughout the incident. ⚠️",
+    "hasImage": true,
+    "eventFingerprint": "ed1b2807dea14921235ac2a2",
+    "timestamp": "2026-12-26T02:44:19.751Z"
+  },
+  {
+    "messageId": 2258,
+    "text": "The SEC is finally opening the vault door, and they aren't even asking for the code.\n\nThree major regulatory shifts this month are quietly dismantling the wall between Wall Street and crypto. It’s no longer about whether these two worlds collide, but how quickly they integrate. \n\nInstitutional capital and blockchain assets are moving toward a shared ledger. The barrier to entry isn't disappearing—it's being replaced by a bridge. 🏛️",
+    "hasImage": true,
+    "eventFingerprint": "e1da5b242f1700ac3a1cce30",
+    "timestamp": "2026-12-26T02:44:20.785Z"
   }
 ]
