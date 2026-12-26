@@ -17227,5 +17227,45 @@
     "hasImage": true,
     "eventFingerprint": "d530262de9f1709ac90298c0",
     "timestamp": "2026-12-26T16:00:23.065Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2269,
+    "text": "Apparent demand for Bitcoin has hit its highest level in months, yet the price remains tethered below the $50,000 threshold.\n\nThe disconnect is stark. While spot ETFs saw a significant $281.7 million inflow on December 24, the momentum stalling near $49,000 suggests that buying pressure is being neutralized by persistent macro headwinds.\n\nRecent volatility stems from a confluence of factors: lingering concerns over quantum-security risks, ongoing ETF outflows, and a wave of leveraged liquidations that rattled the market earlier this month. \n\nCompounding this, the Federal Reserve’s move to a 4%–4.25% interest rate range continues to squeeze liquidity, leaving risk assets in a defensive posture. \n\nWhile the surge in apparent demand indicates strong underlying interest, the market is currently caught between institutional accumulation and broader tightening cycles. Investors remain cautious as the $50,000 level continues to act as a formidable psychological and technical resistance point.",
+    "hasImage": true,
+    "eventFingerprint": "f50b4d5d2f92341209788222",
+    "timestamp": "2026-12-26T20:01:32.360Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2270,
+    "text": "Institutional adoption rarely tracks with price action.\n\nRipple closed 2026 as a financial juggernaut, securing a federal bank charter, a formal Moody’s credit rating, and the significant business of Robinhood. By all metrics of traditional finance, the firm has never been stronger.\n\nYet, XRP holders saw a different reality. Despite the regulatory and corporate milestones, the asset endured a 79% drawdown, eventually slipping below the $1 support level.\n\nThe disconnect highlights a recurring theme in digital assets: structural progress does not guarantee market performance. While Ripple successfully integrated into the banking stack, liquidity and investor sentiment failed to sustain the valuation. \n\nFor the ecosystem, the year serves as a stark reminder that protocol utility and corporate growth are independent variables from speculative market cycles.\n\n#XRP",
+    "hasImage": true,
+    "eventFingerprint": "6b5134055f0d4b8a9b116f06",
+    "timestamp": "2026-12-26T20:01:33.661Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2271,
+    "text": "Security at the highest levels of the crypto industry is under fresh scrutiny.\n\nA new Wall Street Journal report reveals that North Korean state-sponsored hackers successfully breached the computers of two Binance executives. This intrusion provided the attackers with a bridge into sensitive internal data, including information belonging to founders, staff, and investors across the sector, including Tether.\n\nThe breach is being linked to a broader, sophisticated campaign by the Lazarus Group. Investigators believe this access served as a precursor to a massive series of exploits that ultimately resulted in the theft of approximately $6.3 billion in assets.\n\nWhile these events occurred previously, the confirmation of such a high-level compromise highlights the persistent vulnerability of even the most established infrastructure providers to state-backed cyber-espionage.\n\n#CryptoSecurity",
+    "hasImage": true,
+    "eventFingerprint": "ddf390d3ac13631dd2d4bd34",
+    "timestamp": "2026-12-26T20:01:35.129Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2272,
+    "text": "Coinbase hit by $86 million breach in Christmas Day exploit.\n\nOn-chain data indicates the theft exceeded the exchange’s entire operating income from the previous quarter. Analysts observed a highly specific pattern in the withdrawals, suggesting the perpetrators may have staged and rehearsed the attack days before the funds were moved.\n\nThe platform has not yet provided a full breakdown of the incident, but the scale of the outflow marks a significant security event. Vigilance is advised for users monitoring exchange-linked wallets and platform-wide liquidity. ⚠️",
+    "hasImage": true,
+    "eventFingerprint": "f10bea6e499a7a0eeeba6a38",
+    "timestamp": "2026-12-26T20:01:36.202Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2273,
+    "text": "Stablecoin liquidity is fracturing, leaving significant gaps in exchange rates.\n\nA recent simulation on December 25 highlighted the discrepancy: swapping 2.75 million USDT for USDC across Ethereum pools yielded approximately $2.71 million. \n\nThis $40,000 variance underscores how choosing the wrong liquidity pool or venue can lead to substantial slippage, even when moving assets pegged to the same dollar value. \n\nMarket participants are increasingly looking toward deep liquidity venues to avoid these hidden costs during high-volume transfers.",
+    "hasImage": true,
+    "eventFingerprint": "7abc7e9e550d9d6095191545",
+    "timestamp": "2026-12-26T20:01:37.531Z"
   }
 ]

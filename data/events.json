@@ -91593,5 +91593,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Bitcoin Price Analysis: Apparent Demand Just Surged &#8211; Why Hasn’t BTC Cleared $50K?",
+    "link": "https://cryptopotato.com/bitcoin-price-analysis-apparent-demand-just-surged-why-hasnt-btc-cleared-50k/",
+    "summary": "Bitcoin is trading near $49K after a Christmas Day push above $50K faded. The rebound follows an early December crash driven by quantum-security fears, ETF outflows, and leveraged liquidations. The Fed&#8217;s hike to 4%–4.25% added further pressure, though spot ETFs drew $281.7 million on December 24. Meanwhile, Apparent Demand has surged to its highest level [&#8230;]",
+    "image": "https://cryptopotato.com/wp-content/uploads/2026/12/BTC-D-3-2-scaled.jpg",
+    "publishedAt": "2026-12-26T16:59:32.000Z",
+    "collectedAt": "2026-12-26T20:01:29.953Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f50b4d5d2f92341209788222",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-26T20:01:32.377Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin Price Analysis: Apparent Demand Just Surged &#8211; Why Hasn’t BTC Cleared $50K?",
+        "fingerprint": "f50b4d5d2f92341209788222"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2269,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Decrypt",
+    "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+    "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+    "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/brad-garlinghouse-xrp-ripple-decrypt-style-2-scaled-gID_7.jpg",
+    "publishedAt": "2026-12-26T17:01:03.000Z",
+    "collectedAt": "2026-12-26T20:01:29.953Z",
+    "corroboratingSources": 1,
+    "fingerprint": "6b5134055f0d4b8a9b116f06",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-26T20:01:33.678Z",
+    "outcome": {
+      "event": {
+        "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+        "fingerprint": "6b5134055f0d4b8a9b116f06"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2270,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+    "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+    "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2271276700-scaled.jpg",
+    "publishedAt": "2026-12-26T19:09:56.000Z",
+    "collectedAt": "2026-12-26T20:01:29.953Z",
+    "corroboratingSources": 1,
+    "fingerprint": "ddf390d3ac13631dd2d4bd34",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-26T20:01:35.144Z",
+    "outcome": {
+      "event": {
+        "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+        "fingerprint": "ddf390d3ac13631dd2d4bd34"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2271,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+    "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+    "summary": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2261262425-scaled.jpg",
+    "publishedAt": "2026-12-26T18:12:39.000Z",
+    "collectedAt": "2026-12-26T20:01:29.953Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f10bea6e499a7a0eeeba6a38",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-26T20:01:36.217Z",
+    "outcome": {
+      "event": {
+        "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+        "fingerprint": "f10bea6e499a7a0eeeba6a38"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2272,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
+    "link": "https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/",
+    "summary": "Ethereum pools quoted about $2.71 million in USDC for 2.75 million USAT in a Dec. 25 simulation.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/usat-supply-liquidity.webp",
+    "publishedAt": "2026-12-26T18:30:29.000Z",
+    "collectedAt": "2026-12-26T20:01:29.953Z",
+    "corroboratingSources": 1,
+    "fingerprint": "7abc7e9e550d9d6095191545",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-26T20:01:37.546Z",
+    "outcome": {
+      "event": {
+        "title": "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
+        "fingerprint": "7abc7e9e550d9d6095191545"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2273,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
