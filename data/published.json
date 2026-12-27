@@ -17387,5 +17387,45 @@
     "hasImage": true,
     "eventFingerprint": "db2cb82227ac72c804f34773",
     "timestamp": "2026-12-27T14:11:52.847Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2289,
+    "text": "Institutional capital is signaling a tactical pivot as the year draws to a close.\n\nBitcoin spot ETFs recorded a $282 million inflow on Christmas Eve, marking a meaningful rebound in demand following recent market volatility. Ethereum-based products also saw marginal inflows, reflecting a broader attempt by institutional desks to shore up positions before the year-end liquidity crunch.\n\nHowever, the most significant performance outlier came from an unexpected corner of the market. Grayscale’s Zcash (ZEC) Trust outperformed every other crypto-linked fund over the final trading week.\n\nThe surge in Zcash inflows highlights a clear appetite for privacy-focused assets, even as broader regulatory scrutiny persists. While Bitcoin remains the primary gauge for institutional sentiment, the divergence in ZEC’s performance suggests that professional allocators are increasingly looking beyond the majors to capture idiosyncratic gains.\n\nMarket participants should note that while these flows indicate renewed confidence, trading volume during holiday periods remains historically thin. Monitor early January liquidity for confirmation of these trends.",
+    "hasImage": true,
+    "eventFingerprint": "66390204c29530cc3c933b7e",
+    "timestamp": "2026-12-27T19:24:29.123Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2290,
+    "text": "The Bank of Korea is moving from pilot program to mass participation.\n\nProject Hangang’s second trial is set for February, scaling up to 500,000 users. That is a fivefold increase from the initial test, shifting the focus toward real-world wallet-to-wallet transfers. \n\nWhile the rest of the world debates the utility of CBDCs and deposit tokens, Seoul is quietly onboarding a small city’s worth of participants to stress-test the ledger. \n\nThe transition from theoretical sandbox to functional infrastructure is rarely a straight line, but the BOK is clearly done playing small.",
+    "hasImage": true,
+    "eventFingerprint": "18d7abccdbac78db0c06a2b7",
+    "timestamp": "2026-12-27T19:24:30.415Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2291,
+    "text": "Ethereum is knocking on the door of a major liquidity trap.\n\nThe asset is currently consolidating near $1,600 following a steady recovery from December lows. While the short-term uptrend remains intact, technical indicators suggest a difficult path forward.\n\nETH is now testing the upper boundary of a rising channel, which coincides with a significant supply zone. On-chain data shows a dense concentration of estimated liquidations in this area, potentially creating heavy selling pressure for any move higher.\n\nThe $1,600 level remains the primary hurdle for bulls to clear to confirm a breakout.\n\n#Ethereum",
+    "hasImage": true,
+    "eventFingerprint": "f23965a56b31fe10fc42ca24",
+    "timestamp": "2026-12-27T19:24:31.546Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2292,
+    "text": "Santa Claus didn't bring everyone gifts this year.\n\nCaixin reports that on Christmas Eve, attackers leveraged AI-assisted tactics to compromise corporate payment links in China. Unauthorized transfer instructions were funneled directly to banks, bypassing standard defenses.\n\nCorporate treasury is the new target, and the bots are getting better at playing the role of the accountant. A reminder that if it can be automated, it can be exploited.",
+    "hasImage": true,
+    "eventFingerprint": "429a5eb166f57f0b1fa957e6",
+    "timestamp": "2026-12-27T19:24:32.770Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2293,
+    "text": "Solana is testing $60, but the leverage profile suggests a crowded trade.\n\nWhile SOL price action remains resilient, the composition of the market is flashing a warning sign. Data indicates that long positions are currently absorbing 70% of total liquidations. \n\nLarge-scale accounts are trimming their exposure to the upside, signaling a potential cooling of conviction among major players at this level. When a rally is driven heavily by retail-heavy liquidations rather than sustained institutional accumulation, the risk of a sharp reversion increases. \n\nMonitor liquidity levels closely as the asset attempts to establish support at this psychological threshold.",
+    "hasImage": true,
+    "eventFingerprint": "7159311a2bcaa96963d183c2",
+    "timestamp": "2026-12-27T19:24:34.070Z"
   }
 ]

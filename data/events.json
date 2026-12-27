@@ -92413,5 +92413,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+    "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+    "summary": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-965243508-scaled.jpg",
+    "publishedAt": "2026-12-27T18:59:19.000Z",
+    "collectedAt": "2026-12-27T19:24:26.774Z",
+    "corroboratingSources": 1,
+    "fingerprint": "66390204c29530cc3c933b7e",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-27T19:24:29.141Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+        "fingerprint": "66390204c29530cc3c933b7e"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2289,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Bank of Korea Sets February for Bigger Deposit Token Trial",
+    "link": "https://thedefiant.io/converge/tradfi-and-fintech/bank-of-korea-sets-february-for-bigger-deposit-token-trial",
+    "summary": "The second Project Hangang trial would allow up to 500,000 participants, five times the cap for the first test, and add transfers between digital wallets.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/84277c9ac6ff307e757672449c93e57611ec5758-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-27T16:14:33.000Z",
+    "collectedAt": "2026-12-27T19:24:26.775Z",
+    "corroboratingSources": 1,
+    "fingerprint": "18d7abccdbac78db0c06a2b7",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-27T19:24:30.435Z",
+    "outcome": {
+      "event": {
+        "title": "Bank of Korea Sets February for Bigger Deposit Token Trial",
+        "fingerprint": "18d7abccdbac78db0c06a2b7"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2290,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Ethereum Price Prediction: Will ETH Finally Break Above $1.6K This Week?",
+    "link": "https://cryptopotato.com/ethereum-price-prediction-will-eth-finally-break-above-1-6k-this-week/",
+    "summary": "Ethereum is consolidating near $1.6K after a recovery from its December lows. The advance remains intact, but the price is approaching the upper boundary of a rising channel and a major supply zone that also contains a substantial concentration of estimated liquidations. Ethereum Price Analysis: The Daily Chart On the daily timeframe, ETH has recovered [&#8230;]",
+    "image": "https://cryptopotato.com/wp-content/uploads/2026/12/ETH-D-2-2.jpg",
+    "publishedAt": "2026-12-27T15:48:24.000Z",
+    "collectedAt": "2026-12-27T19:24:26.774Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f23965a56b31fe10fc42ca24",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-27T19:24:31.565Z",
+    "outcome": {
+      "event": {
+        "title": "Ethereum Price Prediction: Will ETH Finally Break Above $1.6K This Week?",
+        "fingerprint": "f23965a56b31fe10fc42ca24"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2291,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Caixin: AI-Assisted Attacks Hit China Payment Accounts",
+    "link": "https://thedefiant.io/frontier/ai/caixin-ai-assisted-attacks-hit-china-payment-accounts",
+    "summary": "The latest wave came on Christmas Eve, Caixin reported. Attackers sent unauthorized transfer instructions to banks through links used for corporate payments.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/d133fbede78dedb4cc304c759ec1b228b9ee50a9-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-27T05:06:36.000Z",
+    "collectedAt": "2026-12-27T19:24:26.775Z",
+    "corroboratingSources": 1,
+    "fingerprint": "429a5eb166f57f0b1fa957e6",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-27T19:24:32.789Z",
+    "outcome": {
+      "event": {
+        "title": "Caixin: AI-Assisted Attacks Hit China Payment Accounts",
+        "fingerprint": "429a5eb166f57f0b1fa957e6"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2292,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Solana Price Reclaims $60. Longs Still Take 70% of Liquidations",
+    "link": "https://www.newsbtc.com/news/solana/solana-price-futures-long-short-ratio/",
+    "summary": "The share of big accounts betting on a rise slipped. Measuring the size of those bets tells a very different story at $60.",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/sol-long-positions-cover-fd901dbaf341-750x422.jpg",
+    "publishedAt": "2026-12-27T16:49:45.000Z",
+    "collectedAt": "2026-12-27T19:24:26.774Z",
+    "corroboratingSources": 1,
+    "fingerprint": "7159311a2bcaa96963d183c2",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-27T19:24:34.102Z",
+    "outcome": {
+      "event": {
+        "title": "Solana Price Reclaims $60. Longs Still Take 70% of Liquidations",
+        "fingerprint": "7159311a2bcaa96963d183c2"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2293,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
