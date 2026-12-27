@@ -92003,5 +92003,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "FT Links AI Tools to South Korean Bank Breaches",
+    "link": "https://thedefiant.io/frontier/ai/ft-links-ai-tools-to-south-korean-bank-breaches",
+    "summary": "The newspaper reported that one person breached up to nine banks. South Korea’s financial regulator said on Oct. 14 that no breaches involving credit card numbers had been reported.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/a75897bc1f66f3750e11ff59e2899334a758cfe9-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-27T06:20:31.000Z",
+    "collectedAt": "2026-12-27T06:49:28.718Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f574a5b61d6b8ec7a4ffe681",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-27T06:49:30.612Z",
+    "outcome": {
+      "event": {
+        "title": "FT Links AI Tools to South Korean Bank Breaches",
+        "fingerprint": "f574a5b61d6b8ec7a4ffe681"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2279,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Citadel Securities Challenges SEC’s Trade-Through Repeal",
+    "link": "https://thedefiant.io/converge/regulation/citadel-securities-challenges-sec-s-trade-through-repeal",
+    "summary": "The petition does not by itself delay the repeal, set for June 2027. Securitize says the change would give tokenized-stock venues more room to compete.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/20b35c8a451b3a94004fac42a11f42578e28ee41-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-27T05:14:29.000Z",
+    "collectedAt": "2026-12-27T06:49:28.718Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f034ba673a055eba417b226c",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-27T06:49:31.725Z",
+    "outcome": {
+      "event": {
+        "title": "Citadel Securities Challenges SEC’s Trade-Through Repeal",
+        "fingerprint": "f034ba673a055eba417b226c"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2280,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Paribu Links $13.6 Million Theft to Security Tool Flaw",
+    "link": "https://thedefiant.io/news/hacks/paribu-links-13-6-million-theft-to-security-tool-flaw",
+    "summary": "The exchange says its custody system blocked 214 more withdrawal requests. CEO Yasin Oral said the findings pointed to AI use, but the report did not identify a specific tool.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/4a023aaf613701200d9d23cacf5f51a38e582442-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-27T06:33:05.000Z",
+    "collectedAt": "2026-12-27T06:49:28.718Z",
+    "corroboratingSources": 1,
+    "fingerprint": "125e792ed34b650335b86aea",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-27T06:49:32.761Z",
+    "outcome": {
+      "event": {
+        "title": "Paribu Links $13.6 Million Theft to Security Tool Flaw",
+        "fingerprint": "125e792ed34b650335b86aea"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2281,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Orlando Health Links Cyberattack to AI Hacking Tool",
+    "link": "https://thedefiant.io/frontier/hacks/orlando-health-links-cyberattack-to-ai-hacking-tool",
+    "summary": "The hospital group says its Florida emergency rooms are open, but patients still can’t book appointments or request refills through MyChart.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/0e5797f020b385e28164adb52be6c99f2ee45c8d-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-27T06:18:09.000Z",
+    "collectedAt": "2026-12-27T06:49:28.718Z",
+    "corroboratingSources": 1,
+    "fingerprint": "da3a3e5a0b48f48c53dff4d2",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 5,
+    "processedAt": "2026-12-27T06:49:33.842Z",
+    "outcome": {
+      "event": {
+        "title": "Orlando Health Links Cyberattack to AI Hacking Tool",
+        "fingerprint": "da3a3e5a0b48f48c53dff4d2"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2282,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Early Repayments Traced After Butter Network Exploit",
+    "link": "https://thedefiant.io/news/hacks/early-repayments-traced-after-butter-network-exploit",
+    "summary": "TraceFast counted about $9,100 in early refunds. The bot operators say they’ll revisit rejected claims only for tokens their bot moved through Butter’s router, and only with timely filing and a valid signature from the affected wallet.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/1362df1a77b38d91fd9ae462d4ae00654ee5cf05-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-27T06:15:17.000Z",
+    "collectedAt": "2026-12-27T06:49:28.718Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a932657d1e95c3cc49288f41",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 5,
+    "processedAt": "2026-12-27T06:49:34.917Z",
+    "outcome": {
+      "event": {
+        "title": "Early Repayments Traced After Butter Network Exploit",
+        "fingerprint": "a932657d1e95c3cc49288f41"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2283,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

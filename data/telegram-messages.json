@@ -15143,5 +15143,40 @@
     "hasImage": true,
     "eventFingerprint": "33d558abdeeb9b948482528e",
     "timestamp": "2026-12-27T00:20:43.645Z"
+  },
+  {
+    "messageId": 2279,
+    "text": "Automated systems are becoming the primary vector for institutional financial crime.\n\nThe Financial Times reports that a single individual successfully breached up to nine South Korean banks, raising fresh questions about the efficacy of current AI-driven security defenses. \n\nWhile the scale of the intrusion suggests a sophisticated exploit, South Korea’s financial regulator issued a statement on October 14 clarifying that no credit card data has been compromised in these incidents. \n\nThe investigation remains ongoing. The ability for a lone actor to bypass multi-bank defenses signals a critical vulnerability in how automated verification protocols are currently being stress-tested against emerging technologies. ⚠️",
+    "hasImage": true,
+    "eventFingerprint": "f574a5b61d6b8ec7a4ffe681",
+    "timestamp": "2026-12-27T06:49:30.590Z"
+  },
+  {
+    "messageId": 2280,
+    "text": "Institutional friction is brewing over the future of equity market structure.\n\nCitadel Securities has officially petitioned to challenge the SEC’s upcoming repeal of the \"trade-through\" rule, a shift scheduled for June 2027.\n\nThe regulation currently mandates that brokers execute trades at the best available price across any exchange. Repealing it would significantly alter how tokenized-stock platforms compete with legacy venues.\n\nWhile the petition does not immediately halt the repeal process, it signals a high-stakes legal battle between major market makers and proponents of tokenized assets. We are monitoring the regulatory timeline closely as this sets a critical precedent for decentralized securities trading.",
+    "hasImage": true,
+    "eventFingerprint": "f034ba673a055eba417b226c",
+    "timestamp": "2026-12-27T06:49:31.706Z"
+  },
+  {
+    "messageId": 2281,
+    "text": "When your AI security tool decides to start a side hustle, the cost is $13.6 million.\n\nParibu is pointing the finger at a vulnerability in a security tool following a significant theft. The exchange claims its custody systems managed to intercept an additional 214 withdrawal requests before they could clear, but the damage was already done.\n\nCEO Yasin Oral says the forensic evidence suggests AI involvement, though no specific tool has been named. It’s a costly reminder that in the race to automate security, the software is only as smart as its weakest exploit.",
+    "hasImage": true,
+    "eventFingerprint": "125e792ed34b650335b86aea",
+    "timestamp": "2026-12-27T06:49:32.739Z"
+  },
+  {
+    "messageId": 2282,
+    "text": "AI-driven cyberattacks have breached major healthcare infrastructure.\n\nOrlando Health has confirmed a security incident linked to the use of an AI-powered hacking tool. While Florida emergency rooms remain operational, the organization’s digital services are significantly impacted.\n\nPatients currently cannot schedule appointments or request medication refills via the MyChart portal. \n\nThe scope of the data exposure remains under investigation.\n\n#CyberSecurity",
+    "hasImage": true,
+    "eventFingerprint": "da3a3e5a0b48f48c53dff4d2",
+    "timestamp": "2026-12-27T06:49:33.823Z"
+  },
+  {
+    "messageId": 2283,
+    "text": "Butter Network’s \"generosity\" has a very fine print.\n\nAfter the exploit, TraceFast reports a meager $9,100 has been returned to users. The team behind the refund bot is now playing gatekeeper, demanding valid signatures and strictly limiting payouts to tokens routed through their specific infrastructure.\n\nIf you weren't using their router, you’re apparently out of luck. It’s a reminder that in DeFi, \"refunds\" are often just another set of rules written by the people who lost your money in the first place.\n\n#DeFi",
+    "hasImage": true,
+    "eventFingerprint": "a932657d1e95c3cc49288f41",
+    "timestamp": "2026-12-27T06:49:34.897Z"
   }
 ]
