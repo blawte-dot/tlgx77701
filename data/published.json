@@ -17427,5 +17427,45 @@
     "hasImage": true,
     "eventFingerprint": "7159311a2bcaa96963d183c2",
     "timestamp": "2026-12-27T19:24:34.070Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2294,
+    "text": "The graveyard for crypto ETFs just got a little more crowded.\n\n21Shares and ProShares are pulling the plug on eight U.S. crypto products that failed to find an audience. The common denominator? They were ghost towns.\n\nMost of these funds never cracked $2 million in AUM. Even the top performers from the 21Shares lineup struggled to gain traction, with historical peaks barely scraping $10 million.\n\nWall Street loves a trend, but it loves liquidity even more. When the fees don't justify the shelf space, the product goes to zero. A cold reminder that in the institutional ETF race, simply launching isn't enough to survive.\n\n#Crypto",
+    "hasImage": true,
+    "eventFingerprint": "b53a43df760becb29086ae76",
+    "timestamp": "2026-12-27T23:28:02.130Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2295,
+    "text": "Don't let the 1.48 million BTC moving across the chain trick you into seeing a liquidation event.\n\nWhile mainstream outlets are framing this volume as a massive sell-off, on-chain analysis suggests we may be looking at a structural security upgrade or large-scale institutional rebalancing rather than retail panic.\n\nIf this volume isn't heading to exchanges to be dumped, what does it signal for the supply dynamics of the coming months?\n\nAre you viewing these movements as a supply overhang waiting to hit the market, or as a necessary consolidation of custody?",
+    "hasImage": true,
+    "eventFingerprint": "659f8209192387501a027d34",
+    "timestamp": "2026-12-27T23:28:04.492Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2296,
+    "text": "Are AI safeguards inadvertently hindering crypto development?\n\nGoogle is rolling out new cryptography limits for Gemini, starting with Carbon and Neon. While the company maintains that security reviews and post-quantum upgrades remain supported, they’ve acknowledged that these filters will lead to occasional false refusals.\n\nFor developers building on these platforms, does this represent a manageable friction point or a fundamental threat to rapid protocol iteration?",
+    "hasImage": true,
+    "eventFingerprint": "aa8a4398a29ff67442c53d07",
+    "timestamp": "2026-12-27T23:28:05.969Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2297,
+    "text": "Is your project actually ready for the post-quantum era, or is this just another regulatory phantom?\n\nTop House lawmakers are turning the heat up on crypto and Wall Street, citing the rapid evolution of AI as a catalyst for a quantum-security overhaul. While the letter lacks hard deadlines or formal rules, it signals that D.C. has officially flagged current encryption standards as a systemic liability.\n\nMany crypto protocols are already claiming they are ready for the shift. But given the sheer scale of the migration required for decentralized infrastructure, is this a genuine security imperative or just premature legislative posturing? \n\nDrop your take below: are we looking at a legitimate tech deadline, or is the government simply overestimating the current threat?",
+    "hasImage": true,
+    "eventFingerprint": "b60a1e9ebc8368beeea07eea",
+    "timestamp": "2026-12-27T23:28:07.388Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2298,
+    "text": "Institutional flows for Bitcoin and Ethereum ETFs just hit a critical junction.\n\nDecember 24 marked a sudden reversal, pulling weekly inflows back into positive territory for major crypto financial vehicles. \n\nWhile the shift signals renewed institutional appetite heading into the year-end, the recovery remains fragile. Trading volumes have thinned significantly due to the holiday season, potentially exaggerating the price impact of these inflows. \n\nInvestors are advised to look past the surface-level green candles. Market liquidity is currently at a seasonal low, meaning price action may not reflect long-term institutional conviction until regular trading volumes resume in the new year.",
+    "hasImage": true,
+    "eventFingerprint": "999f99e552973d54801d3394",
+    "timestamp": "2026-12-27T23:28:10.408Z"
   }
 ]

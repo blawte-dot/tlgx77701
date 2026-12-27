@@ -92618,5 +92618,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "21Shares and ProShares to Close Eight US Crypto ETFs, Most Under $2 Million",
+    "link": "https://cryptopotato.com/21shares-and-proshares-to-close-eight-us-crypto-etfs-most-under-2-million/",
+    "summary": "None of the six 21Shares funds has ever held more than $10.5 million, the issuer's daily data shows.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2023/03/21Shares_Stop.jpg",
+    "publishedAt": "2026-12-27T22:41:05.000Z",
+    "collectedAt": "2026-12-27T23:27:59.939Z",
+    "corroboratingSources": 2,
+    "fingerprint": "b53a43df760becb29086ae76",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6.5,
+    "processedAt": "2026-12-27T23:28:02.146Z",
+    "outcome": {
+      "event": {
+        "title": "21Shares and ProShares to Close Eight US Crypto ETFs, Most Under $2 Million",
+        "fingerprint": "b53a43df760becb29086ae76"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2294,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "AMBCrypto",
+    "title": "Is Bitcoin&#8217;s 1.48M BTC &#8216;sell-off&#8217; actually just a massive security upgrade?",
+    "link": "https://ambcrypto.com/is-bitcoins-1-48m-btc-sell-off-actually-just-a-massive-security-upgrade/",
+    "summary": "What looks like panic selling might be far from it.",
+    "image": null,
+    "publishedAt": "2026-12-27T23:00:34.000Z",
+    "collectedAt": "2026-12-27T23:27:59.939Z",
+    "corroboratingSources": 1,
+    "fingerprint": "659f8209192387501a027d34",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-27T23:28:04.508Z",
+    "outcome": {
+      "event": {
+        "title": "Is Bitcoin&#8217;s 1.48M BTC &#8216;sell-off&#8217; actually just a massive security upgrade?",
+        "fingerprint": "659f8209192387501a027d34"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2295,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Google Starts Rolling Out Gemini Cryptography Limits",
+    "link": "https://thedefiant.io/frontier/ai/google-starts-rolling-out-gemini-cryptography-limits",
+    "summary": "Google says the safeguards start with Carbon and Neon. Security reviews and post-quantum upgrades are still supported, but the company warns of occasional false refusals.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/51a48b377cecd55191df09732629e0d271cd3ffb-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-27T20:40:58.000Z",
+    "collectedAt": "2026-12-27T23:27:59.939Z",
+    "corroboratingSources": 1,
+    "fingerprint": "aa8a4398a29ff67442c53d07",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-27T23:28:05.983Z",
+    "outcome": {
+      "event": {
+        "title": "Google Starts Rolling Out Gemini Cryptography Limits",
+        "fingerprint": "aa8a4398a29ff67442c53d07"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2296,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Why Are Top House Lawmakers Rushing Wall Street and Crypto Toward Post-Quantum Security?",
+    "link": "https://cryptopotato.com/why-are-top-house-lawmakers-rushing-wall-street-and-crypto-toward-post-quantum-security/",
+    "summary": "The letter sent sets no rules or deadlines, but it blames fast-improving AI rather than quantum hardware. Crypto projects were quick to say they are ready.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2023/12/US_Congress.jpg",
+    "publishedAt": "2026-12-27T20:36:24.000Z",
+    "collectedAt": "2026-12-27T23:27:59.939Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b60a1e9ebc8368beeea07eea",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-27T23:28:07.402Z",
+    "outcome": {
+      "event": {
+        "title": "Why Are Top House Lawmakers Rushing Wall Street and Crypto Toward Post-Quantum Security?",
+        "fingerprint": "b60a1e9ebc8368beeea07eea"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2297,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Bitcoin and Ethereum ETFs Turn Green on Christmas Week, but There&#8217;s a Catch",
+    "link": "https://cryptopotato.com/bitcoin-and-ethereum-etfs-turn-green-on-christmas-week-but-theres-a-catch/",
+    "summary": "December 24 was the day that turned the whole week for the financial vehicles.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2024/07/Bitcoin_Ethereum_ETF.jpg",
+    "publishedAt": "2026-12-27T12:58:30.000Z",
+    "collectedAt": "2026-12-27T23:27:59.939Z",
+    "corroboratingSources": 1,
+    "fingerprint": "999f99e552973d54801d3394",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-27T23:28:10.423Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin and Ethereum ETFs Turn Green on Christmas Week, but There&#8217;s a Catch",
+        "fingerprint": "999f99e552973d54801d3394"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2298,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
