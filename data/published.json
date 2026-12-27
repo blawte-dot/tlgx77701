@@ -17347,5 +17347,45 @@
     "hasImage": true,
     "eventFingerprint": "a932657d1e95c3cc49288f41",
     "timestamp": "2026-12-27T06:49:34.907Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2284,
+    "text": "A massive shift in capital is underway as a major Bitcoin holder pivots toward Ethereum. \n\nOn-chain data shows a single whale has exchanged nearly $300 million worth of BTC for ETH over the past 24 hours. \n\nThe move signals a significant strategic rotation, with approximately 83% of the newly acquired Ethereum already locked into staking protocols. \n\nMarket observers are tracking the wallet to see if this marks the beginning of a broader trend among large-scale BTC holders seeking yield on the Ethereum network.",
+    "hasImage": true,
+    "eventFingerprint": "913b293d53a189ea9f84cbba",
+    "timestamp": "2026-12-27T14:11:47.122Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2285,
+    "text": "A timing mismatch behind the screen may explain the Grayscale ETF premiums seen on Christmas Eve.\n\nMarket data shows that Bitcoin dropped 2.05% on Coinbase between the early market close and the funds’ standard valuation time. This variance accounts for the bulk of the reported premiums observed during the holiday window.\n\nRather than a surge in demand, the discrepancy highlights how lag between spot exchange pricing and ETF net asset value calculations can distort intraday reporting.",
+    "hasImage": true,
+    "eventFingerprint": "fcf707f7b18be19ae553e11f",
+    "timestamp": "2026-12-27T14:11:48.046Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2286,
+    "text": "When the architect decides the blueprint isn't fast enough, he just rewrites the foundation.\n\nRipple CTO Emeritus David Schwartz has been busy tinkering under the hood of the XRP Ledger, launching a personal hub that now manages 32,000 messages per second. \n\nThe server has reportedly maintained near-perfect uptime while tethered to over 600 nodes. It’s a rare instance of a network architect stress-testing his own infrastructure in the wild, turning a personal project into a high-octane proof of concept. \n\nThe gear is running, but the scale remains the real test.",
+    "hasImage": true,
+    "eventFingerprint": "08d731d6c9d9be760d0a84df",
+    "timestamp": "2026-12-27T14:11:49.142Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2287,
+    "text": "Lido’s validator exit strategy leaves stETH holders footing the bill for downtime.\n\nWith 259,596 ETH on the move following a security incident, Lido is calling on Launchnodes to reimburse users for missed staking rewards. The transition effectively puts the burden of validator performance squarely on the infrastructure provider.\n\nDo you view this request for reimbursement as a necessary standard for decentralized protocols, or does it set a dangerous precedent that shifts operational risk away from the DAO itself? \n\n#Lido",
+    "hasImage": true,
+    "eventFingerprint": "541300c3a85c4c6f539912a3",
+    "timestamp": "2026-12-27T14:11:51.892Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2288,
+    "text": "Your Bitcoin ETF holdings might trigger a taxable event even if you haven't sold a single share.\n\nNew analysis reveals that IBIT reported $18.52 million in realized losses through September due to expense-related sales. While these sales offset fund-level costs, they create a complex tax scenario for individual investors.\n\nIf your personal cost basis in the ETF is lower than the price at which the fund liquidates shares to cover its fees, you may be left with a realized capital gain for tax purposes. \n\nInvestors are encouraged to review their tax statements closely to understand how these internal fund mechanics impact their specific bottom line.\n\n#Bitcoin",
+    "hasImage": true,
+    "eventFingerprint": "db2cb82227ac72c804f34773",
+    "timestamp": "2026-12-27T14:11:52.847Z"
   }
 ]

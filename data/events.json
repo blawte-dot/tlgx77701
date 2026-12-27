@@ -92208,5 +92208,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Almost $300 Million in BTC in 24 Hours: Mysterious Bitcoin Whale Goes All-In on Ethereum (ETH)",
+    "link": "https://u.today/almost-300-million-in-btc-in-24-hours-mysterious-bitcoin-whale-goes-all-in-on-ethereum-eth",
+    "summary": "A mysterious Bitcoin whale has exchanged nearly $300 million in BTC for Ethereum, with approximately 83% of the acquired ETH already committed to staking.",
+    "image": null,
+    "publishedAt": "2026-12-27T10:30:00.000Z",
+    "collectedAt": "2026-12-27T14:11:44.116Z",
+    "corroboratingSources": 1,
+    "fingerprint": "913b293d53a189ea9f84cbba",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-27T14:11:47.137Z",
+    "outcome": {
+      "event": {
+        "title": "Almost $300 Million in BTC in 24 Hours: Mysterious Bitcoin Whale Goes All-In on Ethereum (ETH)",
+        "fingerprint": "913b293d53a189ea9f84cbba"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2284,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
+    "link": "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/",
+    "summary": "Bitcoin’s 2.05% drop on Coinbase between the early close and the funds’ usual valuation time could explain most of the reported premiums.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-etf-early-close.webp",
+    "publishedAt": "2026-12-27T13:04:56.000Z",
+    "collectedAt": "2026-12-27T14:11:44.116Z",
+    "corroboratingSources": 1,
+    "fingerprint": "fcf707f7b18be19ae553e11f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 5,
+    "processedAt": "2026-12-27T14:11:48.061Z",
+    "outcome": {
+      "event": {
+        "title": "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
+        "fingerprint": "fcf707f7b18be19ae553e11f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2285,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Ripple’s David Schwartz Built His Own XRP Ledger Server, Now It Handles 32,000 Messages a Second",
+    "link": "https://u.today/ripples-david-schwartz-built-his-own-xrp-ledger-server-now-it-handles-32000-messages-a-second",
+    "summary": "Ripple CTO Emeritus David Schwartz says his personal XRPL hub had ‘a nearly perfect week’ and now connects more than 600 servers.",
+    "image": null,
+    "publishedAt": "2026-12-27T13:24:45.000Z",
+    "collectedAt": "2026-12-27T14:11:44.116Z",
+    "corroboratingSources": 1,
+    "fingerprint": "08d731d6c9d9be760d0a84df",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 5,
+    "processedAt": "2026-12-27T14:11:49.155Z",
+    "outcome": {
+      "event": {
+        "title": "Ripple’s David Schwartz Built His Own XRP Ledger Server, Now It Handles 32,000 Messages a Second",
+        "fingerprint": "08d731d6c9d9be760d0a84df"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2286,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?",
+    "link": "https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards/",
+    "summary": "Lido plans to ask Launchnodes to reimburse stETH holders, who are already earning less as validators sit offline.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/lido-ethereum-stake-migration.webp",
+    "publishedAt": "2026-12-27T12:04:40.000Z",
+    "collectedAt": "2026-12-27T14:11:44.116Z",
+    "corroboratingSources": 1,
+    "fingerprint": "541300c3a85c4c6f539912a3",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-27T14:11:51.905Z",
+    "outcome": {
+      "event": {
+        "title": "Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?",
+        "fingerprint": "541300c3a85c4c6f539912a3"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2287,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "How Bitcoin ETF holders can realize a taxable gain without selling a share",
+    "link": "https://cryptoslate.com/how-bitcoin-etf-holders-can-realize-a-taxable-gain-without-selling-a-share/",
+    "summary": "IBIT reported an $18.52 million loss on expense sales through September, yet an investor with a lower cost basis could realize a gain.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-etf-tax-basis.webp",
+    "publishedAt": "2026-12-27T11:04:18.000Z",
+    "collectedAt": "2026-12-27T14:11:44.116Z",
+    "corroboratingSources": 1,
+    "fingerprint": "db2cb82227ac72c804f34773",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-27T14:11:52.860Z",
+    "outcome": {
+      "event": {
+        "title": "How Bitcoin ETF holders can realize a taxable gain without selling a share",
+        "fingerprint": "db2cb82227ac72c804f34773"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2288,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
