@@ -91798,5 +91798,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+    "link": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+    "summary": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2264962939-scaled.jpg",
+    "publishedAt": "2026-12-26T21:23:08.000Z",
+    "collectedAt": "2026-12-27T00:20:35.408Z",
+    "corroboratingSources": 1,
+    "fingerprint": "6174d08d0a435b60dadc830a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-27T00:20:37.521Z",
+    "outcome": {
+      "event": {
+        "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+        "fingerprint": "6174d08d0a435b60dadc830a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2274,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Ripple Price Analysis: XRP Breaks Free From 3-Week Cage &#8211; What’s Next?",
+    "link": "https://cryptopotato.com/ripple-price-analysis-xrp-breaks-free-from-3-week-cage-whats-next/",
+    "summary": "XRP is holding around $0.80 after breaking out of a three-week consolidation, retesting the structure it just escaped. The move came with a market-wide rally on December 24 and $4.44 million in spot ETF inflows, the first since December 3. However, ETF withdrawals for December still total $31.7 million, and Ripple&#8217;s next one-billion-token escrow release [&#8230;]",
+    "image": "https://cryptopotato.com/wp-content/uploads/2026/12/XRP-D-3-1-scaled.jpg",
+    "publishedAt": "2026-12-26T16:45:34.000Z",
+    "collectedAt": "2026-12-27T00:20:35.408Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b27e29ca7b32a7a9281d0896",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-27T00:20:38.810Z",
+    "outcome": {
+      "event": {
+        "title": "Ripple Price Analysis: XRP Breaks Free From 3-Week Cage &#8211; What’s Next?",
+        "fingerprint": "b27e29ca7b32a7a9281d0896"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2275,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+    "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg",
+    "publishedAt": "2026-12-26T18:00:00.000Z",
+    "collectedAt": "2026-12-27T00:20:35.408Z",
+    "corroboratingSources": 1,
+    "fingerprint": "e3422f223132efad914b07f9",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-27T00:20:39.969Z",
+    "outcome": {
+      "event": {
+        "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+        "fingerprint": "e3422f223132efad914b07f9"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2276,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "AMBCrypto",
+    "title": "Tokenized stocks surge 501% as SEC rethinks U.S. trading rules &#8211; Details",
+    "link": "https://ambcrypto.com/tokenized-stocks-surge-501-as-sec-rethinks-u-s-trading-rules-details/",
+    "summary": "Tokenized stocks grew sixfold in 2026, but are offshore issuers still dominating the market?",
+    "image": null,
+    "publishedAt": "2026-12-26T03:00:44.000Z",
+    "collectedAt": "2026-12-27T00:20:35.408Z",
+    "corroboratingSources": 1,
+    "fingerprint": "74a9363fc91f2606b2e41c51",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-27T00:20:42.551Z",
+    "outcome": {
+      "event": {
+        "title": "Tokenized stocks surge 501% as SEC rethinks U.S. trading rules &#8211; Details",
+        "fingerprint": "74a9363fc91f2606b2e41c51"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2277,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "American workers are producing more wealth while their pay buys less",
+    "link": "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/",
+    "summary": "American workers received the smallest share of what US businesses produce since the government began keeping records in 1947. Compensation accounted for 52.7% of nonfarm business output in the third quarter of 2026, even as companies were producing considerably more goods and services per hour of work. The latest GDP report put third-quarter economic growth…\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/worker-output-household-gap.webp",
+    "publishedAt": "2026-12-26T23:00:08.000Z",
+    "collectedAt": "2026-12-27T00:20:35.408Z",
+    "corroboratingSources": 1,
+    "fingerprint": "33d558abdeeb9b948482528e",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 2,
+    "processedAt": "2026-12-27T00:20:43.669Z",
+    "outcome": {
+      "event": {
+        "title": "American workers are producing more wealth while their pay buys less",
+        "fingerprint": "33d558abdeeb9b948482528e"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2278,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
