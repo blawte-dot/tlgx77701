@@ -93028,5 +93028,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "$325 Million Hyperliquid (HYPE) ETFs Attract More Money Than $55.7 Billion Bitcoin Funds",
+    "link": "https://u.today/325-million-hyperliquid-hype-etfs-attract-more-money-than-557-billion-bitcoin-funds",
+    "summary": "Despite a 171-fold asset gap, spot Hyperliquid ETFs attracted $8.36 million last week, nearly $920,000 more than U.S. Bitcoin funds.",
+    "image": null,
+    "publishedAt": "2026-12-28T12:48:10.000Z",
+    "collectedAt": "2026-12-28T13:53:08.121Z",
+    "corroboratingSources": 1,
+    "fingerprint": "3a7705ef38a088ec8e1af56e",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-28T13:53:13.077Z",
+    "outcome": {
+      "event": {
+        "title": "$325 Million Hyperliquid (HYPE) ETFs Attract More Money Than $55.7 Billion Bitcoin Funds",
+        "fingerprint": "3a7705ef38a088ec8e1af56e"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2304,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+    "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXFP256FZ5CM1672YEZQGRQ/hi-new-year-x-mas-santa-krampus.jpg",
+    "publishedAt": "2026-12-28T04:50:19.000Z",
+    "collectedAt": "2026-12-28T13:53:08.121Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a3f6f584a3db16d80482ef0a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-28T13:53:17.551Z",
+    "outcome": {
+      "event": {
+        "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+        "fingerprint": "a3f6f584a3db16d80482ef0a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2305,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "XRP ETFs Finally See a Glimmer of Hope, but SOL Funds Keep Bleeding",
+    "link": "https://cryptopotato.com/xrp-etfs-finally-see-a-glimmer-of-hope-but-sol-funds-keep-bleeding/",
+    "summary": "Will the spot Ripple ETFs turn December into their worst month on record?",
+    "image": "https://cryptopotato.com/wp-content/uploads/2025/11/Ripple_XRP_ETF.jpg",
+    "publishedAt": "2026-12-28T06:34:41.000Z",
+    "collectedAt": "2026-12-28T13:53:08.121Z",
+    "corroboratingSources": 1,
+    "fingerprint": "bbca83edf5dc4b5b86183516",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-28T13:53:19.034Z",
+    "outcome": {
+      "event": {
+        "title": "XRP ETFs Finally See a Glimmer of Hope, but SOL Funds Keep Bleeding",
+        "fingerprint": "bbca83edf5dc4b5b86183516"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2306,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "XRP Whales Are Disappearing From Binance",
+    "link": "https://u.today/xrp-whales-are-disappearing-from-binance",
+    "summary": "Large XRP holders made 73% fewer transactions to Binance by Christmas Day, but that does not prove whales have stopped selling.",
+    "image": null,
+    "publishedAt": "2026-12-28T09:52:30.000Z",
+    "collectedAt": "2026-12-28T13:53:08.121Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a721c10bfee36b062dc5b254",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-28T13:53:20.130Z",
+    "outcome": {
+      "event": {
+        "title": "XRP Whales Are Disappearing From Binance",
+        "fingerprint": "a721c10bfee36b062dc5b254"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2307,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
+    "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Crypto exchanges could assess how projects protect private keys and whether they are implementing plans to adopt post-quantum cryptography.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY9ZCQBN5Y4T029XFD7B30A/south-korea-crypto-2.jpg",
+    "publishedAt": "2026-12-28T13:02:24.000Z",
+    "collectedAt": "2026-12-28T13:53:08.121Z",
+    "corroboratingSources": 1,
+    "fingerprint": "9ce4d014f4a95ec329910d61",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 5,
+    "processedAt": "2026-12-28T13:53:21.296Z",
+    "outcome": {
+      "event": {
+        "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
+        "fingerprint": "9ce4d014f4a95ec329910d61"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2308,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

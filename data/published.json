@@ -17507,5 +17507,45 @@
     "hasImage": true,
     "eventFingerprint": "fb2dba110c8d9b9ca53ece1a",
     "timestamp": "2026-12-28T04:40:30.380Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2304,
+    "text": "Hyperliquid’s new spot ETFs are outpacing Bitcoin funds in weekly inflows despite a massive discrepancy in total assets.\n\nData shows Hyperliquid’s HYPE ETFs pulled in $8.36 million last week. This figure marks a lead of roughly $920,000 over the collective inflows of U.S.-based spot Bitcoin funds.\n\nThe divergence is notable given the scale of the underlying markets. Bitcoin funds currently hold approximately $55.7 billion in assets, dwarfing the $325 million valuation of the Hyperliquid ecosystem. \n\nWhile the absolute dollar volume remains modest compared to institutional BTC flows, the relative demand for Hyperliquid’s offering suggests significant retail appetite for the new asset class.",
+    "hasImage": true,
+    "eventFingerprint": "3a7705ef38a088ec8e1af56e",
+    "timestamp": "2026-12-28T13:53:13.057Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2305,
+    "text": "Holiday security is failing across the crypto ecosystem.\n\nAt least 13 projects and platforms were compromised over the last three days alone. Simultaneously, major financial institutions in Asia have moved to restrict digital banking services, compounding the liquidity strain.\n\nWith security vulnerabilities intensifying during periods of thin holiday volume, are you currently moving your assets to cold storage, or do you view the increased activity as a calculated risk worth taking? \n\n#CryptoSecurity",
+    "hasImage": true,
+    "eventFingerprint": "a3f6f584a3db16d80482ef0a",
+    "timestamp": "2026-12-28T13:53:17.525Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2306,
+    "text": "Institutional interest in XRP is finally stirring as spot ETF prospects gain traction, yet Solana funds continue to experience persistent capital outflows.\n\nDespite the renewed optimism surrounding Ripple, December is shaping up to be a volatile month for these competing assets. The divergence between XRP’s institutional potential and SOL’s current liquidity slide is becoming difficult to ignore.\n\nAre you viewing the recent SOL outflows as a necessary cooling-off period, or is the capital rotation into potential XRP ETFs signaling a deeper shift in institutional preference for the remainder of the year?",
+    "hasImage": true,
+    "eventFingerprint": "bbca83edf5dc4b5b86183516",
+    "timestamp": "2026-12-28T13:53:19.013Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2307,
+    "text": "The XRP whale migration off Binance is looking more like a ghost town.\n\nLarge wallet activity hit the exchange with a 73% drop in transactions by Christmas Day. Before drawing conclusions, keep in mind that a pause in exchange inflows isn't the same as a cooling of selling pressure.\n\nWhales aren't necessarily holding—they might just be moving their business elsewhere or waiting for liquidity to shift. The data shows silence, not an exit.",
+    "hasImage": true,
+    "eventFingerprint": "a721c10bfee36b062dc5b254",
+    "timestamp": "2026-12-28T13:53:20.113Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2308,
+    "text": "The quantum threat is officially on the regulatory roadmap for South Korean exchanges.\n\nStarting in the second half of 2027, crypto platforms operating in the country will be required to conduct quantum-risk assessments for all listed assets.\n\nThe mandate focuses on two primary areas:\n* How projects currently secure private keys against future decryption.\n* The development and implementation timelines for post-quantum cryptography (PQC) integration.\n\nRegulators are aiming to stress-test existing infrastructure against the long-term threat of advanced quantum computing. Projects unable to demonstrate viable mitigation plans could face delisting pressure once the policy takes effect.",
+    "hasImage": true,
+    "eventFingerprint": "9ce4d014f4a95ec329910d61",
+    "timestamp": "2026-12-28T13:53:21.281Z"
   }
 ]
