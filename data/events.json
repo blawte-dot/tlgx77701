@@ -92823,5 +92823,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+    "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png",
+    "publishedAt": "2026-12-28T01:41:23.000Z",
+    "collectedAt": "2026-12-28T04:40:23.936Z",
+    "corroboratingSources": 1,
+    "fingerprint": "0d48a64aeaae23b7b7935ca8",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-28T04:40:25.781Z",
+    "outcome": {
+      "event": {
+        "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+        "fingerprint": "0d48a64aeaae23b7b7935ca8"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2299,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+    "link": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+    "summary": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-452171240-scaled.jpg",
+    "publishedAt": "2026-12-28T02:09:09.000Z",
+    "collectedAt": "2026-12-28T04:40:23.936Z",
+    "corroboratingSources": 1,
+    "fingerprint": "267a96c957a67e4b0028becb",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-28T04:40:26.853Z",
+    "outcome": {
+      "event": {
+        "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+        "fingerprint": "267a96c957a67e4b0028becb"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2300,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "NewsBTC",
+    "title": "Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO",
+    "link": "https://www.newsbtc.com/bitcoin-news/strive-bitcoin-purchases/",
+    "summary": "Matt Cole hinted at one last Bitcoin buy for 2026. Strive added 40 BTC in its latest reported week, yet each diluted share ended up with 94 fewer sats.",
+    "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-orange-dot-449eac09d425-750x422.jpg",
+    "publishedAt": "2026-12-28T04:34:30.000Z",
+    "collectedAt": "2026-12-28T04:40:23.936Z",
+    "corroboratingSources": 1,
+    "fingerprint": "e82a891226bd3547c482ddb9",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-28T04:40:27.839Z",
+    "outcome": {
+      "event": {
+        "title": "Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO",
+        "fingerprint": "e82a891226bd3547c482ddb9"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2301,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Second Straight Cut: Bitcoin Difficulty Falls 5.94%, Down 14.6% From Its October High",
+    "link": "https://cryptopotato.com/second-straight-cut-bitcoin-difficulty-falls-5-94-down-14-6-from-its-october-high/",
+    "summary": "Although the new figure is not as low as the June bottom, it's just inches above it.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2024/01/Bitcoin_Network_Upgrade.jpg",
+    "publishedAt": "2026-12-27T11:21:22.000Z",
+    "collectedAt": "2026-12-28T04:40:23.936Z",
+    "corroboratingSources": 1,
+    "fingerprint": "2ba1105ac217d105aa9132f2",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-28T04:40:28.807Z",
+    "outcome": {
+      "event": {
+        "title": "Second Straight Cut: Bitcoin Difficulty Falls 5.94%, Down 14.6% From Its October High",
+        "fingerprint": "2ba1105ac217d105aa9132f2"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2302,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Solana Co-Founder Shares 2027 Predictions: No Fed Rate Cuts and $1 Trillion for Stablecoins",
+    "link": "https://u.today/solana-co-founder-shares-2027-predictions-no-fed-rate-cuts-and-1-trillion-for-stablecoins",
+    "summary": "Solana co-founder Anatoly Yakovenko left SOL out of his five predictions for 2027, but says his $1 trillion stablecoin forecast still stands.",
+    "image": null,
+    "publishedAt": "2026-12-27T10:37:15.000Z",
+    "collectedAt": "2026-12-28T04:40:23.936Z",
+    "corroboratingSources": 1,
+    "fingerprint": "fb2dba110c8d9b9ca53ece1a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-28T04:40:30.390Z",
+    "outcome": {
+      "event": {
+        "title": "Solana Co-Founder Shares 2027 Predictions: No Fed Rate Cuts and $1 Trillion for Stablecoins",
+        "fingerprint": "fb2dba110c8d9b9ca53ece1a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2303,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

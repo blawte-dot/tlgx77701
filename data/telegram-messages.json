@@ -15283,5 +15283,40 @@
     "hasImage": true,
     "eventFingerprint": "999f99e552973d54801d3394",
     "timestamp": "2026-12-27T23:28:10.390Z"
+  },
+  {
+    "messageId": 2299,
+    "text": "Holiday security breaches and a brief return to the $50,000 level defined a volatile year-end for crypto markets.\n\nCoinbase was among the firms targeted by hackers over the holiday period, as digital threats persisted despite the festive lull. \n\nOn the development front, Ethereum contributors have begun formalizing strategies to fortify the network against future quantum computing risks.\n\nBitcoin briefly climbed past $50,000 during the session, marking a notable milestone for investors before settling back into a period of price discovery.",
+    "hasImage": true,
+    "eventFingerprint": "0d48a64aeaae23b7b7935ca8",
+    "timestamp": "2026-12-28T04:40:25.758Z"
+  },
+  {
+    "messageId": 2300,
+    "text": "Predictive markets are surfacing new details in the Israeli officer case.\n\nIndictment documents reveal that the individual charged with leaking classified information regarding Iran strike plans also placed bets on a Yemen strike. \n\nThese wagers were executed just 23 minutes before public warnings were issued.\n\nWhile Israeli media has focused on the Iran-related leaks, the connection to the Yemen strike activity remains notably absent from local reporting. The Block confirmed the timeline, which raises further questions about the extent of the insider information utilized in these trades.",
+    "hasImage": true,
+    "eventFingerprint": "267a96c957a67e4b0028becb",
+    "timestamp": "2026-12-28T04:40:26.833Z"
+  },
+  {
+    "messageId": 2301,
+    "text": "Strive Asset Management’s Bitcoin strategy is facing significant dilution concerns.\n\nThe firm added 40 BTC to its holdings this past week, yet current data shows each share now carries 94 fewer satoshis than before. This 95% drop in per-share accumulation highlights the friction between aggressive treasury expansion and equity dilution.\n\nCEO Matt Cole has signaled there may be one final Bitcoin acquisition planned for 2026. Whether this move stabilizes shareholder value or continues the trend of diminishing returns remains the primary question for investors tracking the fund's treasury performance.",
+    "hasImage": true,
+    "eventFingerprint": "e82a891226bd3547c482ddb9",
+    "timestamp": "2026-12-28T04:40:27.767Z"
+  },
+  {
+    "messageId": 2302,
+    "text": "Bitcoin mining difficulty has dropped for the second consecutive adjustment.\n\nThe network’s mining difficulty fell 5.94% today, marking a cumulative 14.6% decline since the October peak.\n\nWhile current metrics remain slightly above the June lows, the consistent downward trend indicates a significant cooling in network competition. Miners are navigating a period of thinner margins as the hash rate adjusts to the recent price environment.",
+    "hasImage": true,
+    "eventFingerprint": "2ba1105ac217d105aa9132f2",
+    "timestamp": "2026-12-28T04:40:28.786Z"
+  },
+  {
+    "messageId": 2303,
+    "text": "Stablecoins are positioning to become the dominant layer for global finance.\n\nSolana co-founder Anatoly Yakovenko is doubling down on a $1 trillion stablecoin market cap by 2027, while bracing for a reality where Federal Reserve rate cuts are off the table. Interestingly, he left SOL itself out of his primary long-term predictions.\n\nIf liquidity increasingly migrates into stablecoins rather than volatile assets, where does that leave the growth thesis for Layer 1 tokens? Do you see this as a necessary step for institutional maturity, or a sign that the market is shifting focus away from infrastructure plays?",
+    "hasImage": true,
+    "eventFingerprint": "fb2dba110c8d9b9ca53ece1a",
+    "timestamp": "2026-12-28T04:40:30.369Z"
   }
 ]
