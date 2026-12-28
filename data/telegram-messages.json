@@ -15353,5 +15353,40 @@
     "hasImage": true,
     "eventFingerprint": "9ce4d014f4a95ec329910d61",
     "timestamp": "2026-12-28T13:53:21.263Z"
+  },
+  {
+    "messageId": 2309,
+    "text": "Financial infrastructure across Asia is currently under a coordinated siege.\n\nAI-driven cyberattacks are surging, targeting banks, payment processors, and crypto platforms with unprecedented sophistication. \n\nCriminal syndicates are leveraging automation to bypass traditional security perimeters, forcing institutions into reactive defensive postures. \n\nReports indicate the campaign spans from China to key Southeast Asian hubs, exploiting vulnerabilities in digital ledger systems and retail banking interfaces. \n\nSecurity firms note that these automated exploits are evolving faster than legacy infrastructure can patch, leaving firms scrambling to secure assets against real-time, AI-augmented intrusions. \n\nThe scope of the breaches remains under investigation, but the scale of the coordinated activity suggests a significant shift in how threat actors are prioritizing financial targets in the region.",
+    "hasImage": true,
+    "eventFingerprint": "a88de3f8b2c8252c4030c662",
+    "timestamp": "2026-12-28T23:37:59.240Z"
+  },
+  {
+    "messageId": 2310,
+    "text": "The Pentagon is removing Chinese memory chipmaker CXMT from its blacklist, marking a rare shift in U.S.-China tech policy.\n\nThe delisting removes a significant barrier for Pentagon procurement, allowing the firm to re-enter potential supply chains. \n\nHowever, investors should distinguish between this move and existing export controls. The Department of Commerce maintains separate restrictions on the company, and a federal law remains in place that bans agencies from purchasing CXMT chips starting in December 2027.\n\nWhile this eases immediate procurement tensions, the long-term regulatory environment for the chipmaker remains constrained. The policy reversal signals a targeted adjustment rather than a broader thaw in semiconductor trade relations.",
+    "hasImage": true,
+    "eventFingerprint": "b31423191629356e0f5d7853",
+    "timestamp": "2026-12-28T23:38:00.321Z"
+  },
+  {
+    "messageId": 2311,
+    "text": "Is the era of the safe-haven hedge losing its edge?\n\nGold is currently on track for its worst performance since 2013, despite ongoing support from central bank acquisitions and steady ETF inflows. \n\nMeanwhile, Bitcoin is bracing for consecutive annual losses. The asset is facing a distinct shift in sentiment, marked by the first year of net outflows for U.S. spot Bitcoin ETFs.\n\nMarkets are recalibrating as traditional and digital stores of value contend with a complex macro landscape. 📉\n\n#Crypto",
+    "hasImage": true,
+    "eventFingerprint": "9d776b758aace3a1cab7998e",
+    "timestamp": "2026-12-28T23:38:02.513Z"
+  },
+  {
+    "messageId": 2312,
+    "text": "Eighty-six million dollars in corporate funds vanished from Coinbase wallets on Christmas Day.\n\nThe exchange has confirmed a deposit processing bug allowed unauthorized withdrawals of its own cash reserves. While Coinbase characterizes the impact as a \"small amount\" of corporate funds, on-chain data trackers estimate the total outflow between $80 million and $86 million.\n\nEngineers have since addressed the vulnerability. No customer accounts were reported compromised in the incident.",
+    "hasImage": true,
+    "eventFingerprint": "08c60f0d00fedaa46c5680ba",
+    "timestamp": "2026-12-28T23:38:03.520Z"
+  },
+  {
+    "messageId": 2313,
+    "text": "Is the traditional financial sector retreating from its digital asset ambitions?\n\nNomura Holdings is offloading its cryptocurrency subsidiary, Laser Digital, to the Marex Group. \n\nThe move follows significant trading losses incurred by the Japanese securities giant’s crypto arm. The acquisition marks a major consolidation in the institutional crypto space as Nomura pivots away from direct exposure.\n\n#Crypto",
+    "hasImage": true,
+    "eventFingerprint": "345c61aa8482ddeba3e23a40",
+    "timestamp": "2026-12-28T23:38:05.350Z"
   }
 ]

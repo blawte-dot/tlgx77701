@@ -93233,5 +93233,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "AI Cyberattacks Spread Across Asia as Banks, Payment Firms, and Crypto Platforms Face Security Breaches",
+    "link": "https://cryptopotato.com/ai-cyberattacks-spread-across-asia-as-banks-payment-firms-and-crypto-platforms-face-security-breaches/",
+    "summary": "From China to Southeast Asia, cybercriminals are finding new ways to exploit financial systems, as banks and crypto platforms are left scrambling.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2025/09/security-265130_640.jpg",
+    "publishedAt": "2026-12-28T21:20:19.000Z",
+    "collectedAt": "2026-12-28T23:37:56.941Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a88de3f8b2c8252c4030c662",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-28T23:37:59.285Z",
+    "outcome": {
+      "event": {
+        "title": "AI Cyberattacks Spread Across Asia as Banks, Payment Firms, and Crypto Platforms Face Security Breaches",
+        "fingerprint": "a88de3f8b2c8252c4030c662"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2309,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Pentagon Decides to Drop CXMT From Chinese Military List",
+    "link": "https://thedefiant.io/frontier/regulation/pentagon-decides-to-drop-cxmt-from-chinese-military-list",
+    "summary": "The delisting will lift a Pentagon procurement barrier once it takes effect. It does not change Commerce export controls or a separate law that restricts certain federal purchases involving CXMT chips starting in December 2027.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/6e08fde5813ce361523d443cc0da44f076d55388-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-28T14:13:51.000Z",
+    "collectedAt": "2026-12-28T23:37:56.941Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b31423191629356e0f5d7853",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-28T23:38:00.365Z",
+    "outcome": {
+      "event": {
+        "title": "Pentagon Decides to Drop CXMT From Chinese Military List",
+        "fingerprint": "b31423191629356e0f5d7853"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2310,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+    "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6JYK2EH5NQHTWBFQ5A01VV5/hi-biggest-disappointments-in-crypto-in-2021.jpg",
+    "publishedAt": "2026-12-28T19:17:10.000Z",
+    "collectedAt": "2026-12-28T23:37:56.941Z",
+    "corroboratingSources": 1,
+    "fingerprint": "9d776b758aace3a1cab7998e",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-28T23:38:02.558Z",
+    "outcome": {
+      "event": {
+        "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+        "fingerprint": "9d776b758aace3a1cab7998e"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2311,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
+    "link": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
+    "summary": "Bitcoin Magazine\n\nCoinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals\nCoinbase said a deposit processing bug let attackers take “a small amount” of its corporate cash on Christmas Day, while on-chain trackers counted $80 million to $86 million in withdrawals.\nThis post Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals first ap",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Coinbase-Launches-ChatGPT-Plugin-for-Trading-Bitcoin-Stocks-and-Derivatives-.jpg",
+    "publishedAt": "2026-12-28T16:03:41.000Z",
+    "collectedAt": "2026-12-28T23:37:56.941Z",
+    "corroboratingSources": 1,
+    "fingerprint": "08c60f0d00fedaa46c5680ba",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-28T23:38:03.556Z",
+    "outcome": {
+      "event": {
+        "title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
+        "fingerprint": "08c60f0d00fedaa46c5680ba"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2312,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Japanese Securities Giant Sells Crypto Arm",
+    "link": "https://u.today/japanese-securities-giant-sells-crypto-arm",
+    "summary": "Japan's largest securities firm, Nomura Holdings, is selling its cryptocurrency subsidiary Laser Digital to Marex Group after suffering millions in trading losses.",
+    "image": null,
+    "publishedAt": "2026-12-28T16:42:36.000Z",
+    "collectedAt": "2026-12-28T23:37:56.941Z",
+    "corroboratingSources": 1,
+    "fingerprint": "345c61aa8482ddeba3e23a40",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-28T23:38:05.394Z",
+    "outcome": {
+      "event": {
+        "title": "Japanese Securities Giant Sells Crypto Arm",
+        "fingerprint": "345c61aa8482ddeba3e23a40"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2313,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
