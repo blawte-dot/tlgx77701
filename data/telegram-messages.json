@@ -15423,5 +15423,40 @@
     "hasImage": true,
     "eventFingerprint": "8ddb91c9151364a0d5b19a44",
     "timestamp": "2026-12-29T05:55:27.368Z"
+  },
+  {
+    "messageId": 2319,
+    "text": "Ripple’s regulatory footprint just expanded, but the real impact remains a moving target.\n\nA recent listing from the Office of the Comptroller of the Currency (OCC) now categorizes Ripple’s national trust bank as an active entity. This update signals a functional shift in the firm's administrative standing within the U.S. financial system.\n\nHowever, a critical question lingers: does this grant Ripple direct access to Federal Reserve payment services? \n\nCurrent market data suggests this is an unconfirmed claim. While the OCC status is official, the actual operational integration with Fed systems has not been verified. Investors should distinguish between the receipt of a charter and the activation of high-level central bank infrastructure. \n\n#Ripple",
+    "hasImage": true,
+    "eventFingerprint": "c7e01d8f0911e9b2c3501d6c",
+    "timestamp": "2026-12-29T14:29:54.093Z"
+  },
+  {
+    "messageId": 2320,
+    "text": "Institutional crypto infrastructure is undergoing a quiet but significant consolidation.\n\nNomura has agreed to divest its entire stake in Laser Digital, its dedicated digital asset subsidiary, to the financial services firm Marex. The transition marks a strategic pivot for the Japanese banking giant, though the firm maintains it is not exiting the space entirely.\n\nInstead, Nomura and Marex have entered into a long-term partnership agreement alongside the sale. Laser Digital currently manages a client base exceeding 100 institutional entities, providing a ready-made footprint for Marex to expand its crypto-native offerings.\n\nThe deal is slated for completion in 2027. For now, the move signals a shift away from bank-owned crypto subsidiaries toward integration within broader, established brokerage ecosystems. 🏛️",
+    "hasImage": true,
+    "eventFingerprint": "03c3e158a6de915aefd84780",
+    "timestamp": "2026-12-29T14:29:57.783Z"
+  },
+  {
+    "messageId": 2321,
+    "text": "A single wallet address has been linked to over a dozen different crypto exploits, according to new research from CertiK.\n\nThe address was identified by security firm GoPlus as the origin point for the initial transaction in Monday’s Swerve Finance exploit. Investigators now believe this same wallet is tied to at least 12 distinct security incidents across the ecosystem. \n\nData confirms that at least two of these historical hacks resulted in losses exceeding $1 million each. \n\nThis pattern of activity highlights the increasing efficiency of repeat offenders in the DeFi space. Security analysts continue to trace the fund flows to determine if the incidents share a common operator or if the wallet is being utilized as a central hub for various malicious actors.",
+    "hasImage": true,
+    "eventFingerprint": "c048c62e3e62a01bef62cf39",
+    "timestamp": "2026-12-29T14:30:01.842Z"
+  },
+  {
+    "messageId": 2322,
+    "text": "Institutional complexity is turning Bitcoin exposure into a high-stakes math problem.\n\nA specific structured product tied to BlackRock’s Bitcoin ETF (IBIT) is drawing attention for its aggressive risk profile. Under the current terms, if the ETF closes below $18.613 on December 24, 2029, investors face a full-scale loss absorption scenario. \n\nIn this structure, even a marginal decline past that specific threshold forces holders to bear the entirety of the asset's drop, effectively stripping away the downside protection usually associated with traditional buffered notes. \n\nWhile these instruments offer yield potential in flat or bullish environments, the math highlights how institutional derivatives can amplify tail risk significantly. For those tracking IBIT, the focus remains on the specific price floors embedded within these complex contracts.",
+    "hasImage": true,
+    "eventFingerprint": "526d786689bf1435af036251",
+    "timestamp": "2026-12-29T14:30:04.953Z"
+  },
+  {
+    "messageId": 2323,
+    "text": "XRP has defied the 2026 volatility cycle to cement its place in institutional portfolios.\n\nDespite a year defined by aggressive market swings, XRP-focused exchange-traded funds have recorded $589 million in net inflows. This sustained capital commitment indicates a significant shift in how institutional investors view the asset's long-term utility versus its short-term price turbulence.\n\nThe inflows suggest that while retail sentiment remains fragile, institutional desks are actively accumulating, treating the current volatility as a window for entry. The data reflects a maturation in the XRP market, moving away from pure speculation and toward structured investment strategies.\n\nAs the year progresses, the resilience of these inflows will be a key metric for gauging institutional conviction in the face of ongoing macro uncertainty.\n\n#XRP",
+    "hasImage": true,
+    "eventFingerprint": "821d3e209aa8e471c4ab867b",
+    "timestamp": "2026-12-29T14:30:08.336Z"
   }
 ]

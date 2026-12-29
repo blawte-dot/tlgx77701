@@ -93643,5 +93643,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Ripple National Trust Bank Listed as Active by US Banking Regulator",
+    "link": "https://cryptopotato.com/ripple-national-trust-bank-listed-as-active-by-us-banking-regulator/",
+    "summary": "An OCC listing confirms Ripple's national trust bank is active, but direct access to Federal Reserve payment services remains unconfirmed.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2026/08/ripple_business_cover.jpg",
+    "publishedAt": "2026-12-29T10:49:20.000Z",
+    "collectedAt": "2026-12-29T14:29:49.895Z",
+    "corroboratingSources": 1,
+    "fingerprint": "c7e01d8f0911e9b2c3501d6c",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": true
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-29T14:29:54.117Z",
+    "outcome": {
+      "event": {
+        "title": "Ripple National Trust Bank Listed as Active by US Banking Regulator",
+        "fingerprint": "c7e01d8f0911e9b2c3501d6c"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2319,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Nomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership",
+    "link": "https://bitcoinmagazine.com/news/nomura-nmr-agrees-to-sell-laser-digital",
+    "summary": "Bitcoin Magazine\n\nNomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership\nNomura agreed on Monday to sell its entire stake in Laser Digital, a platform serving more than 100 clients, to Marex, with the sale expected to close in 2027.\nThis post Nomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Nomura-NMR-Agrees-to-Sell-Laser-Digital-to-Marex-MRX-as-Both-Firms-Seek-a-Partnership.jpg",
+    "publishedAt": "2026-12-29T12:39:25.000Z",
+    "collectedAt": "2026-12-29T14:29:49.895Z",
+    "corroboratingSources": 1,
+    "fingerprint": "03c3e158a6de915aefd84780",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-29T14:29:57.803Z",
+    "outcome": {
+      "event": {
+        "title": "Nomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership",
+        "fingerprint": "03c3e158a6de915aefd84780"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2320,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "CertiK Links Swerve Exploit Wallet to About a Dozen Hacks",
+    "link": "https://thedefiant.io/news/hacks/certik-links-swerve-exploit-wallet-to-about-a-dozen-hacks",
+    "summary": "Two of the incidents involved losses above $1 million. The wallet sent what GoPlus identified as the first transaction in Monday’s Swerve Finance exploit.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/05e604e545464930076d9c3b9274d5a67878c93b-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-29T08:53:48.000Z",
+    "collectedAt": "2026-12-29T14:29:49.895Z",
+    "corroboratingSources": 1,
+    "fingerprint": "c048c62e3e62a01bef62cf39",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-29T14:30:01.863Z",
+    "outcome": {
+      "event": {
+        "title": "CertiK Links Swerve Exploit Wallet to About a Dozen Hacks",
+        "fingerprint": "c048c62e3e62a01bef62cf39"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2321,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "How a one-cent move in BlackRock’s Bitcoin ETF could cost JPMorgan investors $300",
+    "link": "https://cryptoslate.com/how-a-one-cent-move-in-blackrocks-bitcoin-etf-could-cost-jpmorgan-investors-300/",
+    "summary": "If BlackRock’s Bitcoin ETF closes below $18.613 on Dec. 24, 2029, holders would absorb its entire decline.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/ibit-contract-payoff-cliff.webp",
+    "publishedAt": "2026-12-29T14:00:03.000Z",
+    "collectedAt": "2026-12-29T14:29:49.895Z",
+    "corroboratingSources": 1,
+    "fingerprint": "526d786689bf1435af036251",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-29T14:30:04.982Z",
+    "outcome": {
+      "event": {
+        "title": "How a one-cent move in BlackRock’s Bitcoin ETF could cost JPMorgan investors $300",
+        "fingerprint": "526d786689bf1435af036251"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2322,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "XRP ETFs Attract $589 Million in Inflows in 2026",
+    "link": "https://u.today/xrp-etfs-attract-589-million-in-inflows-in-2026",
+    "summary": "XRP ETFs have proven strong, maintaining substantial net inflows throughout 2026 despite the prolonged period of extreme volatility.",
+    "image": null,
+    "publishedAt": "2026-12-29T13:50:09.000Z",
+    "collectedAt": "2026-12-29T14:29:49.895Z",
+    "corroboratingSources": 1,
+    "fingerprint": "821d3e209aa8e471c4ab867b",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-29T14:30:08.358Z",
+    "outcome": {
+      "event": {
+        "title": "XRP ETFs Attract $589 Million in Inflows in 2026",
+        "fingerprint": "821d3e209aa8e471c4ab867b"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2323,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
