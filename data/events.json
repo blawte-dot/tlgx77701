@@ -93438,5 +93438,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Coinbase hacker probed crypto exchanges for 19 months before attack",
+    "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZW7N810KRJGYK09T6W6J2Y/hi-coinbase-hack.jpg",
+    "publishedAt": "2026-12-29T04:57:30.000Z",
+    "collectedAt": "2026-12-29T05:51:03.812Z",
+    "corroboratingSources": 1,
+    "fingerprint": "34a6dbf60e602a4462330cb1",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 5,
+    "processedAt": "2026-12-29T05:51:05.945Z",
+    "outcome": {
+      "event": {
+        "title": "Coinbase hacker probed crypto exchanges for 19 months before attack",
+        "fingerprint": "34a6dbf60e602a4462330cb1"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2314,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+    "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+    "summary": "The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges, industry experts said.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/4eba9c34ce7d85df8110b2eec67922156b004e9d-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-28T20:34:24.000Z",
+    "collectedAt": "2026-12-29T05:51:03.812Z",
+    "corroboratingSources": 1,
+    "fingerprint": "62286eba10f2d6677ebc1af4",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-29T05:51:07.054Z",
+    "outcome": {
+      "event": {
+        "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+        "fingerprint": "62286eba10f2d6677ebc1af4"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2315,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+    "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png",
+    "publishedAt": "2026-12-28T20:56:12.000Z",
+    "collectedAt": "2026-12-29T05:51:03.812Z",
+    "corroboratingSources": 1,
+    "fingerprint": "aad5197348daf3567dcca4c5",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 4,
+    "processedAt": "2026-12-29T05:51:08.396Z",
+    "outcome": {
+      "event": {
+        "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+        "fingerprint": "aad5197348daf3567dcca4c5"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2316,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+    "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+    "summary": "Sunday’s 5.94% cut left difficulty below its January starting point, with no further adjustment expected this year. CoinDesk’s review found annual increases even during the 2018 crash and China’s 2021 mining ban.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/09c7af12c3ed9c083ddc433486f71cdad7b77bfd-2560x1416.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-28T05:08:50.000Z",
+    "collectedAt": "2026-12-29T05:51:03.812Z",
+    "corroboratingSources": 2,
+    "fingerprint": "84a6696dfb14c4bbf538cd84",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3.5,
+    "processedAt": "2026-12-29T05:55:26.087Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+        "fingerprint": "84a6696dfb14c4bbf538cd84"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2317,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+    "link": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+    "summary": "Developer Jean Pablo has proposed a draft standard for hardware wallets to handle BIP-360 transactions.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/54946ad2d6ad14a79c141bb3f84a2e8730394705-1280x853.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-29T04:52:00.000Z",
+    "collectedAt": "2026-12-29T05:51:03.812Z",
+    "corroboratingSources": 1,
+    "fingerprint": "8ddb91c9151364a0d5b19a44",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 3,
+    "processedAt": "2026-12-29T05:55:27.397Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+        "fingerprint": "8ddb91c9151364a0d5b19a44"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2318,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
