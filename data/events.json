@@ -93848,5 +93848,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Decrypt",
+    "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+    "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+    "summary": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
+    "publishedAt": "2026-12-29T21:36:03.000Z",
+    "collectedAt": "2026-12-29T21:42:46.699Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b8e7df0563aaea829bb1ce20",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-29T21:42:49.493Z",
+    "outcome": {
+      "event": {
+        "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+        "fingerprint": "b8e7df0563aaea829bb1ce20"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2324,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
+    "link": "https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax",
+    "summary": "Bitcoin Magazine\n\nIndia’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax\nIndia's Standing Committee on Finance presented its report on virtual digital assets to Parliament on Tuesday and asked the tax board to assess the 30% tax and 1% TDS.\nThis post India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax first appeared on Bitcoin Magazine and is written ",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Indias-Parliamentary-Finance-Committee-Says-Country-Is-Not-Ready-for-Comprehensive-Crypto-Regulation-Urges-Review-of-30-Tax.jpg",
+    "publishedAt": "2026-12-29T19:50:17.000Z",
+    "collectedAt": "2026-12-29T21:42:46.699Z",
+    "corroboratingSources": 1,
+    "fingerprint": "794d91bec07e4444295170e4",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-29T21:42:50.767Z",
+    "outcome": {
+      "event": {
+        "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
+        "fingerprint": "794d91bec07e4444295170e4"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2325,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "BRICS Bank Plans a Distributed-Ledger Financing Platform",
+    "link": "https://thedefiant.io/converge/tradfi-and-fintech/brics-bank-plans-a-distributed-ledger-financing-platform",
+    "summary": "The New Development Bank’s $35 billion high case is for total financing approvals through 2031, not a target for the platform.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/afe73db5270c36787969bc024826725cb3c9ac05-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-29T21:08:15.000Z",
+    "collectedAt": "2026-12-29T21:42:46.699Z",
+    "corroboratingSources": 1,
+    "fingerprint": "c9fde87c5b35b02bf639bfaf",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-29T21:42:52.237Z",
+    "outcome": {
+      "event": {
+        "title": "BRICS Bank Plans a Distributed-Ledger Financing Platform",
+        "fingerprint": "c9fde87c5b35b02bf639bfaf"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2326,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Decrypt",
+    "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+    "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+    "summary": "Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also obtained the weights that could allow someone to recreate them independently.",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/google-decrypt-style-1-gID_7.png",
+    "publishedAt": "2026-12-29T20:34:57.000Z",
+    "collectedAt": "2026-12-29T21:42:46.699Z",
+    "corroboratingSources": 1,
+    "fingerprint": "609cebb46ac5f0e07c340b14",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-29T21:42:53.318Z",
+    "outcome": {
+      "event": {
+        "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+        "fingerprint": "609cebb46ac5f0e07c340b14"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2327,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Bitcoin’s latest AI security fears rest on findings independent researchers cannot verify",
+    "link": "https://cryptoslate.com/bitcoins-latest-ai-security-fears-rest-on-findings-independent-researchers-cannot-verify/",
+    "summary": "The labs put a date on their own security upgrades. An X post predicting trouble for Bitcoin and Ethereum remains unverified.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/01-investigation-desk.webp",
+    "publishedAt": "2026-12-29T10:10:38.000Z",
+    "collectedAt": "2026-12-29T21:42:46.699Z",
+    "corroboratingSources": 1,
+    "fingerprint": "25eee09dbfc3f6d85feaff0f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-29T21:42:54.452Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin’s latest AI security fears rest on findings independent researchers cannot verify",
+        "fingerprint": "25eee09dbfc3f6d85feaff0f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2328,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

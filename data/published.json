@@ -17667,5 +17667,45 @@
     "hasImage": true,
     "eventFingerprint": "821d3e209aa8e471c4ab867b",
     "timestamp": "2026-12-29T14:30:08.347Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2324,
+    "text": "A 19-month preparation period preceded the Christmas Day exploit that drained roughly $87 million from Coinbase users.\n\nBlockchain analytics firm BitOK has linked the breach to a sophisticated operation involving 340 test transactions and at least 57 compromised accounts. The methodical nature of the prep work suggests a highly coordinated effort to bypass security protocols well before the final heist took place.\n\nCoinbase has yet to publicly disclose the exact financial impact of the event or specific details regarding the vulnerability exploited. While the firm has confirmed it is investigating, the scale of the pre-attack testing indicates a level of technical planning rarely seen in standard phishing attempts.\n\nThe precision of the move highlights a growing trend of long-game tactics by sophisticated threat actors targeting major centralized exchanges. 🔍",
+    "hasImage": true,
+    "eventFingerprint": "b8e7df0563aaea829bb1ce20",
+    "timestamp": "2026-12-29T21:42:49.473Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2325,
+    "text": "India’s crypto tax regime is facing its first significant legislative challenge.\n\nThe Parliamentary Standing Committee on Finance submitted a new report to Parliament this week, signaling that the nation is not yet prepared for comprehensive crypto regulation. \n\nCrucially, the committee has formally urged the government to review the current tax structure. The existing 30% flat tax on crypto gains, coupled with the 1% Tax Deducted at Source (TDS), has been a point of contention for local industry participants who argue these measures stifle domestic innovation and drive liquidity toward offshore exchanges.\n\nWhile the report stops short of endorsing a specific legislative framework, the push for a tax assessment indicates that regulators are beginning to acknowledge the economic impact of the current policy.\n\nNo timeline for a potential policy pivot has been established. For now, the status quo remains in place as the government balances fiscal oversight with market viability.",
+    "hasImage": true,
+    "eventFingerprint": "794d91bec07e4444295170e4",
+    "timestamp": "2026-12-29T21:42:50.748Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2326,
+    "text": "The BRICS bloc is moving closer to blockchain-based trade settlement, but market expectations need recalibration.\n\nThe New Development Bank (NDB) is actively exploring a distributed-ledger platform to facilitate cross-border financing. However, recent speculation regarding the scale of this project has misinterpreted NDB’s long-term financial guidance.\n\nThe $35 billion figure circulating in headlines refers to the bank's total financing approvals projected through 2031. It is not, as some have claimed, a specific capital injection or volume target for the new platform.\n\nWhile the pivot toward decentralized rails signals a clear intent to reduce reliance on legacy financial infrastructure, the implementation remains in the early, structural phase. The bank’s focus is currently on efficiency and transparency for sovereign development projects, rather than an immediate launch of a global reserve currency alternative.\n\nInstitutional adoption of DLT for settlement is a long-term macro trend, but NDB’s progress remains a deliberate, incremental process.",
+    "hasImage": true,
+    "eventFingerprint": "c9fde87c5b35b02bf639bfaf",
+    "timestamp": "2026-12-29T21:42:52.219Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2327,
+    "text": "How secure is the foundation of the current AI boom?\n\nGoogle has confirmed that a hacker successfully breached its systems over the Christmas period, exfiltrating source code related to two of its Gemini AI models.\n\nThe company has yet to clarify if the stolen data includes the model weights. If obtained, these weights could potentially allow an unauthorized party to independently recreate the technology, bypassing Google’s proprietary safeguards.\n\nInvestigations are ongoing, and the full extent of the data exposure remains unconfirmed. We are monitoring for further disclosures regarding the scope of this breach.",
+    "hasImage": true,
+    "eventFingerprint": "609cebb46ac5f0e07c340b14",
+    "timestamp": "2026-12-29T21:42:53.294Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2328,
+    "text": "Fearmongering is surging again regarding Bitcoin’s security, yet the \"threat\" remains entirely unverified.\n\nIndependent researchers have hit a wall trying to validate recent claims suggesting a looming vulnerability for both Bitcoin and Ethereum. Meanwhile, the labs behind these warnings are already moving to implement their own upgrades.\n\nWhen high-stakes security claims surface without verifiable data, does it signal a genuine technical oversight or is this simply noise designed to rattle the market? \n\n#Bitcoin",
+    "hasImage": true,
+    "eventFingerprint": "25eee09dbfc3f6d85feaff0f",
+    "timestamp": "2026-12-29T21:42:54.432Z"
   }
 ]
