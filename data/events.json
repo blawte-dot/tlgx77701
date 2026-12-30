@@ -94258,5 +94258,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "XRP Ledger (XRP) Proves It Can Hit 10,000 Payments a Second",
+    "link": "https://u.today/xrp-ledger-xrp-proves-it-can-hit-10000-payments-a-second",
+    "summary": "XRP Ledger code has passed 10,000 payments a second in a test, but XRP users will not see this speed on the main network yet.",
+    "image": null,
+    "publishedAt": "2026-12-30T09:16:45.000Z",
+    "collectedAt": "2026-12-30T10:16:05.420Z",
+    "corroboratingSources": 1,
+    "fingerprint": "cb5c63590b77e4d090e40490",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-30T10:16:08.687Z",
+    "outcome": {
+      "event": {
+        "title": "XRP Ledger (XRP) Proves It Can Hit 10,000 Payments a Second",
+        "fingerprint": "cb5c63590b77e4d090e40490"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2334,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Aave proposal could expose $139.6 million Ethereum staking strategy to premature liquidations",
+    "link": "https://cryptoslate.com/aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations/",
+    "summary": "LlamaRisk’s plan would lower the liquidation threshold for affected Ethereum loans to 93.5%, below StakeWise’s documented 94.5% exit trigger.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/boost-safeguard-staircase.webp",
+    "publishedAt": "2026-12-30T00:10:12.000Z",
+    "collectedAt": "2026-12-30T10:16:05.420Z",
+    "corroboratingSources": 1,
+    "fingerprint": "0022ed3944142f21d6c0b522",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-30T10:16:09.723Z",
+    "outcome": {
+      "event": {
+        "title": "Aave proposal could expose $139.6 million Ethereum staking strategy to premature liquidations",
+        "fingerprint": "0022ed3944142f21d6c0b522"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2335,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Google&#8217;s Gemini AI Hacked Over Christmas: What Did the Attacker Steal?",
+    "link": "https://cryptopotato.com/googles-gemini-ai-hacked-over-christmas-what-did-the-attacker-steal/",
+    "summary": "Bad actors exploited an employee credential vulnerability to obtain code from two of Google's newest AI models.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2020/12/Hacking-min.jpg",
+    "publishedAt": "2026-12-30T06:51:58.000Z",
+    "collectedAt": "2026-12-30T10:16:05.420Z",
+    "corroboratingSources": 1,
+    "fingerprint": "5ba98f84dffbe31537848358",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-30T10:16:10.846Z",
+    "outcome": {
+      "event": {
+        "title": "Google&#8217;s Gemini AI Hacked Over Christmas: What Did the Attacker Steal?",
+        "fingerprint": "5ba98f84dffbe31537848358"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2336,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "XRP Ledger Passes Major Quantum Security Test",
+    "link": "https://u.today/xrp-ledger-passes-major-quantum-security-test",
+    "summary": "The XRP Ledger has passed a major quantum security test, with developers successfully recovering four accounts after disabling legacy signatures on AlphaNet.",
+    "image": null,
+    "publishedAt": "2026-12-30T05:49:59.000Z",
+    "collectedAt": "2026-12-30T10:16:05.420Z",
+    "corroboratingSources": 1,
+    "fingerprint": "c0eeacabf619555f7b46f773",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-30T10:16:12.752Z",
+    "outcome": {
+      "event": {
+        "title": "XRP Ledger Passes Major Quantum Security Test",
+        "fingerprint": "c0eeacabf619555f7b46f773"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2337,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Bitcoin Extends $449 Million ETF Inflow Streak Ahead of ‘Evergreen’ January",
+    "link": "https://u.today/bitcoin-extends-449-million-etf-inflow-streak-ahead-of-evergreen-january",
+    "summary": "BlackRock and Fidelity led a $449 million return to spot Bitcoin ETFs just before January, which averages an 8.52% gain for Bitcoin.",
+    "image": null,
+    "publishedAt": "2026-12-29T15:09:30.000Z",
+    "collectedAt": "2026-12-30T10:16:05.420Z",
+    "corroboratingSources": 1,
+    "fingerprint": "304e4838a6b73d9cac770021",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-30T10:16:13.693Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin Extends $449 Million ETF Inflow Streak Ahead of ‘Evergreen’ January",
+        "fingerprint": "304e4838a6b73d9cac770021"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2338,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
