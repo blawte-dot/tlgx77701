@@ -94053,5 +94053,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+    "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1R2X6QDTJWYBD6TDST56T4/hi-bancor-excludes-japan-users.png",
+    "publishedAt": "2026-12-29T21:59:45.000Z",
+    "collectedAt": "2026-12-30T02:24:00.792Z",
+    "corroboratingSources": 2,
+    "fingerprint": "320874055e0c18c7ebbe43ae",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-30T02:24:02.896Z",
+    "outcome": {
+      "event": {
+        "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+        "fingerprint": "320874055e0c18c7ebbe43ae"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2329,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+    "summary": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2301078477-scaled.jpg",
+    "publishedAt": "2026-12-29T16:17:58.000Z",
+    "collectedAt": "2026-12-30T02:24:00.792Z",
+    "corroboratingSources": 1,
+    "fingerprint": "0b73fd417b226687fac91be5",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-30T02:24:03.895Z",
+    "outcome": {
+      "event": {
+        "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+        "fingerprint": "0b73fd417b226687fac91be5"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2330,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "21Shares to shutter 9 US crypto ETFs in January",
+    "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1ZSYTCRRXENE1JPJ1HF48W/japan-crypto-etf-stablecoin-sakura-spring-business-1.jpg",
+    "publishedAt": "2026-12-29T23:02:40.000Z",
+    "collectedAt": "2026-12-30T02:24:00.792Z",
+    "corroboratingSources": 1,
+    "fingerprint": "3eb00b272d940b1dca27aece",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-30T02:24:04.734Z",
+    "outcome": {
+      "event": {
+        "title": "21Shares to shutter 9 US crypto ETFs in January",
+        "fingerprint": "3eb00b272d940b1dca27aece"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2331,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+    "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0AQE1Q3M3CHEP2VRQQW2RC/canada-skating-hokey-ice-winter-playing-bitcoin.jpg",
+    "publishedAt": "2026-12-29T08:29:09.000Z",
+    "collectedAt": "2026-12-30T02:24:00.792Z",
+    "corroboratingSources": 1,
+    "fingerprint": "72a58f799aaa23817db5674b",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-30T02:24:05.638Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+        "fingerprint": "72a58f799aaa23817db5674b"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2332,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Decrypt",
+    "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+    "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+    "summary": "Lazarus Group and TraderTraitor are names for the North Korean hackers behind crypto's biggest thefts. Here's who they are and how they work.",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/12/hackers-coin-gID_5-pID_4.png",
+    "publishedAt": "2026-12-29T12:01:04.000Z",
+    "collectedAt": "2026-12-30T02:24:00.792Z",
+    "corroboratingSources": 1,
+    "fingerprint": "4deb5831b385429840665a14",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-30T02:24:06.855Z",
+    "outcome": {
+      "event": {
+        "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+        "fingerprint": "4deb5831b385429840665a14"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2333,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

@@ -15493,5 +15493,40 @@
     "hasImage": true,
     "eventFingerprint": "25eee09dbfc3f6d85feaff0f",
     "timestamp": "2026-12-29T21:42:54.413Z"
+  },
+  {
+    "messageId": 2329,
+    "text": "A veteran Solana lending protocol is shutting its doors.\n\nSave, formerly known as Solend, is winding down operations after more than five years on the network. The decision follows a recent exploit targeting three of its lending pools, resulting in a loss of approximately $10,000.\n\nWhile the exploit itself was relatively contained, the team cited evolving security risks—specifically those tied to AI-driven vulnerabilities—as a primary driver for the sunset. They stated that maintaining the platform in the current threat landscape is no longer viable.\n\nThis marks a significant exit for one of the original DeFi pillars on Solana. Users are now being urged to withdraw their liquidity as the platform transitions into a withdrawal-only mode.\n\nThe closure serves as a stark reminder of the fragile lifecycle of DeFi protocols, even those that have survived multiple market cycles. As automated threats become more sophisticated, the threshold for operational security is rising, forcing older infrastructure to either evolve or step aside.",
+    "hasImage": true,
+    "eventFingerprint": "320874055e0c18c7ebbe43ae",
+    "timestamp": "2026-12-30T02:24:02.861Z"
+  },
+  {
+    "messageId": 2330,
+    "text": "The \"Initia\" experiment just hit a hard reset.\n\nAfter losing $6.8 million to a string of exploits, the team is pulling the plug on their blockchain entirely. \n\nThe strategy now? Pack up the bags and migrate the token to Ethereum. It’s an expensive lesson in security, proving once again that in this industry, survival is often just a matter of finding a more crowded neighborhood to hide in. \n\n#Crypto",
+    "hasImage": true,
+    "eventFingerprint": "0b73fd417b226687fac91be5",
+    "timestamp": "2026-12-30T02:24:03.863Z"
+  },
+  {
+    "messageId": 2331,
+    "text": "Consolidation hits the crypto ETF market as 21Shares retreats from its US lineup.\n\nThe firm is shuttering nine of its exchange-traded products this January, including several Ethereum and Solana staking ETFs, as well as its Dogecoin product.\n\nManagement describes the move as a \"routine review\" of its US offerings. The decision reflects the ongoing struggle for liquidity and viability among smaller-cap and niche crypto ETPs in a market dominated by Bitcoin and Ethereum giants.",
+    "hasImage": true,
+    "eventFingerprint": "3eb00b272d940b1dca27aece",
+    "timestamp": "2026-12-30T02:24:04.703Z"
+  },
+  {
+    "messageId": 2332,
+    "text": "Institutional appetite is proving remarkably resilient despite the seasonal lull.\n\nUS spot Bitcoin ETFs saw $449 million in inflows over the last three days, building on the post-Christmas recovery. CoinShares data now highlights that total withdrawals for the year represent only 13% of the massive net inflows accumulated since these funds launched two years ago.\n\nWith such a small fraction of capital exiting after a significant run-up, does this suggest the current holder base is significantly more conviction-driven than in previous cycles, or are we simply seeing a delayed response to broader macro shifts?",
+    "hasImage": true,
+    "eventFingerprint": "72a58f799aaa23817db5674b",
+    "timestamp": "2026-12-30T02:24:05.607Z"
+  },
+  {
+    "messageId": 2333,
+    "text": "Who is really pulling the strings behind crypto’s largest institutional-scale heists?\n\nSecurity researchers have long identified the Lazarus Group and the affiliated TraderTraitor cluster as the primary state-sponsored entities behind North Korea’s digital asset thefts. \n\nThese actors focus on high-value targets, utilizing sophisticated social engineering, malware, and exploits to compromise exchanges and DeFi protocols. Their operations are distinct from common criminal syndicates, functioning instead as a vital revenue stream for the regime’s illicit programs.\n\nThe playbook relies on long-game infiltration rather than simple brute force. Identifying these patterns is now a central component of global exchange compliance and institutional security protocols.",
+    "hasImage": true,
+    "eventFingerprint": "4deb5831b385429840665a14",
+    "timestamp": "2026-12-30T02:24:06.824Z"
   }
 ]
