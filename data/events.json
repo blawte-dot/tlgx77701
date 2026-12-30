@@ -94463,5 +94463,200 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
+    "link": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
+    "summary": "Bitcoin Magazine\n\nCoinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing\nCoinbase said an attacker used a flaw in its Solana deposit processing to make fake deposits across 54 accounts, and that the attacker had tested the method since May 2025.\nThis post Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Gives-1-Million-to-Localhost-Research-for-Quantum-Resistant-Bitcoin-Signatures.jpg",
+    "publishedAt": "2026-12-30T16:16:26.000Z",
+    "collectedAt": "2026-12-30T18:14:48.843Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b3cc93c21d610893e5218968",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-30T18:15:04.855Z",
+    "outcome": {
+      "event": {
+        "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
+        "fingerprint": "b3cc93c21d610893e5218968"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2339,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Hong Kong Banks Tap HKMA for HK$35.3 Billion Overnight",
+    "link": "https://thedefiant.io/converge/tradfi-and-fintech/hong-kong-banks-tap-hkma-for-hk-35-3-billion-overnight",
+    "summary": "The draw was about 23 times the previous one and was reversed the next day. Standard Chartered said its outage delayed interbank payments and may have affected borrowing.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/a21ef40b768a5b388320243a90ef78b963d7fdf9-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-30T15:16:40.000Z",
+    "collectedAt": "2026-12-30T18:14:48.843Z",
+    "corroboratingSources": 1,
+    "fingerprint": "668d2423267b5a0d98e42eba",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-30T18:15:08.226Z",
+    "outcome": {
+      "event": {
+        "title": "Hong Kong Banks Tap HKMA for HK$35.3 Billion Overnight",
+        "fingerprint": "668d2423267b5a0d98e42eba"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2340,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Decrypt",
+    "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+    "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+    "summary": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase-phone-decrypt-style-01-gID_7.png",
+    "publishedAt": "2026-12-30T16:36:58.000Z",
+    "collectedAt": "2026-12-30T18:14:48.843Z",
+    "corroboratingSources": 1,
+    "fingerprint": "dec5897f0931b2e803c149bd",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-30T18:15:09.863Z",
+    "outcome": {
+      "event": {
+        "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+        "fingerprint": "dec5897f0931b2e803c149bd"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2341,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Decrypt",
+    "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+    "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+    "summary": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows.",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/09/bitcoin-etf-decrypt-style-01-gID_7.jpg",
+    "publishedAt": "2026-12-30T11:01:03.000Z",
+    "collectedAt": "2026-12-30T18:14:48.843Z",
+    "corroboratingSources": 1,
+    "fingerprint": "17c2ffb8cfb1e8d86da1383c",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-30T18:35:10.153Z",
+    "outcome": {
+      "event": {
+        "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+        "fingerprint": "17c2ffb8cfb1e8d86da1383c"
+      },
+      "x": null,
+      "telegram": {
+        "error": "Gemini API error (400) on gemini-3.8-flash-lite-tts: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Developer instruction is not enabled for this model\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Decrypt",
+    "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+    "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+    "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/dogecoin-decrypt-style-02-gID_7.png",
+    "publishedAt": "2026-12-30T17:01:02.000Z",
+    "collectedAt": "2026-12-30T18:14:48.843Z",
+    "corroboratingSources": 2,
+    "fingerprint": "54d17525ea1a80d5d5cadb44",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6.5,
+    "processedAt": "2026-12-30T18:35:12.795Z",
+    "outcome": {
+      "event": {
+        "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+        "fingerprint": "54d17525ea1a80d5d5cadb44"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2342,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

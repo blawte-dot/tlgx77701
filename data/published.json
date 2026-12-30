@@ -17787,5 +17787,37 @@
     "hasImage": true,
     "eventFingerprint": "304e4838a6b73d9cac770021",
     "timestamp": "2026-12-30T10:16:13.679Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2339,
+    "text": "An $87.5 million exploit highlights the persistent risks lurking in complex blockchain integrations.\n\nCoinbase has officially disclosed the scale of a security breach involving its Solana deposit processing system. The exchange confirmed that an attacker leveraged a technical flaw to execute fraudulent deposits across 54 accounts.\n\nInternal investigations reveal the attacker had been testing the vulnerability since May 2025 before executing the final exploit over the Christmas period.\n\nDespite the significant financial loss to the exchange, Coinbase’s Chief Security Officer asserts that no customer funds were impacted by the incident. The company maintains that the losses were contained within its own treasury operations.\n\nThe event serves as a reminder that even top-tier infrastructure remains vulnerable to sophisticated logic flaws in cross-chain bridge and deposit architecture.\n\n#Coinbase",
+    "hasImage": true,
+    "eventFingerprint": "b3cc93c21d610893e5218968",
+    "timestamp": "2026-12-30T18:15:04.836Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2340,
+    "text": "Liquidity stress spiked in Hong Kong this week as banks tapped the HKMA for HK$35.3 billion in overnight funds.\n\nThe borrowing volume was roughly 23 times larger than the previous draw, signaling significant friction in the interbank market. The funds were fully reversed the following day, suggesting the liquidity crunch was transient.\n\nStandard Chartered acknowledged that a technical outage hampered its ability to process interbank payments. The firm noted this disruption likely forced it to tap the central bank’s discount window to cover short-term settlement needs.\n\nWhile the situation has stabilized, the scale of the emergency borrowing highlights the fragility of settlement infrastructure when automated systems fail. Markets are now watching for any signs of residual volatility in the local funding environment.\n\n#HongKong",
+    "hasImage": true,
+    "eventFingerprint": "668d2423267b5a0d98e42eba",
+    "timestamp": "2026-12-30T18:15:08.213Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2341,
+    "text": "A major security breach at Coinbase has exposed critical vulnerabilities in network-specific deposit infrastructure.\n\nThe exchange confirmed an $87.5 million loss occurring on Christmas Day. According to the company, an attacker exploited a specific bug within their Solana deposit software to authorize unauthorized withdrawals.\n\nThe incident highlights the inherent risks of managing cross-chain integrations at scale. Coinbase states the flaw has been addressed, but the event serves as a stark reminder that even tier-one custodians are susceptible to code-level exploits. \n\nUsers should remain cautious of any platform-wide technical anomalies or service suspensions following reported deposit issues.",
+    "hasImage": true,
+    "eventFingerprint": "dec5897f0931b2e803c149bd",
+    "timestamp": "2026-12-30T18:15:09.849Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2342,
+    "text": "The institutional appetite for altcoin ETFs is proving much thinner than expected.\n\n21Shares is shuttering its Dogecoin, Ethereum Staking, and Solana Staking funds by early February, citing insufficient investor demand less than a year after their launch. \n\nThe move highlights a stark disconnect between retail fervor and the institutional products designed to capture it. If these specialized vehicles cannot gain traction during a volatile market cycle, does this signal that traditional investors remain firmly locked into Bitcoin-only strategies, or is the fee structure of these products simply failing to compete with self-custody?\n\nWhat is your take on the failure of these products: is the demand just not there, or are these issuers launching the wrong instruments?",
+    "hasImage": true,
+    "eventFingerprint": "54d17525ea1a80d5d5cadb44",
+    "timestamp": "2026-12-30T18:35:12.779Z"
   }
 ]
