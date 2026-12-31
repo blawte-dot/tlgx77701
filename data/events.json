@@ -95273,5 +95273,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+    "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4824V2PK2P4PSFCXS89MPH7/hi-time-is-our-best-friend-bitcoins-12-month-trajectory-to-etf.jpg",
+    "publishedAt": "2026-12-31T08:38:29.000Z",
+    "collectedAt": "2026-12-31T21:44:46.450Z",
+    "corroboratingSources": 1,
+    "fingerprint": "052ca0e6e45b0d4952a99418",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-31T21:44:48.667Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+        "fingerprint": "052ca0e6e45b0d4952a99418"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2358,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+    "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6R6HFGR0ZQXJ31EX11P2NV5/hi-how-zachxbt-traced-a-31m-bitcoin-donation-to-a-flagged-wallet.jpg",
+    "publishedAt": "2026-12-31T12:40:29.000Z",
+    "collectedAt": "2026-12-31T21:44:46.450Z",
+    "corroboratingSources": 1,
+    "fingerprint": "1b10ad6675489058e93e869f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-31T21:44:49.649Z",
+    "outcome": {
+      "event": {
+        "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+        "fingerprint": "1b10ad6675489058e93e869f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2359,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "Bitcoin came within $105 of a liquidation zone as Binance and Coinbase traders lined up on opposite sides",
+    "link": "https://cryptoslate.com/bitcoin-came-within-105-of-a-liquidation-zone-as-binance-and-coinbase-traders-lined-up-on-opposite-sides/",
+    "summary": "Crypto Reaper estimates $44.8 million in bullish bets could face liquidation near that level. CoinGecko showed heavier sell orders on Binance and more buying interest than selling on Coinbase.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/597139-5bf30-bitcoin-removable-support-bridge.webp",
+    "publishedAt": "2026-12-31T16:45:02.000Z",
+    "collectedAt": "2026-12-31T21:44:46.450Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f9dced30cebecb7c52d79a2d",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-31T21:44:50.877Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin came within $105 of a liquidation zone as Binance and Coinbase traders lined up on opposite sides",
+        "fingerprint": "f9dced30cebecb7c52d79a2d"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2360,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?",
+    "link": "https://cryptopotato.com/almost-all-fed-officials-saw-more-rate-hikes-in-2027-what-does-it-mean-for-bitcoin/",
+    "summary": "Lawmakers believe the median federal funds rate should be at 4.6% at the end of 2027, as Polymarket traders bet on two hikes next year.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2026/07/Bitcoin_Federal_Reserve.jpg",
+    "publishedAt": "2026-12-31T13:16:01.000Z",
+    "collectedAt": "2026-12-31T21:44:46.450Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a3c4afb30feb9e58a8610d88",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-31T21:44:51.936Z",
+    "outcome": {
+      "event": {
+        "title": "Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?",
+        "fingerprint": "a3c4afb30feb9e58a8610d88"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2361,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Binance Platform Announces Asset Delistings in 2027: This Stablecoin Affected",
+    "link": "https://u.today/binance-platform-announces-asset-delistings-in-2027-this-stablecoin-affected",
+    "summary": "Binance Loans will delist collateral assets including TrueUSD stablecoin (TUSD) in January 2027.",
+    "image": null,
+    "publishedAt": "2026-12-31T14:30:51.000Z",
+    "collectedAt": "2026-12-31T21:44:46.450Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a3e81e41ac9fe5d9b2c7e6d0",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-31T21:44:53.399Z",
+    "outcome": {
+      "event": {
+        "title": "Binance Platform Announces Asset Delistings in 2027: This Stablecoin Affected",
+        "fingerprint": "a3e81e41ac9fe5d9b2c7e6d0"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2362,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

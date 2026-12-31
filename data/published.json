@@ -17939,5 +17939,45 @@
     "hasImage": true,
     "eventFingerprint": "64eced59677b5b55b6ffc9bd",
     "timestamp": "2026-12-31T15:57:39.664Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2358,
+    "text": "Bitcoin ETFs are finishing 2026 in the red.\n\nDespite a $53 million inflow on the penultimate trading day of the year, US spot Bitcoin ETFs are locked into their first annual net outflow since their 2024 debut. \n\nInvestors have pulled a net total of $7.34 billion from these products throughout the year. This marks a significant shift in institutional appetite compared to the launch period. \n\nThe data highlights a cooling trend in spot market demand as the year comes to a close.",
+    "hasImage": true,
+    "eventFingerprint": "052ca0e6e45b0d4952a99418",
+    "timestamp": "2026-12-31T21:44:48.649Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2359,
+    "text": "Some hackers don’t just commit crimes; they build a startup.\n\nSecurity firm Arisk has linked the recent Bittensor exploiter to a trail of 19 separate incidents dating back to September. \n\nIt turns out the attacker wasn't just stealing funds—they were reinvesting the proceeds from earlier hits to scale their operation. It’s a grim reminder that in the current market, some of the most efficient capital allocators are the ones behind the keyboard. \n\nProfessionalism has officially entered the exploit space.",
+    "hasImage": true,
+    "eventFingerprint": "1b10ad6675489058e93e869f",
+    "timestamp": "2026-12-31T21:44:49.632Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2360,
+    "text": "Bitcoin volatility is testing major liquidity clusters as Binance and Coinbase order books diverge.\n\nPrice action recently dipped to within $105 of a critical liquidation zone. Data indicates that approximately $44.8 million in long positions could be flushed if the downward pressure holds.\n\nDiscrepancies between exchanges are sharpening: Binance is currently seeing a higher density of sell orders, while Coinbase maintains a net-long bias among its user base. \n\nMarket participants are watching for a potential cascade if these bullish bets are forced to cover.",
+    "hasImage": true,
+    "eventFingerprint": "f9dced30cebecb7c52d79a2d",
+    "timestamp": "2026-12-31T21:44:50.862Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2361,
+    "text": "The Federal Reserve is signaling a higher-for-longer regime that could stifle the next stage of the crypto cycle.\n\nUpdated projections from Fed officials place the median federal funds rate at 4.6% by the end of 2027. This outlook suggests that the path to a neutral policy environment remains obstructed, contradicting the market's hope for rapid monetary easing.\n\nPolymarket traders are currently pricing in at least two additional rate hikes for next year, reflecting a growing divide between institutional policy expectations and risk-on sentiment.\n\nElevated borrowing costs generally act as a headwind for non-yielding assets like Bitcoin. With liquidity remaining tighter than anticipated, the macro environment is shifting from a tailwind to a potential drag on price action.",
+    "hasImage": true,
+    "eventFingerprint": "a3c4afb30feb9e58a8610d88",
+    "timestamp": "2026-12-31T21:44:51.921Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2362,
+    "text": "Binance Loans is phasing out support for TrueUSD (TUSD) as collateral.\n\nThe platform confirmed that all TUSD collateral assets will be delisted from its loan services starting in January 2027. Users with active positions involving this stablecoin should prepare for the transition to avoid automated liquidation or margin call risks before the deadline.\n\n#Binance",
+    "hasImage": true,
+    "eventFingerprint": "a3e81e41ac9fe5d9b2c7e6d0",
+    "timestamp": "2026-12-31T21:44:53.382Z"
   }
 ]
