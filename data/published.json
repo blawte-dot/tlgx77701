@@ -17899,5 +17899,45 @@
     "hasImage": true,
     "eventFingerprint": "718420c063b78977c5737d33",
     "timestamp": "2026-12-31T07:39:47.091Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2353,
+    "text": "A major security lapse has compromised the Bittensor ecosystem. \n\nThe Bittensor Foundation confirmed that 229,000 TAO were stolen following an exploit targeting a wallet migration flaw. Investigators found that core developers had failed to apply a previously released security patch, leaving a critical vulnerability exposed.\n\nThe oversight allowed attackers to drain the funds before the fix could be implemented. While the network remains operational, the incident highlights persistent concerns regarding development oversight and internal security protocols in decentralized infrastructure. \n\n#Bittensor",
+    "hasImage": true,
+    "eventFingerprint": "e0c3100879151c27aa0447c5",
+    "timestamp": "2026-12-31T15:57:28.861Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2354,
+    "text": "Institutional legitimacy for Ripple has reached a new milestone, yet the ultimate prize remains elusive.\n\nRipple’s trust bank has officially been added to the Federal Reserve’s list of trust companies, placing the firm in the same registry as long-standing financial institutions like BNY Mellon and Rockefeller Capital Management.\n\nThis inclusion is a notable regulatory achievement, signaling deeper integration into the traditional banking infrastructure. It reinforces Ripple’s strategy of building credibility through compliance.\n\nHowever, a critical distinction remains: inclusion on this federal list is not synonymous with direct access to the Federal Reserve’s payment rails. \n\nBeing listed as a trust company provides operational legitimacy and regulatory oversight, but it does not grant the firm a Federal Reserve Master Account. Without that account, Ripple’s ability to interact directly with the U.S. central bank remains unconfirmed. \n\nThe move is a strategic step toward institutional adoption, but the gap between \"recognized bank\" and \"Fed participant\" persists.",
+    "hasImage": true,
+    "eventFingerprint": "7e1f5b0c129efc119b72ffeb",
+    "timestamp": "2026-12-31T15:57:31.062Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2355,
+    "text": "Federal Reserve policy is shifting under the radar as an internal deadline passes.\n\nThe central bank previously instructed regional Reserve Banks to pause decisions on new master accounts for high-scrutiny institutions. This moratorium was intended to hold steady while the Fed finalized a specific framework for a limited-purpose payment account. \n\nDecember 31 served as the target date for the conclusion of this pause.\n\nThe move is part of a broader effort to standardize how the Fed interacts with non-traditional financial firms. By creating a specialized account category, the Fed aims to manage risks associated with fintechs and crypto-native entities without granting them the full access typically reserved for traditional commercial banks.\n\nMarket participants are now watching for the release of the final eligibility criteria. The transition from a static pause to an active review process may soon clarify which institutions gain direct access to the Fed’s ledger—and which remain locked out.",
+    "hasImage": true,
+    "eventFingerprint": "71cecc3022631556fd0a5b38",
+    "timestamp": "2026-12-31T15:57:34.929Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2356,
+    "text": "One institutional powerhouse is doing the heavy lifting for Ethereum’s spot market.\n\nBlackRock’s iShares Ethereum Trust (ETHA) dominated flows on December 30, effectively acting as a buffer against broader selling pressure across the U.S.-listed Ether ETF cohort. \n\nWhile ETHA saw significant accumulation, Bitwise’s ETHB was the only fund to report net outflows for the session. The rest of the pack remained largely stagnant or saw negligible movement.\n\nThis divergence underscores a clear trend: institutional appetite remains highly concentrated in the largest, most liquid vehicles. Despite the late-year volatility, the demand for regulated ETH exposure shows no signs of cooling among traditional allocators. \n\nThe data suggests that even on quieter trading days, the market is increasingly defined by the activity of a few dominant players.",
+    "hasImage": true,
+    "eventFingerprint": "9d856dbbcf82102e693f52b0",
+    "timestamp": "2026-12-31T15:57:37.832Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2357,
+    "text": "Your VPN could be the reason your wallet is drained.\n\nKaspersky researchers have identified a malicious Android application masquerading as a legitimate VPN service. Once installed, the app functions as a backdoor, granting unauthorized parties access to sensitive data, including private keys for crypto wallets.\n\nThe threat highlights the persistent risks of sideloading apps or downloading unverified security software from unofficial sources. Users are advised to audit their device permissions immediately and stick to verified providers.\n\n#Security",
+    "hasImage": true,
+    "eventFingerprint": "64eced59677b5b55b6ffc9bd",
+    "timestamp": "2026-12-31T15:57:39.664Z"
   }
 ]

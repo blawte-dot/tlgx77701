@@ -95068,5 +95068,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
+    "summary": "Bittensor developers had not applied a previously released security fix when attackers exploited a wallet migration flaw to steal TAO.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2025/07/bittensor-tao-decentralized-ai.jpg",
+    "publishedAt": "2026-12-31T14:37:52.000Z",
+    "collectedAt": "2026-12-31T15:57:26.429Z",
+    "corroboratingSources": 1,
+    "fingerprint": "e0c3100879151c27aa0447c5",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-31T15:57:28.880Z",
+    "outcome": {
+      "event": {
+        "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+        "fingerprint": "e0c3100879151c27aa0447c5"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2353,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Ripple Joins BNY Mellon and Rockefeller on Federal Trust Bank List",
+    "link": "https://u.today/ripple-joins-bny-mellon-and-rockefeller-on-federal-trust-bank-list",
+    "summary": "Ripple's trust bank now shares a federal list with BNY Mellon and Rockefeller, but the XRP -linked company still has no confirmed access to the Fed.",
+    "image": null,
+    "publishedAt": "2026-12-31T10:27:05.000Z",
+    "collectedAt": "2026-12-31T15:57:26.429Z",
+    "corroboratingSources": 1,
+    "fingerprint": "7e1f5b0c129efc119b72ffeb",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-31T15:57:31.080Z",
+    "outcome": {
+      "event": {
+        "title": "Ripple Joins BNY Mellon and Rockefeller on Federal Trust Bank List",
+        "fingerprint": "7e1f5b0c129efc119b72ffeb"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2354,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Dec. 31 Was a Target for Ending the Fed’s Account Pause",
+    "link": "https://thedefiant.io/converge/regulation/dec-31-was-a-target-for-ending-the-fed-s-account-pause",
+    "summary": "The Fed asked regional Reserve Banks to defer decisions for the institutions it scrutinizes most closely while it develops a limited payment account.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/ae7081e95eaa5ae8ee85e5711526d7bcf5d8dcab-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-31T15:42:54.000Z",
+    "collectedAt": "2026-12-31T15:57:26.429Z",
+    "corroboratingSources": 1,
+    "fingerprint": "71cecc3022631556fd0a5b38",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2026-12-31T15:57:34.945Z",
+    "outcome": {
+      "event": {
+        "title": "Dec. 31 Was a Target for Ending the Fed’s Account Pause",
+        "fingerprint": "71cecc3022631556fd0a5b38"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2355,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "One BlackRock fund kept US Ether ETFs from ending the day in the red",
+    "link": "https://cryptoslate.com/one-blackrock-fund-kept-us-ether-etfs-from-ending-the-day-in-the-red/",
+    "summary": "On Dec. 30, ETHA led US Ether ETFs in inflows while ETHB was the only fund to record a net outflow.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/597156-5bf30-ether-fund-ledger-rolls.webp",
+    "publishedAt": "2026-12-31T15:45:23.000Z",
+    "collectedAt": "2026-12-31T15:57:26.429Z",
+    "corroboratingSources": 1,
+    "fingerprint": "9d856dbbcf82102e693f52b0",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-31T15:57:37.852Z",
+    "outcome": {
+      "event": {
+        "title": "One BlackRock fund kept US Ether ETFs from ending the day in the red",
+        "fingerprint": "9d856dbbcf82102e693f52b0"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2356,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Block",
+    "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+    "summary": "Kaspersky said it uncovered an Android backdoor disguised as a VPN application that can allow hackers steal crypto wallet keys.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2024/07/20240710_Cypherpunks_News_1.jpg",
+    "publishedAt": "2026-12-31T14:54:45.000Z",
+    "collectedAt": "2026-12-31T15:57:26.429Z",
+    "corroboratingSources": 1,
+    "fingerprint": "64eced59677b5b55b6ffc9bd",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2026-12-31T15:57:39.682Z",
+    "outcome": {
+      "event": {
+        "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
+        "fingerprint": "64eced59677b5b55b6ffc9bd"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2357,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
