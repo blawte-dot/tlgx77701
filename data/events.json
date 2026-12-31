@@ -94658,5 +94658,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
+    "link": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+    "summary": "Some 91,000 TAO has reportedly been recovered, while the attacker converted tokens moved across three blockchains into more than $12 million in ether.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/46896a614298dcf705810c12a113e9dab6ce84fb-4416x2488.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-30T13:01:01.000Z",
+    "collectedAt": "2026-12-31T00:18:25.873Z",
+    "corroboratingSources": 2,
+    "fingerprint": "76e2f0e68ad3ec852f65de4a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": true
+    },
+    "verified": true,
+    "importance": 6.5,
+    "processedAt": "2026-12-31T00:19:25.888Z",
+    "outcome": {
+      "event": {
+        "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
+        "fingerprint": "76e2f0e68ad3ec852f65de4a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2343,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+    "link": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+    "summary": "\"Almost all\" participants said further rate hikes would be appropriate, according to the minutes of the Federal Open Market Committee's early December policy meeting.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/478cd68540a907e1a2111186e0144a0c1edc2676-5088x2862.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-30T19:32:04.000Z",
+    "collectedAt": "2026-12-31T00:18:25.873Z",
+    "corroboratingSources": 1,
+    "fingerprint": "50fb61acb8b10a918c2d0d3c",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-31T00:19:26.934Z",
+    "outcome": {
+      "event": {
+        "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+        "fingerprint": "50fb61acb8b10a918c2d0d3c"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2344,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+    "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+    "summary": "The exchange said customer assets were untouched, and the attacker rehearsed the exploit for months.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/95065965bd9d8b2fdbe8c67714967407854d20e5-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-30T15:11:40.000Z",
+    "collectedAt": "2026-12-31T00:18:25.873Z",
+    "corroboratingSources": 1,
+    "fingerprint": "80f8922822e11db696a68587",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-31T00:19:28.260Z",
+    "outcome": {
+      "event": {
+        "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+        "fingerprint": "80f8922822e11db696a68587"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2345,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Fed officials float larger rate hikes as inflation progress stalls",
+    "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB46S4B20W46GAH1G5VG2TCR/us-federal-reserve-rate-1.jpg",
+    "publishedAt": "2026-12-30T21:46:13.000Z",
+    "collectedAt": "2026-12-31T00:18:25.873Z",
+    "corroboratingSources": 1,
+    "fingerprint": "cc49df90e43fafa348620158",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-31T00:19:29.482Z",
+    "outcome": {
+      "event": {
+        "title": "Fed officials float larger rate hikes as inflation progress stalls",
+        "fingerprint": "cc49df90e43fafa348620158"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2346,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+    "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M668WKWWM9YJGJA1PV483QEA/zcash-proposal-grant-allocation.jpg",
+    "publishedAt": "2026-12-30T20:04:25.000Z",
+    "collectedAt": "2026-12-31T00:18:25.873Z",
+    "corroboratingSources": 1,
+    "fingerprint": "c9fbf2f2f82eb2a64f172cc3",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-31T00:19:30.589Z",
+    "outcome": {
+      "event": {
+        "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+        "fingerprint": "c9fbf2f2f82eb2a64f172cc3"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2347,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

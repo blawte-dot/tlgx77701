@@ -17819,5 +17819,45 @@
     "hasImage": true,
     "eventFingerprint": "54d17525ea1a80d5d5cadb44",
     "timestamp": "2026-12-30T18:35:12.779Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2343,
+    "text": "Is Bittensor’s recovery effort enough to restore market confidence?\n\nUnconfirmed reports indicate a significant security breach targeting Bittensor, with attackers allegedly moving roughly $36 million in TAO. While there are claims that 91,000 TAO has already been recovered, the attacker reportedly converted a portion of the stolen funds into $12 million worth of ETH across three different blockchains.\n\nThe project leadership has publicly pledged to repay affected users, attempting to mitigate the fallout of this exploit. \n\nWith the incident trending across major outlets, the focus now shifts to the integrity of the network's bridge protocols and the long-term impact on TAO’s valuation. \n\nDoes a pledge to reimburse victims effectively neutralize the risk of a project-wide sell-off in a scenario like this, or does the technical vulnerability permanently damage the asset's",
+    "hasImage": true,
+    "eventFingerprint": "76e2f0e68ad3ec852f65de4a",
+    "timestamp": "2026-12-31T00:19:25.864Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2344,
+    "text": "The Federal Reserve just signaled a longer road ahead for interest rate hikes.\n\nMinutes from the early December FOMC meeting reveal that \"almost all\" committee participants believe further rate increases are appropriate to combat inflation. The document underscores a collective determination to keep policy restrictive despite mounting concerns over economic growth.\n\nMarkets reacted immediately to the hawkish tone. The Nasdaq fell to session lows following the release, reflecting investor anxiety over the potential for a prolonged tightening cycle.",
+    "hasImage": true,
+    "eventFingerprint": "50fb61acb8b10a918c2d0d3c",
+    "timestamp": "2026-12-31T00:19:26.913Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2345,
+    "text": "A months-long rehearsal for a $87.5 million heist highlights a chilling reality for crypto infrastructure.\n\nCoinbase confirmed that a Solana deposit bug was the gateway for this exploit, though they maintain that corporate funds were the only target and customer assets remain secure. The sophisticated nature of this attack suggests the perpetrator was waiting for the exact moment of vulnerability.\n\nDoes the fact that a major exchange was susceptible to a months-long \"rehearsal\" change your view on the current security robustness of major L1 integrations, or is this simply the cost of doing business in a nascent industry?\n\n#Solana",
+    "hasImage": true,
+    "eventFingerprint": "80f8922822e11db696a68587",
+    "timestamp": "2026-12-31T00:19:28.245Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2346,
+    "text": "The Federal Reserve is signaling a shift toward more aggressive monetary policy.\n\nMinutes from the December meeting reveal that nearly all policymakers now anticipate further rate hikes to combat persistent inflation. Progress on cooling the economy has stalled, forcing the central bank to maintain a restrictive stance.\n\nBitcoin is holding steady near $48,500 despite the hawkish tone. Markets are now recalibrating expectations for the upcoming year as the prospect of higher-for-longer interest rates gains traction.\n\n#Macro",
+    "hasImage": true,
+    "eventFingerprint": "cc49df90e43fafa348620158",
+    "timestamp": "2026-12-31T00:19:29.466Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2347,
+    "text": "Zcash is mounting a significant recovery as ZEC approaches the $1,000 mark.\n\nThe token has rallied more than 80% year-to-date, bucking broader market trends. Institutional interest remains a primary driver, with ETF inflows now exceeding $260 million. \n\nDevelopers are concurrently pushing ahead with network security upgrades aimed at long-term stability. This marks a potential back-to-back year of gains for the privacy-focused asset.\n\n#Zcash",
+    "hasImage": true,
+    "eventFingerprint": "c9fbf2f2f82eb2a64f172cc3",
+    "timestamp": "2026-12-31T00:19:30.574Z"
   }
 ]
