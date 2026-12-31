@@ -94863,5 +94863,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Chinese Banks Bring Back Manual Checks After Payment Thefts",
+    "link": "https://thedefiant.io/frontier/ai/chinese-banks-bring-back-manual-checks-after-payment-thefts",
+    "summary": "Some transfers sent straight from company software to banks now face human review. Chinese police said hackers used AI to look for weaknesses in business software.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/6ab69e856f0ba61877fdce32716bc9f8b898f48d-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-31T00:48:10.000Z",
+    "collectedAt": "2026-12-31T07:39:39.710Z",
+    "corroboratingSources": 1,
+    "fingerprint": "0b37ba775f46cba597c08cdd",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 9,
+    "processedAt": "2026-12-31T07:39:42.196Z",
+    "outcome": {
+      "event": {
+        "title": "Chinese Banks Bring Back Manual Checks After Payment Thefts",
+        "fingerprint": "0b37ba775f46cba597c08cdd"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2348,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Bitcoin Reclaims $51K After Waystone Compromise: But Is the Security Threat Really Over?",
+    "link": "https://cryptopotato.com/bitcoin-reclaims-51k-after-waystone-compromise-but-is-the-security-threat-really-over/",
+    "summary": "The three BIPs are unmerged drafts with no deployment parameters, and the authors still recommend against relying on standalone secp256k1.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2025/09/bitcoin_green_cover.jpg",
+    "publishedAt": "2026-12-31T07:02:05.000Z",
+    "collectedAt": "2026-12-31T07:39:39.710Z",
+    "corroboratingSources": 1,
+    "fingerprint": "a6c05e4d773805f345b8170a",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 8,
+    "processedAt": "2026-12-31T07:39:43.737Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin Reclaims $51K After Waystone Compromise: But Is the Security Threat Really Over?",
+        "fingerprint": "a6c05e4d773805f345b8170a"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2349,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CoinDesk",
+    "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+    "link": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+    "summary": "Federal cyber officials flagged older encryption tools for immediate updates, including pairing-based cryptography, a method widely used across major blockchains, while cutting phase-out deadlines by years.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/50b7af90e499c5bbc3291d9e29b21fad2166871b-6001x4001.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "publishedAt": "2026-12-31T07:29:15.000Z",
+    "collectedAt": "2026-12-31T07:39:39.710Z",
+    "corroboratingSources": 1,
+    "fingerprint": "58e04d62c4a650d2f39d6d04",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-31T07:39:44.948Z",
+    "outcome": {
+      "event": {
+        "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+        "fingerprint": "58e04d62c4a650d2f39d6d04"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2350,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+    "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4XK0NCP28NNC39S4AD31HX/greenish-green-bitcoin-grow-up-3.jpg",
+    "publishedAt": "2026-12-31T02:14:05.000Z",
+    "collectedAt": "2026-12-31T07:39:39.710Z",
+    "corroboratingSources": 1,
+    "fingerprint": "ac4ad38835e735696053ff92",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-31T07:39:46.117Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+        "fingerprint": "ac4ad38835e735696053ff92"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2351,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Bitcoin Magazine",
+    "title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom",
+    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
+    "summary": "Bitcoin Magazine\n\nBitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom\nThe bitcoin price traded near $48,600 Wednesday morning after an overnight bounce from $47,640.41, leaving bitcoin 44.5% lower for 2026 after a December sell-off driven by cryptography fears.\nThis post Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2025/12/Bitcoin-Price-Fights-For-90000-Despite-Fed-Rate-Cuts.jpg",
+    "publishedAt": "2026-12-30T13:57:01.000Z",
+    "collectedAt": "2026-12-31T07:39:39.710Z",
+    "corroboratingSources": 1,
+    "fingerprint": "718420c063b78977c5737d33",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2026-12-31T07:39:47.108Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom",
+        "fingerprint": "718420c063b78977c5737d33"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2352,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
