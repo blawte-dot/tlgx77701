@@ -95683,5 +95683,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoSlate",
+    "title": "XRP ETF investors face a cost that even a doubling in price cannot erase",
+    "link": "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year/",
+    "summary": "Someone who started 2026 with 1,000 shares in Grayscale&#039;s XRP ETF had about 40 fewer XRP backing those shares by the end of September, even if they hadn&#039;t sold a single one. It&#039;s a small enough expense to get lost in an afternoon&#039;s trading, and it&#039;s also one of the few costs of owning XRP…\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-fee-shaving.webp",
+    "publishedAt": "2027-01-01T08:30:20.000Z",
+    "collectedAt": "2027-01-01T10:39:25.188Z",
+    "corroboratingSources": 1,
+    "fingerprint": "526f21f8f8687694c57c5161",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2027-01-01T10:39:27.130Z",
+    "outcome": {
+      "event": {
+        "title": "XRP ETF investors face a cost that even a doubling in price cannot erase",
+        "fingerprint": "526f21f8f8687694c57c5161"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2368,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "XRP Ledger Kicks Off 2027 With Security Boost",
+    "link": "https://u.today/xrp-ledger-kicks-off-2027-with-security-boost",
+    "summary": "The XRP Ledger has kicked off 2027 with a security boost following the activation of its 16th and final amendment of 2026 on New Year's Eve.",
+    "image": null,
+    "publishedAt": "2027-01-01T05:35:31.000Z",
+    "collectedAt": "2027-01-01T10:39:25.188Z",
+    "corroboratingSources": 1,
+    "fingerprint": "7d7c5f96bd251b3a339b9193",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2027-01-01T10:39:29.430Z",
+    "outcome": {
+      "event": {
+        "title": "XRP Ledger Kicks Off 2027 With Security Boost",
+        "fingerprint": "7d7c5f96bd251b3a339b9193"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2369,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Arisk Links Wallet to 10 DeFi Attacks After WhaleBit Exploit",
+    "link": "https://thedefiant.io/news/hacks/arisk-links-wallet-to-10-defi-attacks-after-whalebit-exploit",
+    "summary": "The firm put five months of net inflows at about $544,000 across six blockchains, including activity it has not classified as attacks.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/4bb3483ebe40f9ebbc8ca053f5c6ff5384e2135e-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-31T13:55:23.000Z",
+    "collectedAt": "2027-01-01T10:39:25.188Z",
+    "corroboratingSources": 1,
+    "fingerprint": "11c2a4dcef4c172f888056cb",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2027-01-01T10:39:30.334Z",
+    "outcome": {
+      "event": {
+        "title": "Arisk Links Wallet to 10 DeFi Attacks After WhaleBit Exploit",
+        "fingerprint": "11c2a4dcef4c172f888056cb"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2370,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "Ethereum Price Analysis: ETH Faces a Crucial Test Between $1.55K and $1.7K",
+    "link": "https://cryptopotato.com/ethereum-price-analysis-eth-faces-a-crucial-test-between-1-55k-and-1-7k/",
+    "summary": "Ethereum&#8217;s rebound at the end of 2026 failed at $1.64K, and the asset slipped below $1.6K. It was propelled by several factors, including Vitalik Buterin&#8217;s revised quantum-safe account proposal, but fell short long before the key $1.7K resistance. The backdrop remains mixed. Spot ETH ETFs added $22M on December 30 but are still down almost [&#8230;]",
+    "image": "https://cryptopotato.com/wp-content/uploads/2026/12/ETH-D-3-1-scaled.jpg",
+    "publishedAt": "2027-01-01T08:50:07.000Z",
+    "collectedAt": "2027-01-01T10:39:25.188Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f9daa4c425e99c730a5c6e8d",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 5,
+    "processedAt": "2027-01-01T10:39:31.549Z",
+    "outcome": {
+      "event": {
+        "title": "Ethereum Price Analysis: ETH Faces a Crucial Test Between $1.55K and $1.7K",
+        "fingerprint": "f9daa4c425e99c730a5c6e8d"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2371,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Report: Goldman Sees AI’s Inflation Boost Reversing in 2028",
+    "link": "https://thedefiant.io/frontier/ai/report-goldman-sees-ai-s-inflation-boost-reversing-in-2028",
+    "summary": "The bank estimated that AI-related costs added about half a percentage point to annual US core PCE inflation in late 2026, including 0.2 point from how prices are measured, Investing.com reported.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/4c21da8d3220bedc9eb9f79d89293f97d9054f78-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2026-12-31T20:13:42.000Z",
+    "collectedAt": "2027-01-01T10:39:25.188Z",
+    "corroboratingSources": 1,
+    "fingerprint": "5b999c34fb6c1137207b97a6",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 5,
+    "processedAt": "2027-01-01T10:39:32.517Z",
+    "outcome": {
+      "event": {
+        "title": "Report: Goldman Sees AI’s Inflation Boost Reversing in 2028",
+        "fingerprint": "5b999c34fb6c1137207b97a6"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2372,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]

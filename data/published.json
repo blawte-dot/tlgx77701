@@ -18019,5 +18019,45 @@
     "hasImage": true,
     "eventFingerprint": "df0eb0b6ed3a756661a9aeaf",
     "timestamp": "2027-01-01T02:24:45.484Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2368,
+    "text": "Passive management fees are quietly eroding your XRP exposure.\n\nData shows that holding 1,000 shares in the Grayscale XRP ETF resulted in a loss of roughly 40 XRP between the start of 2026 and the end of September. Even if the asset doubles in value, that lost principal is gone for good.\n\nFor long-term holders, is the convenience of an ETF wrapper worth sacrificing 4% of your underlying asset base over a nine-month window? Or does this effectively turn a \"buy and hold\" strategy into a losing battle against the fund's expense ratio? \n\n#XRP",
+    "hasImage": true,
+    "eventFingerprint": "526f21f8f8687694c57c5161",
+    "timestamp": "2027-01-01T10:39:27.118Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2369,
+    "text": "16 amendments in a single year: the XRP Ledger’s development pace has shifted into a new gear.\n\nThe activation of the final 2026 amendment on New Year’s Eve signals a continued focus on hardened infrastructure for the network. As the ecosystem prioritizes security updates over raw speed or feature bloat, the question remains: does this technical rigor satisfy the requirements for institutional adoption, or is the market waiting for a different catalyst?\n\nHow much weight do you place on network-level security upgrades like this compared to broader macro sentiment when evaluating XRP’s long-term utility?",
+    "hasImage": true,
+    "eventFingerprint": "7d7c5f96bd251b3a339b9193",
+    "timestamp": "2027-01-01T10:39:29.418Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2370,
+    "text": "Is your DeFi wallet linked to a serial exploit vector?\n\nSecurity firm Arisk has identified a single entity behind at least 10 DeFi attacks, including the recent WhaleBit exploit. \n\nData shows approximately $544,000 in net inflows over the last five months. These funds were traced across six different blockchains. \n\nResearchers noted that the entity’s activity includes suspicious movements not yet officially classified as direct attacks. The firm is continuing to monitor the wallet clusters for further movement.",
+    "hasImage": true,
+    "eventFingerprint": "11c2a4dcef4c172f888056cb",
+    "timestamp": "2027-01-01T10:39:30.323Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2371,
+    "text": "Ethereum is currently allergic to the $1.7K level.\n\nThe recent rebound attempt stalled out at $1.64K, proving once again that sentiment remains fragile despite Vitalik’s latest efforts to future-proof the network. \n\nWhile spot ETH ETFs saw a $22M inflow on December 30, the buying power wasn't enough to sustain a breakout. Price has since retreated below the $1.6K mark, leaving the asset trapped in a familiar range. \n\nFor now, the bulls are losing the staring contest with the $1.55K–$1.7K resistance zone.",
+    "hasImage": true,
+    "eventFingerprint": "f9daa4c425e99c730a5c6e8d",
+    "timestamp": "2027-01-01T10:39:31.538Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2372,
+    "text": "AI’s current boost to inflation is temporary, according to new Goldman Sachs projections.\n\nThe bank estimates that AI-related investments added roughly 0.5% to annual US core PCE inflation as of late 2026. This figure includes a 0.2% contribution linked specifically to how these costs are statistically measured.\n\nAnalysts expect this inflationary tailwind to reverse by 2028. The shift suggests that while AI adoption is currently acting as a price lever, the long-term impact on the core index may dissipate as capital expenditure cycles mature.",
+    "hasImage": true,
+    "eventFingerprint": "5b999c34fb6c1137207b97a6",
+    "timestamp": "2027-01-01T10:39:32.507Z"
   }
 ]
