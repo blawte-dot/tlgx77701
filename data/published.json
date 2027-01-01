@@ -18059,5 +18059,45 @@
     "hasImage": true,
     "eventFingerprint": "5b999c34fb6c1137207b97a6",
     "timestamp": "2027-01-01T10:39:32.507Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2373,
+    "text": "The new year is hours old and the security threats are already live.\n\nUnconfirmed reports indicate that cross-chain trading platform Relay has fallen victim to an exploit, with early estimates placing losses at $10.9 million. \n\nIf verified, this would mark the first significant breach of 2027. Details regarding the nature of the vulnerability remain scarce as on-chain analysts monitor the movement of the compromised funds. \n\nWe are tracking the situation for further confirmation from the protocol team.",
+    "hasImage": true,
+    "eventFingerprint": "dcd90dd5608032c57a4cf749",
+    "timestamp": "2027-01-01T18:42:33.347Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2374,
+    "text": "3 major headwinds dismantled the bullish consensus for 2026.\n\nRising interest rates, persistent political gridlock, and an escalating wave of security breaches have left many high-conviction forecasts looking disconnected from reality. \n\nThe industry’s optimistic outlook at the start of the year has faced a reality check that few analysts accurately modeled.\n\nAs we look at how these macro and structural pressures shifted the trajectory of the market, which of these three factors do you believe is currently the most significant threat to a sustained recovery?",
+    "hasImage": true,
+    "eventFingerprint": "bf30c42f2c62b249a60e34c6",
+    "timestamp": "2027-01-01T18:42:34.702Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2375,
+    "text": "Solana is quietly reshaping the institutional landscape.\n\nData indicates that Solana-based investment products have now outpaced both Bitcoin and XRP in total net flows for the year. This shift reflects a meaningful change in capital allocation patterns as investors diversify beyond the primary market leaders.\n\nWhile Bitcoin remains the bedrock of the sector, the sustained institutional appetite for Solana suggests a broadening demand for alternative smart contract platforms. The figures, sourced via U.Today, highlight that Solana is currently capturing a larger share of new inflows than any other single-asset crypto product in the current cycle.\n\n#Solana",
+    "hasImage": true,
+    "eventFingerprint": "b592ff0e7bd3baab8f2bea9d",
+    "timestamp": "2027-01-01T18:42:36.172Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2376,
+    "text": "Cardano is facing a severe liquidity crunch to start the year.\n\nData shows an imbalance of 439% in ADA liquidations, signaling significant downward pressure on long positions. Bulls are currently struggling to defend key levels as the market reprices early 2027 momentum.\n\nTraders are watching for a potential sweep of local lows as the delta between long and short liquidations widens. High volatility remains the baseline for ADA until the order book stabilizes.",
+    "hasImage": true,
+    "eventFingerprint": "6adbffc69f4d05f98a24e7ae",
+    "timestamp": "2027-01-01T18:42:37.307Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2377,
+    "text": "The \"institutional adoption\" narrative just took a $7.3 billion reality check.\n\nUS spot Bitcoin ETFs closed out 2026 with their first annual net outflow on record. Despite a modest $155.9 million inflow in the final week, the damage was already done: a 43% drop in Bitcoin’s price and a massive exodus of capital.\n\nWall Street wanted the volatility, but it seems they didn't want the drawdown.",
+    "hasImage": true,
+    "eventFingerprint": "9d38dc70ef1f0ebfcc940739",
+    "timestamp": "2027-01-01T18:42:38.441Z"
   }
 ]

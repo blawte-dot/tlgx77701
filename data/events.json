@@ -95888,5 +95888,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "First Cryptocurrency Hack of 2027 Is Already Here",
+    "link": "https://u.today/first-cryptocurrency-hack-of-2027-is-already-here",
+    "summary": "Just hours into 2027, the cryptocurrency industry has already suffered a major security incident, with cross-chain trading platform Relay reportedly losing $10.9 million in an exploit.",
+    "image": null,
+    "publishedAt": "2027-01-01T14:02:45.000Z",
+    "collectedAt": "2027-01-01T18:42:29.793Z",
+    "corroboratingSources": 1,
+    "fingerprint": "dcd90dd5608032c57a4cf749",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": true
+    },
+    "verified": true,
+    "importance": 10,
+    "processedAt": "2027-01-01T18:42:33.366Z",
+    "outcome": {
+      "event": {
+        "title": "First Cryptocurrency Hack of 2027 Is Already Here",
+        "fingerprint": "dcd90dd5608032c57a4cf749"
+      },
+      "x": null,
+      "telegram": {
+        "format": "deep_dive",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2373,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "Where crypto’s biggest predictions went wrong in 2026",
+    "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1SEGZH7TVJ5FQK6NTHDG0S/bitcoin-plain-background.png",
+    "publishedAt": "2027-01-01T17:13:39.000Z",
+    "collectedAt": "2027-01-01T18:42:29.792Z",
+    "corroboratingSources": 1,
+    "fingerprint": "bf30c42f2c62b249a60e34c6",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2027-01-01T18:42:34.719Z",
+    "outcome": {
+      "event": {
+        "title": "Where crypto’s biggest predictions went wrong in 2026",
+        "fingerprint": "bf30c42f2c62b249a60e34c6"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2374,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Solana Leads XRP in Yearly ETF Flow",
+    "link": "https://u.today/solana-leads-xrp-in-yearly-etf-flow",
+    "summary": "Solana has surprisingly taken the lead over Bitcoin and XRP in overall yearly ETF flows as it has attracted more capital than every other product during the year.",
+    "image": null,
+    "publishedAt": "2027-01-01T16:48:23.000Z",
+    "collectedAt": "2027-01-01T18:42:29.793Z",
+    "corroboratingSources": 1,
+    "fingerprint": "b592ff0e7bd3baab8f2bea9d",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2027-01-01T18:42:36.187Z",
+    "outcome": {
+      "event": {
+        "title": "Solana Leads XRP in Yearly ETF Flow",
+        "fingerprint": "b592ff0e7bd3baab8f2bea9d"
+      },
+      "x": null,
+      "telegram": {
+        "format": "market_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2375,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Cardano Hit With 439% Liquidation Imbalance as 2027 Begins on the Wrong Foot for Bulls",
+    "link": "https://u.today/cardano-hit-with-439-liquidation-imbalance-as-2027-begins-on-the-wrong-foot-for-bulls",
+    "summary": "Cardano (ADA) bulls face early pressure in 2027 with 439% liquidation imbalance reported.",
+    "image": null,
+    "publishedAt": "2027-01-01T15:00:57.000Z",
+    "collectedAt": "2027-01-01T18:42:29.793Z",
+    "corroboratingSources": 1,
+    "fingerprint": "6adbffc69f4d05f98a24e7ae",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2027-01-01T18:42:37.322Z",
+    "outcome": {
+      "event": {
+        "title": "Cardano Hit With 439% Liquidation Imbalance as 2027 Begins on the Wrong Foot for Bulls",
+        "fingerprint": "6adbffc69f4d05f98a24e7ae"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2376,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "Cointelegraph",
+    "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+    "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8P56QEY5ZTNYVXX27FR5R2/coin-fall-bitcoin-etf.jpg",
+    "publishedAt": "2027-01-01T13:33:03.000Z",
+    "collectedAt": "2027-01-01T18:42:29.792Z",
+    "corroboratingSources": 1,
+    "fingerprint": "9d38dc70ef1f0ebfcc940739",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2027-01-01T18:42:38.457Z",
+    "outcome": {
+      "event": {
+        "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+        "fingerprint": "9d38dc70ef1f0ebfcc940739"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2377,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
