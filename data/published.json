@@ -17979,5 +17979,45 @@
     "hasImage": true,
     "eventFingerprint": "a3e81e41ac9fe5d9b2c7e6d0",
     "timestamp": "2026-12-31T21:44:53.382Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2363,
+    "text": "New York is loosening its grip on the stablecoin market.\n\nThe New York Department of Financial Services (NYDFS) has updated its regulatory framework, effectively easing listing restrictions that have been in place since 2023. \n\nUnder the new guidance, exchanges are no longer subject to the same rigid, pre-approved \"greenlist\" process for every asset. Instead, firms with approved policies can now review qualifying coins internally. \n\nThere is a catch: exchanges must provide the regulator with at least 10 business days’ written notice before adding a new stablecoin to their platform. \n\nThis shift moves the state toward a more discretionary, policy-based oversight model. While it grants crypto firms greater operational flexibility, the NYDFS maintains final authority to object to any listing it deems non-compliant with safety and soundness standards. ⚖️",
+    "hasImage": true,
+    "eventFingerprint": "d5b67783a7da85d92a558c28",
+    "timestamp": "2027-01-01T02:24:41.171Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2364,
+    "text": "Is a long-dormant SHIB whale finally taking profits?\n\nA wallet holder who accumulated Shiba Inu during the 2021 rally has broken years of silence. On-chain data shows the transfer of 234.9 billion SHIB—valued at approximately $700,000—to a Binance deposit address.\n\nThe movement marks a significant shift for a position that remained untouched through the token's historical highs and subsequent volatility. ⚖️",
+    "hasImage": true,
+    "eventFingerprint": "435f189f27d9571fb8e9e091",
+    "timestamp": "2027-01-01T02:24:42.585Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2365,
+    "text": "Large-scale XRP movement detected on Binance.\n\nOn-chain data shows an unidentified whale withdrawing 1.5 million XRP from the exchange today. \n\nThe withdrawal is part of a larger $40.48 million transfer involving five distinct assets, according to reports from Lookonchain. \n\nMarket participants are monitoring the wallet activity as these tokens move into cold storage.\n\n#XRP",
+    "hasImage": true,
+    "eventFingerprint": "c78b7828c5cb090ccbfca2ac",
+    "timestamp": "2027-01-01T02:24:43.369Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2366,
+    "text": "Zcash is facing a critical liquidity test at the $1,082 mark.\n\nMarket data shows $27.7 million in recent ETF inflows alongside a surge in short liquidations. Analysts are now looking to see if this price action represents genuine accumulation or a temporary squeeze in a thin market.\n\nThe primary question remains whether the current momentum reflects durable supply absorption or merely a fragile liquidity pocket. We are watching for sustained volume to confirm if these levels will hold as support.\n\n#Zcash",
+    "hasImage": true,
+    "eventFingerprint": "670896ba682752fd9471b233",
+    "timestamp": "2027-01-01T02:24:44.459Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2367,
+    "text": "Is your bank account secure if AI can bypass the front door?\n\nASN Bank has suspended all new account openings, citing a surge in sophisticated, AI-assisted attempts to circumvent identity verification protocols. \n\nThe Dutch lender confirmed the move follows a broader sector warning regarding automated fraud efforts targeting financial institutions. \n\nWhile the pause is temporary, it highlights the growing friction between traditional KYC infrastructure and rapidly evolving generative tools. No timeline for a resumption of services has been provided.",
+    "hasImage": true,
+    "eventFingerprint": "df0eb0b6ed3a756661a9aeaf",
+    "timestamp": "2027-01-01T02:24:45.484Z"
   }
 ]
