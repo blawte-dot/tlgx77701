@@ -18139,5 +18139,45 @@
     "hasImage": true,
     "eventFingerprint": "3ba0d903c0d8df595421ac3d",
     "timestamp": "2027-01-02T00:27:08.542Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2383,
+    "text": "The era of uninterrupted inflows for US spot Bitcoin ETFs has officially broken.\n\nAfter two years of relentless accumulation totaling over $56 billion, the sector recorded $7.29 billion in net outflows throughout 2026. \n\nThis pivot signals a fundamental shift in institutional sentiment. The massive buy pressure that defined the 2024-2025 cycle has evaporated, leaving the market to find a new equilibrium without the constant backstop of ETF demand.\n\nWith two independent outlets confirming the data today, the focus now shifts to whether this is a temporary rotation of capital or the beginning of a sustained period of distribution. The primary liquidity engine for Bitcoin has officially shifted into reverse.",
+    "hasImage": true,
+    "eventFingerprint": "4e5b8ad983bc5610c57f5b73",
+    "timestamp": "2027-01-02T07:28:18.127Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2384,
+    "text": "The meme coin graveyard is getting crowded, and the 2026 performance data shows it.\n\nSHIB, DOGE, PEPE, and BONK spent the last year struggling to find a narrative beyond \"community\" and internet nostalgia. As capital rotates toward sectors with measurable utility or real-world application, the retail liquidity that fueled the last cycle is noticeably absent.\n\nThe question for 2027 isn't whether they can moon again, but whether they have any reason to exist in a market that has started asking for fundamentals.\n\nHistory suggests that when the novelty fades, the liquidity follows. For many of these tokens, the party is moving elsewhere.",
+    "hasImage": true,
+    "eventFingerprint": "5d6e237d4ecc6eb90cd721b6",
+    "timestamp": "2027-01-02T07:28:19.752Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2385,
+    "text": "The leveraged long trade just hit a brick wall.\n\nBitcoin has slipped under $48,000, dragged down alongside Ether and Solana. Data from Undertow shows $35.3 million in liquidations across Binance and Bybit in just 15 minutes, with the vast majority of these positions betting on a price floor that failed to hold.\n\nWith forced selling driving the current momentum, are you viewing this dip as a fundamental reset or a temporary exhaustion of the recent rally?",
+    "hasImage": true,
+    "eventFingerprint": "0ea09d81ee3999957e7fabc5",
+    "timestamp": "2027-01-02T07:28:20.746Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2386,
+    "text": "The Senate Banking Committee is undergoing a major leadership shift that could redefine crypto’s regulatory future. \n\nNew members are populating the panel, including the return of the former chairman who spent years blocking digital asset legislation. \n\nIndustry advocates are now bracing for a potential return to the defensive posture that stalled progress in previous sessions. As the committee's makeup settles, the path forward for comprehensive crypto policy remains a primary point of uncertainty for the sector.",
+    "hasImage": true,
+    "eventFingerprint": "15104979b6f5b3c067ff322e",
+    "timestamp": "2027-01-02T07:28:21.738Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2387,
+    "text": "Relay has paused operations following a suspected exploit targeting the protocol.\n\nEarly reports indicate approximately $11 million in assets were affected. The team has stated that no user funds are at risk and engineers are currently working to implement a fix.\n\nThe incident marks a volatile start to 2027 for the DeFi sector. We are monitoring for further technical disclosures.",
+    "hasImage": true,
+    "eventFingerprint": "0ab08dde68a2b397d1b0766f",
+    "timestamp": "2027-01-02T07:28:22.711Z"
   }
 ]
