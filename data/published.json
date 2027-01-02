@@ -18099,5 +18099,45 @@
     "hasImage": true,
     "eventFingerprint": "9d38dc70ef1f0ebfcc940739",
     "timestamp": "2027-01-01T18:42:38.441Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2378,
+    "text": "TON is taking a proactive step toward post-quantum security.\n\nThe TON Core team has scheduled a testnet rollout for its post-quantum consensus upgrade on February 28. \n\nIf security and performance benchmarks are met and validators provide the necessary approval, the mainnet implementation is slated for March 31. This transition marks a significant architectural shift for the network as it prepares for potential long-term cryptographic risks.",
+    "hasImage": true,
+    "eventFingerprint": "76604cf9dc654219c6b81ebb",
+    "timestamp": "2027-01-02T00:27:03.911Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2379,
+    "text": "The industry is finally getting a break from the bear market, but the exploits aren't taking a holiday.\n\nWhile December’s broader market volatility finally cooled, the security theater remained in full force. From protocol drains like Resolv and Drift to hardware vulnerabilities hitting Ledger and Coldcard, the message is clear: the ecosystem’s attack surface is wider than ever.\n\nIt’s a blunt reminder that whether you’re chasing yield or opting for self-custody, nobody is truly off the grid. Security remains the industry's most expensive overhead.\n\n#CryptoSecurity",
+    "hasImage": true,
+    "eventFingerprint": "9784fb786e85fa9e50fc29c7",
+    "timestamp": "2027-01-02T00:27:04.957Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2380,
+    "text": "Institutional appetite for spot Bitcoin ETFs has hit a multi-year low.\n\nNew data indicates 2026 was the first calendar year to see these funds close in the red. Persistent market volatility kept large-scale allocators on the sidelines, marking a sharp contrast to the inflows observed in previous years.\n\nWhile retail interest has fluctuated, the lack of consistent institutional conviction remains the primary driver behind this year's performance dip. Current market conditions appear to be testing the long-term holding thesis for major capital providers.",
+    "hasImage": true,
+    "eventFingerprint": "f4d9512963bb09f91cd6ed7f",
+    "timestamp": "2027-01-02T00:27:06.416Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2381,
+    "text": "DeFi’s first major test of 2027 has arrived, and it is a sobering one.\n\nRelay has confirmed an $11 million exploit, marking a difficult start to the year for decentralized finance protocols. While the technical breach is being analyzed, the broader implication is clear: the sector’s primary challenge remains the restoration of investor trust.\n\nSecurity infrastructure continues to lag behind capital inflows. As the ecosystem looks to regain momentum, the focus is shifting from pure yield generation to rigorous audit standards and incident response readiness. \n\nExpect heightened scrutiny on cross-chain bridge liquidity in the coming weeks.",
+    "hasImage": true,
+    "eventFingerprint": "bf80ce956eb14f8e5c4dc349",
+    "timestamp": "2027-01-02T00:27:07.452Z"
+  },
+  {
+    "platform": "telegram",
+    "postId": 2382,
+    "text": "Dell, Sandisk, and Micron have all surged over 100% since the start of 2026, significantly decoupling from the broader semiconductor index.\n\nThe rally is underscored by Micron’s announcement that their entire high-bandwidth memory supply for 2027 is already spoken for. This suggests that demand for AI-adjacent hardware is not just holding, but deepening despite the rapid expansion of production capacity.\n\nWith these three stocks doubling while other chip names struggle to find momentum, are you viewing this as a sign that the AI infrastructure supercycle has years left to run, or are we hitting a point of late-stage concentration risk?",
+    "hasImage": true,
+    "eventFingerprint": "3ba0d903c0d8df595421ac3d",
+    "timestamp": "2027-01-02T00:27:08.542Z"
   }
 ]

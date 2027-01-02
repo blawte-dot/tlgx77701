@@ -96093,5 +96093,210 @@
         }
       }
     }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "TON Targets March for Post-Quantum Consensus Upgrade",
+    "link": "https://thedefiant.io/news/blockchains/ton-targets-march-for-post-quantum-consensus-upgrade",
+    "summary": "TON Core aims to roll out the upgrade on testnet on Feb. 28. The March 31 mainnet target depends on security and performance checks and validator approval.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/061b1056cfe30c43ace2a48d7479e3bfdfbb6ebb-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2027-01-01T19:14:56.000Z",
+    "collectedAt": "2027-01-02T00:27:02.066Z",
+    "corroboratingSources": 1,
+    "fingerprint": "76604cf9dc654219c6b81ebb",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 7,
+    "processedAt": "2027-01-02T00:27:03.930Z",
+    "outcome": {
+      "event": {
+        "title": "TON Targets March for Post-Quantum Consensus Upgrade",
+        "fingerprint": "76604cf9dc654219c6b81ebb"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2378,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "CryptoPotato",
+    "title": "December&#8217;s Crypto Losses Finally Slowed, but The Industry&#8217;s Security Nightmare Didn&#8217;t",
+    "link": "https://cryptopotato.com/decembers-crypto-losses-finally-slowed-but-the-industrys-security-nightmare-didnt/",
+    "summary": "From Resolv and Drift to Ledger and Coldcard, 2026 delivered a harsh reminder that crypto security failures come in many forms.",
+    "image": "https://cryptopotato.com/wp-content/uploads/2023/09/Exploit_hack.jpg",
+    "publishedAt": "2027-01-01T22:23:11.000Z",
+    "collectedAt": "2027-01-02T00:27:02.066Z",
+    "corroboratingSources": 1,
+    "fingerprint": "9784fb786e85fa9e50fc29c7",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2027-01-02T00:27:04.974Z",
+    "outcome": {
+      "event": {
+        "title": "December&#8217;s Crypto Losses Finally Slowed, but The Industry&#8217;s Security Nightmare Didn&#8217;t",
+        "fingerprint": "9784fb786e85fa9e50fc29c7"
+      },
+      "x": null,
+      "telegram": {
+        "format": "meme_take",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2379,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "U.Today",
+    "title": "Bitcoin ETFs See First Year in the Red",
+    "link": "https://u.today/bitcoin-etfs-see-first-year-in-the-red",
+    "summary": "Spot Bitcoin ETFs performed worse in 2026 than they did in previous years of their existence, as the heavy volatility seen during the year caused institutional investors to hold back.",
+    "image": null,
+    "publishedAt": "2027-01-01T12:59:58.000Z",
+    "collectedAt": "2027-01-02T00:27:02.066Z",
+    "corroboratingSources": 1,
+    "fingerprint": "f4d9512963bb09f91cd6ed7f",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2027-01-02T00:27:06.431Z",
+    "outcome": {
+      "event": {
+        "title": "Bitcoin ETFs See First Year in the Red",
+        "fingerprint": "f4d9512963bb09f91cd6ed7f"
+      },
+      "x": null,
+      "telegram": {
+        "format": "breaking_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2380,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "AMBCrypto",
+    "title": "Is Relay&#8217;s $11M hack to kick off 2027 good or bad news for the sector?",
+    "link": "https://ambcrypto.com/is-relays-11m-hack-to-kick-off-2027-good-or-bad-news-for-the-sector/",
+    "summary": "DeFi faces a bigger battle: Winning back investor trust.",
+    "image": null,
+    "publishedAt": "2027-01-01T19:00:56.000Z",
+    "collectedAt": "2027-01-02T00:27:02.066Z",
+    "corroboratingSources": 1,
+    "fingerprint": "bf80ce956eb14f8e5c4dc349",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2027-01-02T00:27:07.468Z",
+    "outcome": {
+      "event": {
+        "title": "Is Relay&#8217;s $11M hack to kick off 2027 good or bad news for the sector?",
+        "fingerprint": "bf80ce956eb14f8e5c4dc349"
+      },
+      "x": null,
+      "telegram": {
+        "format": "risk_alert",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "chart",
+        "result": {
+          "published": true,
+          "messageId": 2381,
+          "hasImage": true
+        }
+      }
+    }
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "title": "Dell, Sandisk and Micron Stocks More Than Double in 2026",
+    "link": "https://thedefiant.io/frontier/markets/dell-sandisk-and-micron-stocks-more-than-double-in-2026",
+    "summary": "The three stocks far outpaced the broader chip sector. Micron said its 2027 supply of high-bandwidth memory was already sold out.",
+    "image": "https://cdn.sanity.io/images/6oftkxoa/production/44f45ffe92277246da9003cd3d133652ea807460-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+    "publishedAt": "2027-01-01T16:12:30.000Z",
+    "collectedAt": "2027-01-02T00:27:02.066Z",
+    "corroboratingSources": 1,
+    "fingerprint": "3ba0d903c0d8df595421ac3d",
+    "verification": {
+      "sourceTrusted": true,
+      "hasContent": true,
+      "isFresh": true,
+      "isRumor": false
+    },
+    "verified": true,
+    "importance": 6,
+    "processedAt": "2027-01-02T00:27:08.558Z",
+    "outcome": {
+      "event": {
+        "title": "Dell, Sandisk and Micron Stocks More Than Double in 2026",
+        "fingerprint": "3ba0d903c0d8df595421ac3d"
+      },
+      "x": null,
+      "telegram": {
+        "format": "engagement_question",
+        "validation": {
+          "pass": true,
+          "reasons": []
+        },
+        "image": "article",
+        "result": {
+          "published": true,
+          "messageId": 2382,
+          "hasImage": true
+        }
+      }
+    }
   }
 ]
